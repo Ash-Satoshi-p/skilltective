@@ -179,3 +179,39 @@ export const PAIRS = [/\b(business|project|action|content|marketing|work|test|le
 
 // Zwakke woorden die nooit alleen een taak vormen, ook niet als er verder niets staat.
 export const NEVER = new Set('build create improve write fix check work make plan day week month year time today hour number start add change update example list set part small big large quick fast people simple nice clear complete full short long new information question answer thank hello hi hey bit lot unit company app page user users'.split(' '));
+
+// Werkwoorden die in het zoekvak niets over het onderwerp zeggen ("choose a laptop", "learn guitar").
+export const GENERIC = new Set('choose pick find get need want help learn play grow train move buy sell save lose stop begin cancel compare organize organise manage apply reply prepare pack fix invest explain teach show tell give better cheap cheaper good best used new own'.split(' '));
+
+// Alledaagse vragen in het zoekvak, in de woorden waarmee makers zo'n skill beschrijven. Alleen voor het zoekvak op de site.
+export const ASK = [
+  [/\b(marathon|half marathon|5k|10k)\b/, 'running coach marathon training plan'],
+  [/\b(lose|losing) (some )?(weight|fat|kilos|pounds)\b|\bweight loss\b/, 'nutrition coach weight loss'],
+  [/\b(write|make|draft|create|need) (a|my|our) (last )?will\b/, 'last will testament'],
+  [/\bplan (my|the|our|a|next) week\b/, 'weekly planner priorities schedule'],
+  [/\b(build|make|create|develop) (an?|my|our) (mobile |phone |iphone |android )?app\b/, 'mobile app development'],
+  [/\b(leaking|leaky|dripping|broken) (tap|faucet|pipe|toilet|sink)\b|\bclogged (drain|sink|toilet)\b/, 'home plumbing repair'],
+  [/\b(grow|plant|growing|planting) (my |some )?(tomato(es)?|vegetables?|potato(es)?|carrots?|herbs?|peppers?|lettuce)\b/, 'vegetable garden planning'],
+  [/\bplan (my|a|the|our) garden\b/, 'vegetable garden planning layout'],
+  [/\b(resign|quit|quitting|leave) (from )?(my|the) job\b/, 'resignation letter'],
+  [/\b(start|learn|begin|practi[cs]e)( to)? (meditat\w+)\b/, 'mindfulness stress reduction'],
+  [/\b(reduce|less|relieve|handle|manage) (my )?stress\b/, 'mindfulness stress reduction'],
+  [/\b(decorate|redecorate|furnish|style) (my|the|a|our) (\w+ )?(room|bedroom|home|house|apartment|flat|office)\b/, 'interior design room'],
+  [/\brenovat\w+ (my|the|a|our) \w+/, 'home renovation budget scope'],
+  [/\bbuy(ing)? (a|my|our) (first )?(house|home|apartment|flat)\b/, 'home buying checklist mortgage'],
+  [/\bmov(e|ing) (to a |into a )?(new )?(house|home|apartment|flat|city)\b/, 'moving house checklist'],
+  [/\b(choose|pick|buy|find|compare|which) (an?|the|my|two|some|between)? ?(best |new |good )*(laptops?|phones?|tvs?|cameras?|headphones|tablets?|washing machine|vacuum|bike|mattress)\b/, 'best product to buy shopping research'],
+  [/\bsave (more )?money\b/, 'personal finance savings goals budget'],
+  [/\bsell(ing)? (\w+ )?on etsy\b/, 'etsy shop setup'],
+  [/\b(explain|understand|teach me|learn about) (photosynthesis|gravity|evolution|quantum\w*|relativity|electricity|atoms?|cells?|dna|physics|chemistry|biology|black holes?)\b/, 'science tutor concept explainer'],
+  [/\b(chicken|beef|fish|vegetarian|vegan|pasta|rice) .*\brecipes?\b|\brecipes? (with|for|using)\b|\bwhat (can|should) i (cook|eat)\b/, 'what to cook dinner recipe ingredients'],
+  [/\b(math|maths) homework\b/, 'math tutoring homework'],
+  [/\b(guitar|piano|violin|drums)\b/, 'music practice coach'],
+  [/\b(train|training|raise) (my|a|the|our) (puppy|dog)\b/, 'puppy dog training plan'],
+  [/\b(trip|holiday|vacation|weekend|travel) (to|in) \w+/, 'plan trip travel itinerary'],
+  [/\b(fix|repair|maintain) (my|a|the) (bike|bicycle)\b/, 'bicycle repair maintenance'],
+  [/\b(write|give|make) (a|my) toast\b/, 'wedding toast speech'],
+  [/\bbuild (a|my) (bookshelf|table|shelf|bench|desk|bed|cabinet)\b/, 'woodworking furniture project'],
+  [/\bteach (my|a) (kid|child|son|daughter|toddler) (how )?to read\b/, 'teach child reading phonics'],
+  [/\bbedtime story\b/, 'bedtime story children'],
+];

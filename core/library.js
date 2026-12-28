@@ -1,7 +1,7 @@
 // Zoekt in honderdduizenden skills zonder server. De index laadt in twee delen: eerst de skills die we zelf nakeken,
 // daarna de rest. Beschrijvingen komen pas binnen als een skill getoond wordt.
 import { bayes, parsePrompt, stem, tokenize, PRIOR } from './engine.js';
-import { SENSE, SYN, NICHE, EVERYDAY } from './lexicon.js';
+import { SENSE, SYN, NICHE, EVERYDAY, GENERIC, ASK } from './lexicon.js';
 import { LANGS } from './lang/index.js';
 import { safePath, safeRef } from './safe.js';
 import { memorySegment } from './segment.js';
@@ -81,6 +81,8 @@ export function openLibrary(open, { shardCache = 64 } = {}) {
 
   // direct: iemand typt zelf in het zoekvak. Dan zijn ook alledaagse onderwerpen (een reis, een toespraak) echt bedoeld.
   function weigh(prompt, keywords, direct) {
+    // Bekende alledaagse vragen in de woorden van de makers. Het eigen woord ("guitar") blijft staan als het al een onderwerp is.
+    if (direct && prompt.length <= 120) { const p = prompt.toLowerCase(), hit = ASK.find(([re]) => re.test(p)); if (hit) prompt = /guitar|piano|violin|drums/.test(p) ? p.match(/guitar|piano|violin|drums/)[0] + ' ' + hit[1] : hit[1]; }
     const known = w => tasks.has(stem(w)), { lang, objectLast, concepts } = parsePrompt(prompt, known);
     if (keywords?.length) {
       const have = new Set(concepts.map(c => stem(c.label)));
@@ -92,9 +94,17 @@ export function openLibrary(open, { shardCache = 64 } = {}) {
       { const t = c.terms.keys().next().value; c.task = !!t && (direct && everyday.has(t)) || !!t && !everyday.has(t) && (c.mapped || (tasks.has(t) && (lang === 'en' || t === c.label || c.label.startsWith(t + 's') || c.label.startsWith(t + 'i'))));
       if (!c.task && !c.weak) c.weight *= 0.35; }   // gewone woorden ("niemand", "bang") mogen de taak niet overstemmen
     }
+    // Een korte vraag in het zoekvak ("choose a laptop"): het onderwerp telt, het algemene werkwoord nauwelijks.
+    if (direct && lang === 'en') {
+      const topic = concepts.filter(c => c.known && !c.weak && !GENERIC.has(c.label));
+      if (topic.length && topic.length <= 5) for (const c of concepts) if (c.known && !c.weak) {
+        const g = GENERIC.has(c.label); if (g) c.weight *= 0.3; else if (!c.task) c.weight /= 0.35;
+        c.task = !g;
+      }
+    }
     // Alledaagse woorden naast een echte taak ("uitnodiging voor een verjaardag") zijn onderwerp, geen soort skill.
     if (!direct && concepts.some(c => c.known && c.task && !c.weak)) for (const c of concepts) if (c.label && everyday.has(stem(c.label))) c.weight *= 0.3;
-    const main = concepts.filter(c => c.known && !c.weak); if (objectLast) main.reverse();
+    const main = concepts.filter(c => c.known && !c.weak && !(direct && !c.task)); if (objectLast) main.reverse();
     if (main.length > 1) main.forEach((c, i) => { c.weight *= i === 0 ? LEAD : i > 3 ? 0.85 : 1; });
     const core = concepts.filter(c => c.known).sort((a, b) => b.weight - a.weight).slice(0, 14), five = core.slice(0, 5);
     const unknown = Math.min(3, concepts.filter(c => !c.known && !c.weak && (c.label.length > 3 || !c.label)).length);
