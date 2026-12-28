@@ -11,6 +11,15 @@ An AI skill is a text file with a proven way of working that an AI follows for o
 - [Add your own skill](https://www.skilltective.com/#add)
 - [Privacy](https://www.skilltective.com/privacy)
 
+## Guides
+
+- [What is an AI skill?](https://www.skilltective.com/guides/what-is-a-skill): An AI skill is a folder with a SKILL.md file: plain text that tells an AI how to do one kind of task. What is in it, how it loads and where it works.
+- [How to find a good AI skill](https://www.skilltective.com/guides/find-a-good-skill): Start with the task, not the star count. Six quick checks that show whether a Claude, ChatGPT or Copilot skill fits and is safe to try.
+- [How to add a skill to Claude, ChatGPT and Copilot](https://www.skilltective.com/guides/add-a-skill): Step by step: upload a SKILL.md to Claude, to ChatGPT for work or school, or store it for GitHub Copilot. And what to do in any other chat.
+- [Are AI skills safe?](https://www.skilltective.com/guides/are-ai-skills-safe): Most skills are plain text, but a skill can tell your AI to run code or ask for keys. What we found in 535,789 skills, and what to check.
+- [Where to find AI skills: 6 places compared](https://www.skilltective.com/guides/skill-finders-compared): Skilltective, skills.sh, SkillsMP, ClawHub, gh skill and Anthropic’s own examples: size, checks, cost and what each is best for.
+- [AI skills in numbers](https://www.skilltective.com/guides/ai-skills-in-numbers): We counted 583,885 different public AI skills from 31,190 GitHub projects. How many are text only, how many need code and how many carry a warning.
+
 ## Best skills by task
 
 - [Best AI skills for writing job postings](https://www.skilltective.com/best/job-postings): For recruiters and hiring managers who want a clear, honest job ad from a few loose notes.

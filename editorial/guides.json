@@ -1,0 +1,32 @@
+[
+ [
+  "what-is-a-skill",
+  "What is an AI skill?",
+  "An AI skill is a folder with a SKILL.md file: plain text that tells an AI how to do one kind of task. What is in it, how it loads and where it works."
+ ],
+ [
+  "find-a-good-skill",
+  "How to find a good AI skill",
+  "Start with the task, not the star count. Six quick checks that show whether a Claude, ChatGPT or Copilot skill fits and is safe to try."
+ ],
+ [
+  "add-a-skill",
+  "How to add a skill to Claude, ChatGPT and Copilot",
+  "Step by step: upload a SKILL.md to Claude, to ChatGPT for work or school, or store it for GitHub Copilot. And what to do in any other chat."
+ ],
+ [
+  "are-ai-skills-safe",
+  "Are AI skills safe?",
+  "Most skills are plain text, but a skill can tell your AI to run code or ask for keys. What we found in 535,789 skills, and what to check."
+ ],
+ [
+  "skill-finders-compared",
+  "Where to find AI skills: 6 places compared",
+  "Skilltective, skills.sh, SkillsMP, ClawHub, gh skill and Anthropic’s own examples: size, checks, cost and what each is best for."
+ ],
+ [
+  "ai-skills-in-numbers",
+  "AI skills in numbers",
+  "We counted 583,885 different public AI skills from 31,190 GitHub projects. How many are text only, how many need code and how many carry a warning."
+ ]
+]

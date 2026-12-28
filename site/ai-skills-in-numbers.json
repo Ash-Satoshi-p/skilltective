@@ -1,0 +1,41 @@
+{
+ "source": "https://www.skilltective.com/guides/ai-skills-in-numbers",
+ "counted": "2026-12-28",
+ "skills": 583885,
+ "projects": 31190,
+ "makers": 26385,
+ "read_by_us": 535789,
+ "needs": {
+  "text_only": 216464,
+  "extra_files": 119511,
+  "code": 199814
+ },
+ "with_scripts": 79743,
+ "warnings": {
+  "asks_for_key": 38478,
+  "deletes_or_overwrites": 2874,
+  "downloads_and_runs_code": 2394,
+  "at_least_one": 42567
+ },
+ "from_projects_with_100_stars": 82170,
+ "from_projects_with_1000_stars": 40971,
+ "official": 6252,
+ "projects_with_one_skill": 14679,
+ "most_common_names": {
+  "code-review": 471,
+  "review": 322,
+  "commit": 271,
+  "skill-creator": 261,
+  "release": 261,
+  "research": 249,
+  "handoff": 234,
+  "setup": 231,
+  "plan": 208,
+  "tdd": 203,
+  "verify": 179,
+  "deep-research": 178,
+  "testing": 174,
+  "frontend-design": 171,
+  "pr": 165
+ }
+}

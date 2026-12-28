@@ -27,7 +27,7 @@ function quality(s) {
 }
 
 // Redactiekeuze: voor veelgevraagde taken is met de hand bepaald welke skill het best is.
-const picks = new Map(); for (const f of fs.existsSync(path.join(root, 'editorial')) ? fs.readdirSync(path.join(root, 'editorial')) : []) if (f.endsWith('.json')) for (const p of json(path.join(root, 'editorial', f))) { const k = p.skill.toLowerCase(); picks.set(k, [...(picks.get(k) || []), ...p.tasks]); }
+const picks = new Map(); for (const f of fs.existsSync(path.join(root, 'editorial')) ? fs.readdirSync(path.join(root, 'editorial')) : []) if (f.endsWith('.json') && !['topics.json', 'guides.json', 'numbers.json'].includes(f)) for (const p of json(path.join(root, 'editorial', f))) { const k = p.skill.toLowerCase(); picks.set(k, [...(picks.get(k) || []), ...p.tasks]); }
 const blocked = new Set(json(path.join(root, 'blocked.json')).map(x => x.skill.toLowerCase()));
 const rank = s => (picks.has((s.repo + '|' + s.name).toLowerCase()) && s.checked ? 16e9 : 0) + (s.core ? 8e9 : 0) + (s.checked ? 4e9 : 0) + (curated.has(s.repo.toLowerCase()) ? 2e9 : 0) + (s.official ? 1e9 : 0)
   + Math.min(9e8, s.stars * 1000) - s.path.length - (/(^|\/)(docs|[a-z]{2}([-_][A-Za-z]{2,4})?)\//.test(s.path) || !/[a-z]{4}/i.test(s.desc.slice(0, 60)) ? 500 : 0);   // bij vertalingen in dezelfde repo wint het Engelse origineel

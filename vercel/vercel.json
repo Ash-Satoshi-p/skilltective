@@ -150,6 +150,14 @@
       "destination": "/best/:slug.html"
     },
     {
+      "source": "/guides",
+      "destination": "/guides/index.html"
+    },
+    {
+      "source": "/guides/:slug",
+      "destination": "/guides/:slug.html"
+    },
+    {
       "source": "/terms",
       "destination": "/terms.html"
     }

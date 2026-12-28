@@ -1,0 +1,138 @@
+{
+ "total": 583885,
+ "checked": 535789,
+ "repos": 31190,
+ "owners": 26385,
+ "checkedRepos": 11524,
+ "official": 6252,
+ "needs": {
+  "text": 216464,
+  "files": 119511,
+  "code": 199814
+ },
+ "scripts": 79743,
+ "risk": {
+  "remote-exec": 2394,
+  "destructive": 2874,
+  "secrets": 38478,
+  "override": 0
+ },
+ "anyRisk": 42567,
+ "perRepo": {
+  "median": 2,
+  "one": 14679,
+  "top10share": 0.06255170110552592,
+  "top1pctShare": 0.4860220762650179,
+  "top": [
+   [
+    "wubin1836/ai-hive-agent-skills",
+    3999
+   ],
+   [
+    "sandeeprdy1729/skill_galaxy",
+    3998
+   ],
+   [
+    "lionelsimai/claude-skills-collection",
+    3766
+   ],
+   [
+    "loopyluci/skills",
+    3733
+   ],
+   [
+    "ecnu-icalk/autoskill",
+    3725
+   ]
+  ]
+ },
+ "stars": {
+  "known": 6958,
+  "ge100": 2496,
+  "ge1000": 1178,
+  "skillsGe100": 82170,
+  "skillsGe1000": 40971
+ },
+ "names": {
+  "unique": 455912,
+  "top": [
+   [
+    "code-review",
+    471
+   ],
+   [
+    "review",
+    322
+   ],
+   [
+    "commit",
+    271
+   ],
+   [
+    "skill-creator",
+    261
+   ],
+   [
+    "release",
+    261
+   ],
+   [
+    "research",
+    249
+   ],
+   [
+    "handoff",
+    234
+   ],
+   [
+    "setup",
+    231
+   ],
+   [
+    "plan",
+    208
+   ],
+   [
+    "tdd",
+    203
+   ],
+   [
+    "verify",
+    179
+   ],
+   [
+    "deep-research",
+    178
+   ],
+   [
+    "testing",
+    174
+   ],
+   [
+    "frontend-design",
+    171
+   ],
+   [
+    "pr",
+    165
+   ]
+  ]
+ },
+ "descLen": {
+  "median": 201,
+  "under50": 21606
+ },
+ "script": {
+  "latin": 521033,
+  "ko": 4289,
+  "zh": 47703,
+  "ar": 1833,
+  "cyrillic": 3558,
+  "ja": 5469
+ },
+ "dates": {
+  "min": "2025-10-17",
+  "max": "2026-12-28",
+  "known": 535789
+ }
+}

@@ -1,0 +1,21 @@
+name: Wrong suggestion
+description: Skilltective suggested a skill that does not fit
+body:
+  - type: input
+    id: request
+    attributes:
+      label: "What did you ask?"
+      description: "Leave out names and private details."
+      placeholder: "Write a job posting for a nurse"
+    validations:
+      required: true
+  - type: input
+    id: got
+    attributes:
+      label: "Which skill did you get?"
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: "Which skill did you expect, or what was wrong?"
