@@ -1,11 +1,11 @@
 // Maakt de vaste pagina's: privacy, hulp en de ingang voor de eigenaar. node scripts/build-pages.js
-import fs from 'node:fs'; import { CSS } from '../server/pages.js';
+import fs from 'node:fs'; import { CSS } from '../server/pages.js'; import { FOOTER } from '../server/footer.js';
 const site = 'https://www.skilltective.com', mail = 'support@skilltective.com', out = new URL('../site/', import.meta.url);
 const extra = 'main .in{gap:40px}ul+p,pre+p{margin-top:12px}ul{margin:10px 0 0;padding-left:1.2em;display:grid;gap:6px}h3{font:600 18px/1.3 Funnel,sans-serif;margin:18px 0 4px}pre{margin:12px 0 0;padding:14px 16px;background:light-dark(#e9eeff,#1a2869);border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}img{max-width:100%;height:auto;display:block}form{display:grid;gap:12px;max-width:440px}label{font-weight:600}input{font:inherit;min-height:48px;padding:10px 13px;border:2px solid #7f8dc9;border-radius:4px;background:light-dark(#fff,#16298a);color:inherit;width:100%}button{font:600 17px "Funnel Text",sans-serif;border:0;cursor:pointer}';
 const page = (title, desc, intro, body, index = true, path = '/' + title.toLowerCase()) => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | Skilltective</title><meta name="description" content="${desc}">${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" content="noindex">'}<link rel="icon" href="/favicon.ico" sizes="48x48"><meta name="theme-color" content="#2443c4"><meta property="og:image" content="${site}/share.jpg"><style>${CSS}${extra}</style></head><body>
 <header><div class="in"><a class="logo" href="/">Skilltective</a><h1>${title}</h1><p>${intro}</p></div></header><main><div class="in">${body}</div></main>
-<footer><div class="in"><p><a href="/">Home</a>, <a href="/best">Best skills</a>, <a href="/guides">Guides</a>, <a href="/help">Help</a>, <a href="/privacy">Privacy</a>, <a href="/terms">Terms</a>. Questions? <a href="mailto:${mail}">${mail}</a></p></div></footer></body></html>\n`;
+${FOOTER}</body></html>\n`;
 const s = (h, ...b) => `<section><h2>${h}</h2>${b.join('')}</section>`, p = x => `<p>${x}</p>`, ul = (...x) => `<ul>${x.map(i => `<li>${i}</li>`).join('')}</ul>`, ol = (...x) => `<ol>${x.map(i => `<li>${i}</li>`).join('')}</ol>`;
 fs.writeFileSync(new URL('privacy.html', out), page('Privacy', 'What Skilltective receives, what it keeps and how to have it removed.', 'Last changed on 28 December 2026', [
   s('In short', p('Skilltective needs one sentence about your task to find a skill. We do not store that sentence, we do not sell data and we show no ads.')),

@@ -1,5 +1,5 @@
 // Gidsen: pagina's die een vraag meteen beantwoorden, voor mensen en voor AI-zoekmachines. node scripts/build-guides.js  (na stats.js, vóór build-best.js)
-import fs from 'node:fs'; import { CSS } from '../server/pages.js';
+import fs from 'node:fs'; import { CSS } from '../server/pages.js'; import { FOOTER } from '../server/footer.js';
 const root = new URL('..', import.meta.url), site = 'https://www.skilltective.com', out = new URL('site/guides/', root), N = JSON.parse(fs.readFileSync(new URL('editorial/numbers.json', root), 'utf8'));
 const first = '2026-12-28', today = new Date().toISOString().slice(0, 10), nice = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), month = new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), num = n => n.toLocaleString('en-US'), pct = (a, b, d = 0) => (100 * a / b).toFixed(d).replace(/\.0$/, '') + '%';
@@ -67,7 +67,7 @@ fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive:
 const page = (path, title, h1, desc, intro, body, ld) => `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${site}${path}"><link rel="icon" href="/favicon.ico" sizes="48x48"><meta name="theme-color" content="#2443c4"><meta property="og:type" content="article"><meta property="og:title" content="${esc(h1)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${site}/share.jpg"><meta property="og:url" content="${site}${path}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script><style>${CSS}${extra}</style><!--analytics--></head><body>
 <header><div class="in"><a class="logo" href="/">Skilltective</a><h1>${esc(h1)}</h1><p>${esc(intro)}</p></div></header><main><div class="in">${body}</div></main>
-<footer><div class="in"><p><a href="/">Home</a>, <a href="/guides">Guides</a>, <a href="/best">Best skills</a>, <a href="/help">Help</a>, <a href="/privacy">Privacy</a>, <a href="/terms">Terms</a>. Claude, ChatGPT and Copilot belong to their owners.</p></div></footer></body></html>\n`;
+${FOOTER}</body></html>\n`;
 const crumbs = (...x) => ({ '@type': 'BreadcrumbList', itemListElement: x.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + u })) });
 for (const [slug, title, h1, desc, intro, answer, parts] of G) {
   const path = '/guides/' + slug, i = G.findIndex(g => g[0] === slug), more = [1, 2, 3].map(k => G[(i + k) % G.length]), ld = [{ '@type': 'Article', headline: h1, description: desc, url: site + path, mainEntityOfPage: site + path, datePublished: first, dateModified: today, inLanguage: 'en', image: site + '/share.jpg', author: { '@id': org['@id'] }, publisher: { '@id': org['@id'] } }, org, crumbs(['Home', '/'], ['Guides', '/guides'], [h1, path])];
