@@ -8,7 +8,7 @@
 
 **[Add it to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Skilltective&connectorUrl=https%3A%2F%2Fwww.skilltective.com%2Fmcp)** or **[try it on the website](https://www.skilltective.com)**. Free, no account needed.
 
-Does it save you time? A star helps other people find it.
+Does it save you time? A star helps other people find it. News and numbers: [@useskilltective on X](https://x.com/useskilltective).
 
 ## Try it in your terminal
 
