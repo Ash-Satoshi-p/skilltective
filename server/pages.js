@@ -1,6 +1,7 @@
 // Pagina per skill: hier leest en downloadt iemand een skill zelf. De Directory-versie van de koppeling verwijst hiernaar.
 import { RISK } from '../core/find.js';
 import { FEATURED } from './featured.js';
+import { FOOTER, FOOTER_CSS } from './footer.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 export const pageUrl = (site, id) => `${site}/s/${encodeURIComponent(id)}`;
 const NEEDS = { text: 'Works in any chat, no extra files', files: 'Comes with extra files', code: 'Runs scripts, so your AI needs a place to run code' };
@@ -22,7 +23,7 @@ export const CSS = `@font-face{font-family:Funnel;src:url(/fonts/funnel-display.
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a52);--ink:light-dark(#101a4d,#f1f4ff);--soft:light-dark(#4a5486,#b9c4f5);--line:light-dark(#ccd4f4,#3a4a9c)}*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Funnel Text",system-ui,sans-serif}a{color:inherit}h1,h2{font-family:Funnel,system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
 header{background:#2443c4;color:#fff;padding:18px max(5vw,20px) clamp(36px,6vw,64px)}.in{max-width:820px;margin:auto}.logo{font:600 27px/1 Pixelify,Funnel,sans-serif;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}h1{font-size:clamp(32px,5.4vw,52px);overflow-wrap:anywhere;margin-top:clamp(20px,4vw,40px)}header p{margin:10px 0 0}
 main{padding:clamp(32px,5vw,56px) max(5vw,20px)}main .in{display:grid;gap:36px}h2{font-size:24px;margin-bottom:10px}p{margin:0;overflow-wrap:anywhere}p+p{margin-top:10px}.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.btn{font-weight:600;min-height:48px;border-radius:4px;padding:12px 20px;display:inline-flex;align-items:center;text-decoration:none;background:#ffcb2e;color:#101a4d}.btn.two{background:#16298a;color:#fff}:focus-visible{outline:3px solid #ffcb2e;outline-offset:3px}
-dl{margin:0;display:grid}dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;border-top:2px solid var(--line);padding:12px 0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}ol{margin:0;padding-left:1.3em;display:grid;gap:8px}.warn{border-left:12px solid #ffcb2e;padding-left:16px}footer{color:var(--soft);font-size:15px;border-top:2px solid var(--line);padding:24px max(5vw,20px)}@media(max-width:560px){dl div{grid-template-columns:minmax(0,1fr)}}`;
+dl{margin:0;display:grid}dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;border-top:2px solid var(--line);padding:12px 0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}ol{margin:0;padding-left:1.3em;display:grid;gap:8px}.warn{border-left:12px solid #ffcb2e;padding-left:16px}${FOOTER_CSS}@media(max-width:560px){dl div{grid-template-columns:minmax(0,1fr)}}`;
 
 export function skillPage(s, site) {
   const page = pageUrl(site, s.id), whole = single(s), folder = s.repo ? s.url.replace(/\/SKILL\.md$/i, '').replace('/blob/', '/tree/') : s.url;
@@ -33,6 +34,6 @@ export function skillPage(s, site) {
 ${s.risk.length ? `<section class="warn"><h2>Before you use it</h2><p>We found text that ${esc(s.risk.map(x => RISK[x]).join(', '))}. Read the skill first and only go on if you trust the maker.</p></section>` : ''}
 <section><dl>${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
 <section><h2>Add it to Claude</h2>${whole ? '<ol><li>Choose Download for Claude and keep the ZIP file as it is.</li><li>In Claude, open Customize, then Skills.</li><li>Choose +, then Create skill, then Upload a skill.</li><li>Pick the ZIP file. Claude uses the skill when your request fits.</li></ol>' : `<p>This skill has more than one file${s.scripts ? ' and runs scripts' : ''}. Get the whole folder from <a href="${esc(folder)}" rel="noopener">the maker's page</a>, put it in a ZIP file and upload that in Claude under Customize, then Skills.</p>`}</section>
-<section><h2>Get suggestions like this in your chat</h2><p>Skilltective finds the skill that fits your request, in Claude, ChatGPT and Copilot.</p><div class="go"><a class="btn" href="/#install">Add Skilltective to your chat</a></div></section></div></main>
-<footer><div class="in"><p>Skills belong to their makers and keep their own licence. Made this one? <a href="/#add">Update it or take it out</a>.</p></div></footer></body></html>`;
+<section><h2>Get suggestions like this in your chat</h2><p>Skilltective finds the skill that fits your request, in Claude, ChatGPT and Copilot.</p><div class="go"><a class="btn" href="/#install">Add Skilltective to your chat</a></div></section><p>Did you make this skill? <a href="/#add">Update it or take it out</a>.</p></div></main>
+${FOOTER}</body></html>`;
 }
