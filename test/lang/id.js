@@ -1,0 +1,17 @@
+export default [
+  ['Tolong buatkan iklan lowongan kerja untuk perawat di klinik kami', /job-post|recruit|hiring/],
+  ['Periksa kontrak sewa ini dan tandai klausul yang berisiko', /contract|legal|risk/],
+  ['Buatkan grafik dari data penjualan di file Excel ini', /xlsx|chart|viz|visuali|excel/],
+  ['Saya butuh presentasi 10 slide untuk calon investor', /pptx|slide|deck|presentation|pitch|investor/],
+  ['Bandingkan harga pesaing kita dalam bentuk tabel', /compet|pricing/],
+  ['Kode Python saya error terus, tolong perbaiki', /debug|bug|fix/],
+  ['Rangkum rekaman rapat tadi pagi jadi notulen', /meeting|transcri|notes|minutes/],
+  ['Tulis cold email ke calon klien di bidang properti', /cold|outreach|prospect|email/],
+  ['Banyak pelanggan berhenti berlangganan, gimana cara mengatasinya?', /churn|retention/],
+  ['Bikinin ide konten Instagram buat toko kue gue selama sebulan', /social|content|instagram/],
+  ['Gabungkan tiga file PDF jadi satu', /pdf/],
+  ['Buat kuesioner kepuasan pelanggan', /survey/],
+  ['Apa ibukota Prancis?', null],
+  ['Resep rendang yang enak dong', null],
+  ['Cuaca di Bandung besok gimana?', null],
+];

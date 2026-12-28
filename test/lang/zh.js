@@ -1,0 +1,17 @@
+export default [
+  ['帮我写一份高级护士的招聘启事', /job-post|recruit|hiring/],
+  ['请审核这份供应商合同，标出有风险的条款', /contract|legal/],
+  ['把这个Excel表格里的销售数据做成图表', /xlsx|chart|viz|visuali|dashboard/],
+  ['幫我做一份給投資人看的簡報，大約十頁投影片', /pptx|slide|deck|presentation|pitch/],
+  ['分析一下我们三个主要竞争对手的定价策略', /compet|pricing/],
+  ['我的Python代码报错了，帮我找出bug并修复', /debug|bug|fix/],
+  ['把今天的会议录音整理成会议纪要和待办事项', /meeting|transcri|notes/],
+  ['写一封开发信给潜在客户，语气专业一点', /cold|outreach|prospect|email/],
+  ['用户流失率太高了，怎么提高留存？', /churn|retention/],
+  ['幫我想十個新創公司的品牌名稱和網域名稱', /domain|name|naming|brand/],
+  ['把两个PDF文件合并成一个', /pdf/],
+  ['为我们的App设计一个用户满意度调查问卷', /survey/],
+  ['中国的首都是哪里？', null],
+  ['红烧肉怎么做才好吃', null],
+  ['明天上海天气怎么样，会下雨吗', null],
+];

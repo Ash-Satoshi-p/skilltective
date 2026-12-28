@@ -1,0 +1,206 @@
+{
+ "name": {
+  "message": "Skilltective"
+ },
+ "description": {
+  "message": "Toont tijdens het typen welke AI-skills bij je prompt passen, met beoordelingen. In Claude, ChatGPT en Copilot."
+ },
+ "chip_one": {
+  "message": "skill past"
+ },
+ "chip_many": {
+  "message": "skills passen"
+ },
+ "chip_label": {
+  "message": "$P1$ $P2$ bij je prompt. Open de lijst",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "panel_label": {
+  "message": "Skills die bij je prompt passen"
+ },
+ "fit_strong": {
+  "message": "past goed"
+ },
+ "fit_fair": {
+  "message": "kan passen"
+ },
+ "needs_text": {
+  "message": "werkt in elke chat"
+ },
+ "needs_files": {
+  "message": "heeft extra bestanden"
+ },
+ "needs_code": {
+  "message": "draait scripts of opdrachten"
+ },
+ "unchecked": {
+  "message": "niet nagekeken"
+ },
+ "unchecked_help": {
+  "message": "Deze skill komt uit een openbare lijst. Wij hebben de tekst niet gelezen."
+ },
+ "gh_one": {
+  "message": "1 GitHub-ster"
+ },
+ "gh_many": {
+  "message": "$P1$ GitHub-sterren",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_thousand": {
+  "message": "$P1$ k GitHub-sterren",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_million": {
+  "message": "$P1$ mln GitHub-sterren",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_help": {
+  "message": "Populariteit van de GitHub-map, geen beoordeling van deze skill"
+ },
+ "rated": {
+  "message": "gebruikers: $P1$ van 5 ($P2$×)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "not_rated": {
+  "message": "nog niet beoordeeld door gebruikers"
+ },
+ "your_rating": {
+  "message": "Jouw beoordeling"
+ },
+ "n_of_5": {
+  "message": "$P1$ van 5 sterren",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "rate_failed": {
+  "message": "Je beoordeling is niet opgeslagen. Probeer het opnieuw."
+ },
+ "use": {
+  "message": "Zet in prompt"
+ },
+ "used": {
+  "message": "Staat in je prompt"
+ },
+ "download": {
+  "message": "Download"
+ },
+ "read": {
+  "message": "Lees eerst"
+ },
+ "loading": {
+  "message": "Laden…"
+ },
+ "too_long": {
+  "message": "Deze skill is te lang voor het invoerveld. Hij is gedownload, zodat je hem als bijlage kunt toevoegen."
+ },
+ "err_gone": {
+  "message": "Deze skill staat niet meer op dit adres. De maker heeft hem verplaatst of verwijderd. Kies een andere."
+ },
+ "err_net": {
+  "message": "GitHub reageert niet. Controleer je verbinding en probeer het opnieuw."
+ },
+ "err_insert": {
+  "message": "De tekst kwam niet volledig in het invoerveld. Controleer je prompt, of kies Download en voeg het bestand toe."
+ },
+ "err_field": {
+  "message": "Het invoerveld is weg. Klik erin en probeer het opnieuw."
+ },
+ "foot": {
+  "message": "Skills zijn van derden. Lees ze voordat je verstuurt."
+ },
+ "warn_remote": {
+  "message": "Haalt code van internet en voert die uit."
+ },
+ "warn_destructive": {
+  "message": "Bevat opdrachten die iets verwijderen."
+ },
+ "warn_secrets": {
+  "message": "Vraagt om API-sleutels."
+ },
+ "warn_override": {
+  "message": "Probeert instructies te omzeilen."
+ },
+ "insert_intro": {
+  "message": "Gebruik voor deze taak de werkwijze uit de skill \"$P1$\" hieronder. Mijn vraag hierboven gaat altijd voor.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "insert_source": {
+  "message": "Bron: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pop_on": {
+  "message": "Skills tonen tijdens het typen"
+ },
+ "pop_server": {
+  "message": "Adres voor gedeelde beoordelingen (optioneel)"
+ },
+ "pop_save": {
+  "message": "Opslaan"
+ },
+ "pop_private": {
+  "message": "Je prompt wordt op deze computer vergeleken en niet verstuurd."
+ },
+ "pop_reload": {
+  "message": "Geen knop boven het invoerveld? Herlaad het tabblad één keer na installeren of bijwerken."
+ },
+ "pop_local": {
+  "message": "Alleen je eigen beoordelingen, op deze computer."
+ },
+ "pop_bad": {
+  "message": "Dit adres klopt niet."
+ },
+ "pop_https": {
+  "message": "Gebruik een https-adres."
+ },
+ "pop_denied": {
+  "message": "Geen toestemming gegeven."
+ },
+ "pop_connected": {
+  "message": "Verbonden, $P1$ skills.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pop_none": {
+  "message": "Geen Skilltective-server gevonden op dit adres."
+ }
+}

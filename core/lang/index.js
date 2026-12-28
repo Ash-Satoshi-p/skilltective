@@ -1,0 +1,23 @@
+// Alle taalmodules. Een nieuwe taal toevoegen: bestand maken volgens docs/taalmodule.md en hier importeren.
+import nl from './nl.js';
+import de from './de.js';
+import fr from './fr.js';
+import es from './es.js';
+import it from './it.js';
+import pt from './pt.js';
+import pl from './pl.js';
+import tr from './tr.js';
+import sv from './sv.js';
+import da from './da.js';
+import nb from './nb.js';
+import ro from './ro.js';
+import ru from './ru.js';
+import uk from './uk.js';
+import ar from './ar.js';
+import zh from './zh.js';
+import ja from './ja.js';
+import ko from './ko.js';
+import hi from './hi.js';
+import id from './id.js';
+import hil from './hil.js';
+export const LANGS = [nl, de, fr, es, it, pt, pl, tr, sv, da, nb, ro, ru, uk, ar, zh, ja, ko, hi, id, hil];

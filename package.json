@@ -1,0 +1,27 @@
+{
+  "name": "skilltective",
+  "version": "0.4.0",
+  "description": "Finds the right AI skill for your task, inside Claude, ChatGPT and Copilot.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/node.js",
+    "build": "node scripts/build-extension.js",
+    "vercel": "node scripts/pack-vercel.js",
+    "test": "node --test test/*.test.js",
+    "talen": "node test/langlib.js",
+    "bibliotheek": "node --max-old-space-size=8000 scripts/build-library.js"
+  },
+  "devDependencies": {
+    "yaml": "^2.5.0",
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "homepage": "https://www.skilltective.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ash-Satoshi-p/skilltective.git"
+  }
+}

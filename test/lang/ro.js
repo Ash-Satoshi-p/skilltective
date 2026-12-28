@@ -1,0 +1,17 @@
+export default [
+  ['Scrie un anunț de angajare pentru un bucătar la restaurantul nostru din Cluj', /job-post|draft-offer|recruit/],
+  ['Fă-mi o prezentare PowerPoint despre rezultatele vânzărilor din trimestrul trei', /pptx|slides|ppt|presentation/],
+  ['Rezumă notițele de la ședință și extrage sarcinile', /meeting|summar|notes/],
+  ['Verifică acest acord de confidențialitate și spune-mi ce riscuri are', /nda|contract/],
+  ['Cum fac ca site-ul meu să apară mai sus în Google?', /seo/],
+  ['Codul meu Python dă o eroare, ajută-mă să găsesc bug-ul', /debug|diagnos|bug|fix/],
+  ['Analizează concurența pentru o firmă de curățenie', /compet/],
+  ['Scrie un e-mail politicos despre o factură neplătită', /invoice/],
+  ['Unește două fișiere PDF într-unul singur', /pdf/],
+  ['Îmbunătățește-mi CV-ul pentru un post de contabil', /resume/],
+  ['Vreau un plan de lecție despre fotosinteză pentru clasa a VI-a', /lesson|train|course|teach/],
+  ['Propune o strategie de preț pentru abonamentul nostru', /pric|monetiz/],
+  ['Care este capitala Australiei?', null],
+  ['Dă-mi o rețetă de sarmale', null],
+  ['Cum va fi vremea mâine la Constanța?', null],
+];

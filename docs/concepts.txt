@@ -1,0 +1,210 @@
+job
+job posting
+job application
+interview candidate
+candidate
+recruiting
+resume
+cover letter resume
+employee
+onboarding
+review
+performance review
+compensation
+copy
+write
+rewrite edit
+improve
+summarize
+translate
+letter
+message
+email newsletter
+email
+report
+meeting notes
+meeting
+conversation
+calendar
+presentation
+slides
+spreadsheet
+table
+chart
+data
+revenue
+sales
+customer
+customer support
+complaint support ticket
+customer journey
+customer profile
+proposal quote
+invoice
+accounting
+financial statement
+budget
+cost
+pricing
+tax
+financial
+investor
+investment
+contract
+nda
+legal
+privacy gdpr compliance
+compliance
+security
+vulnerability
+authentication
+company
+business
+business plan
+strategy
+market
+market research
+competitor
+research
+research question
+scientific
+article
+literature
+source citation
+interview
+survey
+audience persona
+user
+user research
+usability
+accessibility
+design
+brand guidelines
+brand
+color
+image
+video
+captions
+audio
+voice
+poster design
+ad creative
+campaign
+social
+seo
+keyword seo
+traffic
+signup
+form
+landing page
+page
+website
+ecommerce
+app
+code
+bug debugging
+fix
+testing
+build
+database
+query
+integration
+server
+cloud
+deploy
+documentation
+document
+guide documentation
+file
+folder
+organize clean
+merge
+split
+fill
+planning
+project plan
+roadmap plan
+goals okr
+prioritization
+feature
+requirements spec
+idea brainstorm
+brainstorm
+name
+domain name
+launch
+growth
+churn cancellation
+process
+risk
+analysis analyze
+forecast
+statistical
+drug
+patient clinical
+healthcare
+protein
+cell
+gene
+health
+collaboration
+vendor
+inventory
+weekly report
+status update
+stakeholder
+leadership executive
+daily
+follow-up
+cold
+outreach prospecting
+prospect
+lead
+viral
+training course
+workshop
+explain
+art
+music
+animation
+motion
+knowledge base
+faq
+account
+reconciliation
+month close accounting
+variance
+workflow automation
+survey feedback
+data cleaning
+regression statistical
+newsletter
+press release
+grant proposal
+thesis paper
+citation
+podcast
+transcribe transcript
+subtitles captions
+logo design
+icon
+game development
+mobile app
+smart contract
+machine learning model
+api
+docker kubernetes
+refactor
+code review
+commit
+pull request
+user story
+email draft
+lesson plan training
+grammar proofread
+tone of voice
+infographic
+mockup wireframe
+data model
+pentest security
+incident postmortem

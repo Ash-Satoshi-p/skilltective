@@ -1,0 +1,17 @@
+export default [
+  ['Skriv et stillingsopslag til en pædagog i vores børnehave i Aarhus', /job-post|draft-offer|recruit/],
+  ['Lav en PowerPoint om årets salgstal til bestyrelsen', /pptx|slides|ppt|presentation|board/],
+  ['Kan du lave et kort referat af mødet med de vigtigste opgaver?', /meeting|summar|notes/],
+  ['Gennemgå denne fortrolighedsaftale og find risiciene', /nda|contract/],
+  ['Hvordan kommer min webshop højere op på Google?', /seo/],
+  ['Mit Python-script fejler med en fejlmeddelelse, kan du hjælpe med at finde fejlen?', /debug|diagnos|bug|fix/],
+  ['Lav en konkurrentanalyse for vores måltidskasser', /compet/],
+  ['Skriv en venlig rykker til en kunde, der ikke har betalt sin faktura', /invoice/],
+  ['Saml de her to pdf\'er i én fil', /pdf/],
+  ['Gør mit CV bedre til en stilling som projektleder', /resume/],
+  ['Lav en pressemeddelelse om lanceringen af vores nye app', /press|launch/],
+  ['Byg et dashboard over vores nøgletal', /dashboard|kpi|metric/],
+  ['Hvad hedder hovedstaden i Portugal?', null],
+  ['Giv mig en opskrift på frikadeller', null],
+  ['Bliver det godt vejr i Odense i weekenden?', null],
+];

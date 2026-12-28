@@ -1,0 +1,17 @@
+export default [
+  ['看護師の求人票を書いてください', /job-post|recruit|hiring/],
+  ['この業務委託契約書のリスクをチェックして', /contract|legal/],
+  ['エクセルの売上データからグラフを作って', /xlsx|chart|viz|visuali|excel/],
+  ['投資家向けのプレゼン資料を10枚のスライドで作りたい', /pptx|slide|deck|presentation|pitch|investor/],
+  ['競合他社の価格を比較して表にまとめて', /compet|pricing/],
+  ['Pythonのコードがエラーで動かないので直してほしい', /debug|bug|fix/],
+  ['会議の録音から議事録を作成してください', /meeting|transcri|notes|minutes/],
+  ['見込み客への営業メールの下書きをお願いします', /cold|outreach|prospect|email/],
+  ['サブスクの解約率を下げるにはどうすればいい？', /churn|retention/],
+  ['新しいブランドのロゴと配色を考えて', /brand|logo|design|color/],
+  ['PDFを3つのファイルに分割したい', /pdf/],
+  ['顧客満足度のアンケートを作りたいです', /survey/],
+  ['フランスの首都はどこですか', null],
+  ['簡単な肉じゃがのレシピを教えて', null],
+  ['明日の大阪の天気は？', null],
+];

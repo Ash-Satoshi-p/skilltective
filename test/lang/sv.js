@@ -1,0 +1,17 @@
+export default [
+  ['Skriv en platsannons för en undersköterska till vårt äldreboende i Malmö', /job-post|draft-offer|recruit/],
+  ['Gör en PowerPoint-presentation om årets försäljningsresultat', /pptx|slides|ppt|presentation/],
+  ['Sammanfatta mötesanteckningarna och lista vem som ska göra vad', /meeting|summar|notes/],
+  ['Granska det här sekretessavtalet och peka ut riskerna', /nda|contract/],
+  ['Hur syns vår webbutik bättre på Google?', /seo/],
+  ['Min Pythonkod kraschar med ett felmeddelande, kan du felsöka den?', /debug|diagnos|bug|fix/],
+  ['Gör en konkurrentanalys av hemleverans av mat i Sverige', /compet/],
+  ['Skriv en vänlig betalningspåminnelse för en obetald faktura', /invoice/],
+  ['Slå ihop tre pdf-filer till en', /pdf/],
+  ['Förbättra mitt CV inför en tjänst som projektledare', /resume/],
+  ['Prioritera funktionerna i vår backlog inför nästa kvartal', /priorit|backlog|roadmap|sprint/],
+  ['Ta fram en enkät om medarbetarnas trivsel', /survey|feedback/],
+  ['Vad heter huvudstaden i Peru?', null],
+  ['Har du ett bra recept på kanelbullar?', null],
+  ['Blir det regn i Göteborg i helgen?', null],
+];

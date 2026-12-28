@@ -1,0 +1,17 @@
+export default [
+  ['mujhe nurse ki naukri ka vigyapan likhna hai', /job-post|recruit|hiring/],
+  ['ye rent agreement check karo aur jokhim wali sharte batao', /contract|legal|risk/],
+  ['excel me sales ke data se chart bana do', /xlsx|chart|viz|visuali|excel/],
+  ['investors ke liye 10 slide ki presentation banani hai', /pptx|slide|deck|presentation|pitch|investor/],
+  ['mera python code nahi chal raha, error aa raha hai, thik kar do', /debug|bug|fix/],
+  ['meeting ki recording se notes bana ke do', /meeting|transcri|notes|minutes/],
+  ['naye client ko cold email likh do', /cold|outreach|prospect|email/],
+  ['customer subscription cancel kar rahe hai, kaise roke', /churn|retention/],
+  ['meri dukan ke liye logo aur rang design karo', /brand|logo|design|color/],
+  ['do pdf file ko ek me mila do', /pdf/],
+  ['muje apna resume improve karna hai', /resume/],
+  ['grahak ke liye survey banao', /survey/],
+  ['france ki rajdhani kya hai', null],
+  ['paneer butter masala ki recipe batao', null],
+  ['kal delhi me mausam kaisa rahega', null],
+];

@@ -1,0 +1,20 @@
+[
+  {"repo":"anthropics/skills","maker":"Anthropic","official":true},
+  {"repo":"anthropics/knowledge-work-plugins","maker":"Anthropic","official":true},
+  {"repo":"openai/skills","maker":"OpenAI","official":true},
+  {"repo":"microsoft/skills","maker":"Microsoft","official":true},
+  {"repo":"google-labs-code/stitch-skills","maker":"Google Labs","official":true},
+  {"repo":"vercel-labs/agent-skills","maker":"Vercel","official":true},
+  {"repo":"vercel-labs/skills","maker":"Vercel","official":true},
+  {"repo":"huggingface/skills","maker":"Hugging Face","official":true},
+  {"repo":"remotion-dev/skills","maker":"Remotion","official":true},
+  {"repo":"supabase/agent-skills","maker":"Supabase","official":true},
+  {"repo":"trailofbits/skills","maker":"Trail of Bits","official":true},
+  {"repo":"obra/superpowers","maker":"Jesse Vincent","official":false},
+  {"repo":"coreyhaines31/marketingskills","maker":"Corey Haines","official":false},
+  {"repo":"phuryn/pm-skills","maker":"Paweł Huryn","official":false},
+  {"repo":"deanpeters/Product-Manager-Skills","maker":"Dean Peters","official":false},
+  {"repo":"K-Dense-AI/claude-scientific-skills","maker":"K-Dense","official":false},
+  {"repo":"github/awesome-copilot","maker":"awesome-copilot","official":false},
+  {"repo":"ComposioHQ/awesome-claude-skills","maker":"ComposioHQ","official":false,"exclude":["composio-skills/"]}
+]

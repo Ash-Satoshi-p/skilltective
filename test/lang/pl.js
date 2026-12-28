@@ -1,0 +1,17 @@
+export default [
+  ['Napisz ogłoszenie o pracę dla specjalisty ds. księgowości w Krakowie', /job-post|draft-offer|recruit/],
+  ['Przygotuj prezentację w PowerPoincie o wynikach sprzedaży za ostatni kwartał', /pptx|slides|ppt|presentation/],
+  ['Podsumuj notatki ze spotkania i wypisz zadania', /meeting|summar|notes/],
+  ['Sprawdź tę umowę o zachowaniu poufności pod kątem ryzyk', /nda|contract/],
+  ['Jak poprawić pozycję mojego sklepu internetowego w Google?', /seo/],
+  ['Mam błąd w kodzie, aplikacja się wywala, pomóż mi to naprawić', /debug|diagnos|bug|fix/],
+  ['Przeanalizuj moich konkurentów na rynku kosmetyków naturalnych', /compet/],
+  ['Napisz przypomnienie o niezapłaconej fakturze do klienta', /invoice/],
+  ['Połącz trzy pliki PDF w jeden', /pdf/],
+  ['Popraw moje CV, bo aplikuję na stanowisko kierownika projektu', /resume/],
+  ['Ułóż cele OKR dla zespołu marketingu na przyszły rok', /okr|goal/],
+  ['Zaprojektuj ankietę satysfakcji dla pacjentów szpitala', /survey|feedback/],
+  ['Jaka jest stolica Australii?', null],
+  ['Podaj mi przepis na bigos', null],
+  ['Jaka będzie jutro pogoda w Zakopanem?', null],
+];

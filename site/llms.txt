@@ -1,0 +1,49 @@
+# Skilltective
+
+> Skilltective is a free tool that finds the right AI skill (SKILL.md file) for a task. It searches more than 583,000 public skills and works inside Claude, ChatGPT and Copilot, or on its website. No account needed.
+
+An AI skill is a text file with a proven way of working that an AI follows for one kind of task. Skills are written by many different makers and mostly shared on GitHub. Skilltective shows the maker, the GitHub stars of the source, whether the text was checked, and warnings.
+
+## Use it
+
+- [Search on the website](https://www.skilltective.com/): type a task and copy or download the skill. A search can be linked as https://www.skilltective.com/?q=your+task
+- [Connect it to a chat](https://www.skilltective.com/help): MCP server at https://www.skilltective.com/mcp, streamable HTTP, no sign-in
+- [Add your own skill](https://www.skilltective.com/#add)
+- [Privacy](https://www.skilltective.com/privacy)
+
+## Best skills by task
+
+- [Best AI skills for writing job postings](https://www.skilltective.com/best/job-postings): For recruiters and hiring managers who want a clear, honest job ad from a few loose notes.
+- [Best AI skills for recruiting](https://www.skilltective.com/best/recruiting): From finding candidates to a fair shortlist.
+- [Best AI skills for job interviews](https://www.skilltective.com/best/interview-questions): Questions, scorecards and interview plans, so every candidate gets the same fair chance.
+- [Best AI skills for writing a resume](https://www.skilltective.com/best/resumes): For a sharper resume that fits the job you want.
+- [Best AI skills for cover letters](https://www.skilltective.com/best/cover-letters): Letters that connect your own story to one specific job.
+- [Best AI skills for reviewing contracts](https://www.skilltective.com/best/contract-review): To spot risky clauses before you sign. A skill helps you prepare, but it does not replace a lawyer.
+- [Best AI skills for non-disclosure agreements](https://www.skilltective.com/best/nda): To draft or check an NDA. Let a lawyer look at anything important.
+- [Best AI skills for privacy and GDPR](https://www.skilltective.com/best/privacy-gdpr): For privacy policies, data maps and checks on how you handle personal data.
+- [Best AI skills for Excel and spreadsheets](https://www.skilltective.com/best/excel): For workbooks with real formulas, clean tables and charts.
+- [Best AI skills for PowerPoint presentations](https://www.skilltective.com/best/powerpoint): From a first outline to slides you can edit.
+- [Best AI skills for PDF files](https://www.skilltective.com/best/pdf): To read, merge, fill, protect or create PDF files.
+- [Best AI skills for Word documents](https://www.skilltective.com/best/word-documents): For well-formatted Word files, tracked changes and templates.
+- [Best AI skills for data analysis](https://www.skilltective.com/best/data-analysis): To find out what your numbers say, and whether you can trust them.
+- [Best AI skills for charts and data visualization](https://www.skilltective.com/best/data-visualization): For charts that make one point at a glance.
+- [Best AI skills for copywriting](https://www.skilltective.com/best/copywriting): For web pages, ads and product texts that sound like a person wrote them.
+- [Best AI skills for social media posts](https://www.skilltective.com/best/social-media): For posts and content calendars that fit each platform.
+- [Best AI skills for LinkedIn](https://www.skilltective.com/best/linkedin): For posts people read to the end, and a profile that works.
+- [Best AI skills for email marketing](https://www.skilltective.com/best/email-marketing): For welcome series, newsletters and win-back emails.
+- [Best AI skills for cold emails](https://www.skilltective.com/best/cold-email): For a first message that is short, personal and worth a reply.
+- [Best AI skills for SEO](https://www.skilltective.com/best/seo): To find out why a page is hard to find, and what to fix first.
+- [Best AI skills for landing pages](https://www.skilltective.com/best/landing-pages): To build a page with one clear goal, or improve the one you have.
+- [Best AI skills for sales calls](https://www.skilltective.com/best/sales): To walk into a call prepared and walk out with a clear next step.
+- [Best AI skills for market research](https://www.skilltective.com/best/market-research): To understand your market and your competitors before you decide.
+- [Best AI skills for business plans](https://www.skilltective.com/best/business-plan): To turn an idea into a plan you can show to a bank or partner.
+- [Best AI skills for budgets and cash flow](https://www.skilltective.com/best/budgets): To see what is coming in, what is going out and whether it fits.
+- [Best AI skills for project planning](https://www.skilltective.com/best/project-planning): For a plan with clear scope, dates and owners.
+- [Best AI skills for meeting notes](https://www.skilltective.com/best/meeting-notes): To turn a messy transcript into decisions and actions.
+- [Best AI skills for frontend and UI design](https://www.skilltective.com/best/frontend-design): For screens and pages that do not look like every other AI design.
+- [Best AI skills for code review](https://www.skilltective.com/best/code-review): To catch bugs and weak spots before they go live.
+- [Best AI skills for SQL](https://www.skilltective.com/best/sql): To write, explain and speed up queries.
+- [Best AI skills for lesson plans](https://www.skilltective.com/best/lesson-plans): For teachers and trainers who want a clear lesson with goals and activities.
+- [Best AI skills for studying](https://www.skilltective.com/best/studying): For flashcards, practice and a schedule you can keep.
+- [Best AI skills for translation](https://www.skilltective.com/best/translation): For translations that keep the tone, not just the words.
+- [Best AI skills for proofreading](https://www.skilltective.com/best/proofreading): To find mistakes and rough sentences without losing your own voice.

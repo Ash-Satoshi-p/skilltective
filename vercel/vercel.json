@@ -1,0 +1,191 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "regions": [
+    "fra1"
+  ],
+  "functions": {
+    "api/server.js": {
+      "includeFiles": "lib/**",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/.well-known/openai-apps-challenge",
+      "destination": "/api/server?p=/.well-known/openai-apps-challenge"
+    },
+    {
+      "source": "/.well-known/mcp-registry-auth",
+      "destination": "/api/server?p=/.well-known/mcp-registry-auth"
+    },
+    {
+      "source": "/api/find",
+      "destination": "/api/server?p=/api/find"
+    },
+    {
+      "source": "/s/:id/text",
+      "destination": "/api/server?p=/s/:id/text"
+    },
+    {
+      "source": "/indexnow",
+      "destination": "/api/server?p=/indexnow"
+    },
+    {
+      "source": "/directory/mcp",
+      "destination": "/api/server?p=/directory/mcp"
+    },
+    {
+      "source": "/s/:id",
+      "destination": "/api/server?p=/s/:id"
+    },
+    {
+      "source": "/s/:id/download",
+      "destination": "/api/server?p=/s/:id/download"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/server?p=/mcp"
+    },
+    {
+      "source": "/mcp/:key",
+      "destination": "/api/server?p=/mcp/:key"
+    },
+    {
+      "source": "/stats/:key",
+      "destination": "/api/server?p=/stats/:key"
+    },
+    {
+      "source": "/review/:key",
+      "destination": "/api/server?p=/review/:key"
+    },
+    {
+      "source": "/skill/:id",
+      "destination": "/api/server?p=/skill/:id"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/server?p=/health"
+    },
+    {
+      "source": "/sync",
+      "destination": "/api/server?p=/sync"
+    },
+    {
+      "source": "/github/start",
+      "destination": "/api/server?p=/github/start"
+    },
+    {
+      "source": "/github/callback",
+      "destination": "/api/server?p=/github/callback"
+    },
+    {
+      "source": "/api/ratings",
+      "destination": "/api/server?p=/api/ratings"
+    },
+    {
+      "source": "/api/rate",
+      "destination": "/api/server?p=/api/rate"
+    },
+    {
+      "source": "/api/intake",
+      "destination": "/api/server?p=/api/intake"
+    },
+    {
+      "source": "/api/submit",
+      "destination": "/api/server?p=/api/submit"
+    },
+    {
+      "source": "/api/mine",
+      "destination": "/api/server?p=/api/mine"
+    },
+    {
+      "source": "/api/connect",
+      "destination": "/api/server?p=/api/connect"
+    },
+    {
+      "source": "/api/hide",
+      "destination": "/api/server?p=/api/hide"
+    },
+    {
+      "source": "/api/withdraw",
+      "destination": "/api/server?p=/api/withdraw"
+    },
+    {
+      "source": "/api/signout",
+      "destination": "/api/server?p=/api/signout"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/help",
+      "destination": "/help.html"
+    },
+    {
+      "source": "/stats",
+      "destination": "/owner.html"
+    },
+    {
+      "source": "/review",
+      "destination": "/owner.html"
+    },
+    {
+      "source": "/stats/",
+      "destination": "/owner.html"
+    },
+    {
+      "source": "/review/",
+      "destination": "/owner.html"
+    },
+    {
+      "source": "/best",
+      "destination": "/best/index.html"
+    },
+    {
+      "source": "/best/:slug",
+      "destination": "/best/:slug.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/sync",
+      "schedule": "23 3 * * *"
+    },
+    {
+      "path": "/indexnow",
+      "schedule": "41 6 * * *"
+    }
+  ]
+}

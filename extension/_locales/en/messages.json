@@ -1,0 +1,206 @@
+{
+ "name": {
+  "message": "Skilltective"
+ },
+ "description": {
+  "message": "Shows which AI skills fit your prompt while you type, with ratings. In Claude, ChatGPT and Copilot."
+ },
+ "chip_one": {
+  "message": "skill fits"
+ },
+ "chip_many": {
+  "message": "skills fit"
+ },
+ "chip_label": {
+  "message": "$P1$ $P2$ your prompt. Open the list",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "panel_label": {
+  "message": "Skills that fit your prompt"
+ },
+ "fit_strong": {
+  "message": "good fit"
+ },
+ "fit_fair": {
+  "message": "may fit"
+ },
+ "needs_text": {
+  "message": "works in any chat"
+ },
+ "needs_files": {
+  "message": "comes with extra files"
+ },
+ "needs_code": {
+  "message": "runs scripts or commands"
+ },
+ "unchecked": {
+  "message": "not checked"
+ },
+ "unchecked_help": {
+  "message": "This skill comes from a public list. We have not read the text."
+ },
+ "gh_one": {
+  "message": "1 GitHub star"
+ },
+ "gh_many": {
+  "message": "$P1$ GitHub stars",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_thousand": {
+  "message": "$P1$k GitHub stars",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_million": {
+  "message": "$P1$M GitHub stars",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "gh_help": {
+  "message": "Popularity of the GitHub repository, not a rating of this skill"
+ },
+ "rated": {
+  "message": "users: $P1$ out of 5 ($P2$×)",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   },
+   "p2": {
+    "content": "$2"
+   }
+  }
+ },
+ "not_rated": {
+  "message": "no user ratings yet"
+ },
+ "your_rating": {
+  "message": "Your rating"
+ },
+ "n_of_5": {
+  "message": "$P1$ out of 5 stars",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "rate_failed": {
+  "message": "Your rating was not saved. Try again."
+ },
+ "use": {
+  "message": "Add to prompt"
+ },
+ "used": {
+  "message": "In your prompt"
+ },
+ "download": {
+  "message": "Download"
+ },
+ "read": {
+  "message": "Read first"
+ },
+ "loading": {
+  "message": "Loading…"
+ },
+ "too_long": {
+  "message": "This skill is too long for the prompt box. It was downloaded, so you can attach the file."
+ },
+ "err_gone": {
+  "message": "This skill is no longer at this address. The maker moved or deleted it. Pick another one."
+ },
+ "err_net": {
+  "message": "GitHub did not respond. Check your connection and try again."
+ },
+ "err_insert": {
+  "message": "The text did not fully arrive in the prompt box. Check your prompt, or use Download and attach the file."
+ },
+ "err_field": {
+  "message": "The prompt box is gone. Click in it and try again."
+ },
+ "foot": {
+  "message": "Skills are made by others. Read them before you send."
+ },
+ "warn_remote": {
+  "message": "Fetches code from the internet and runs it."
+ },
+ "warn_destructive": {
+  "message": "Contains commands that delete things."
+ },
+ "warn_secrets": {
+  "message": "Asks for API keys."
+ },
+ "warn_override": {
+  "message": "Tries to get around instructions."
+ },
+ "insert_intro": {
+  "message": "For this task, use the method from the skill \"$P1$\" below. My question above always comes first.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "insert_source": {
+  "message": "Source: $P1$",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pop_on": {
+  "message": "Show skills while I type"
+ },
+ "pop_server": {
+  "message": "Address for shared ratings (optional)"
+ },
+ "pop_save": {
+  "message": "Save"
+ },
+ "pop_private": {
+  "message": "Your prompt is compared on this computer and is not sent anywhere."
+ },
+ "pop_reload": {
+  "message": "No button above the prompt box? Reload the tab once after installing or updating."
+ },
+ "pop_local": {
+  "message": "Only your own ratings, on this computer."
+ },
+ "pop_bad": {
+  "message": "This address is not valid."
+ },
+ "pop_https": {
+  "message": "Use an https address."
+ },
+ "pop_denied": {
+  "message": "Permission was not given."
+ },
+ "pop_connected": {
+  "message": "Connected, $P1$ skills.",
+  "placeholders": {
+   "p1": {
+    "content": "$1"
+   }
+  }
+ },
+ "pop_none": {
+  "message": "No Skilltective server found at this address."
+ }
+}

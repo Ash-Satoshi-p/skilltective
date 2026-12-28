@@ -1,0 +1,181 @@
+// Woordenlijsten. Skills zijn vrijwel altijd in het Engels beschreven; prompts vaak niet.
+// Uitbreiden = een regel toevoegen. Sleutels zonder accenten en in kleine letters.
+
+const table = s => Object.fromEntries(s.trim().split('\n').map(l => l.split(':').map(x => x.trim())));
+
+// Engelse varianten (gewicht 0,6). Hier zitten ook bestandsformaten in.
+export const SYN = table(`
+excel: xlsx spreadsheet
+spreadsheet: xlsx excel csv
+powerpoint: pptx presentation slides
+presentation: pptx slides deck
+slides: pptx presentation deck
+deck: pptx presentation slides
+word: docx document
+pdf: pdfs
+document: docx
+job: hiring recruiting role
+recruiting: hiring candidate recruiter
+candidate: hiring recruiting interview
+hiring: recruiting candidate
+resume: cv
+posting: description
+copy: copywriting
+website: web frontend landing
+email: emails newsletter
+newsletter: email
+ad: ads advertising paid
+social: linkedin instagram
+linkedin: social
+instagram: social
+tiktok: social video
+seo: search ranking
+bug: debug error
+debugging: debug bug
+testing: test
+test: testing
+competitor: competitive
+competitive: competitor
+proposal: quote
+invoice: receipt
+contract: agreement
+nda: agreement
+legal: contract compliance
+security: vulnerability audit
+vulnerability: security
+persona: segment
+survey: feedback
+chart: visualization graph plot
+data: dataset
+visualization: chart plot dashboard
+dashboard: visualization
+summarize: summary
+analysis: analyze
+analyze: analysis
+brainstorm: ideation ideas
+idea: brainstorm ideation
+roadmap: planning
+spec: prd requirements
+requirements: prd spec
+prd: requirements spec
+churn: retention cancellation
+retention: churn
+signup: registration conversion
+landing: page conversion
+pricing: price monetization
+revenue: sales
+sales: deal
+lead: prospect
+outreach: cold prospecting
+prospecting: outreach prospect
+video: remotion
+captions: subtitles transcribe
+subtitles: captions
+image: images
+poster: art canvas
+animation: motion
+usability: ux
+accessibility: wcag a11y
+ux: usability
+literature: papers paper
+article: post content
+blog: content article
+scientific: research paper
+financial: finance
+finance: financial
+budget: financial
+forecast: forecasting
+statistical: statistics
+drug: compound molecule
+protein: structure
+deploy: deployment
+database: sql postgres
+sql: query database
+postgres: sql database
+react: frontend
+frontend: ui
+meeting: notes transcript
+calendar: scheduling schedule
+notes: summary
+organize: organizer
+rewrite: edit
+okr: goals
+goals: okr
+launch: gtm
+brand: branding
+`);
+
+export const STOP = new Set((
+  // Engels
+  'a an the and or but if then of to in on at by for from with without into over about as is are was were be been being am do does did doing have has had i me my mine we us our you your it its this that these those he she they them their there here what which who whom how why when where can could should would will shall may might must not no nor so than too very just also only some any all each other more most such own same please help want need like let get got give make made making use using used skill skills whenever via per etc eg ie one two three new good best way thing things up out').split(/\s+/));
+STOP.delete('');
+
+// Tellen mee, maar nauwelijks: ze zeggen weinig over welke skill past.
+export const WEAK = new Set('build create improve write fix check work project business company tool plan page app file message guide process team week day month year simple professional complete full short long clear nice text information example list overview question answer set step part small big large quick fast amsterdam nederland nederlandse dutch english engels product service people run start add change update feature user users time today hour number unit bit lot thank hello hi hey hoi hallo dag bedankt dank'.split(' '));
+
+// Vaste combinaties die woord voor woord verkeerd begrepen worden. [patroon, extra zoekwoorden]
+export const PHRASES = [
+  [/\b(om|omzetten) (naar|in) tekst\b|\buitschrijven\b|\b(audio|podcast|speech|recording) to text\b/, 'transcribe transcript'],
+  [/\bjob description\b/, 'posting hiring'],
+  [/\bunit ?tests?\b/, 'testing coverage'],
+  [/\b(hoger|gevonden|vindbaar|rank\w*|higher) (worden )?(in|on|op) google\b/, 'seo ranking'],
+  [/\bactie ?punten\b|\baction items\b/, 'meeting notes'],
+  [/\bgo[- ]to[- ]market\b/, 'gtm launch'],
+  [/\borganic (traffic|search|visitors)\b|\bsearch (rankings?|traffic|visibility)\b/, 'seo audit'],
+];
+
+// Staat zo'n woord in de naam van een skill maar niet in de prompt, dan is de skill te specifiek (java-debugging bij "mijn code hapert").
+export const NICHE = new Set('java python py ts typescript javascript php kotlin go rust ruby dotnet csharp aspnet aspnetcore swift ios android macos windows linux unity unreal flutter azure aws gcp foundry zoom qdrant arize phoenix quarkus spring springboot react react18 react19 vue nuget oracle postgresql power bi zero canva notion linear figma slack teams copilot github gh hf huggingface sagemaker aks kusto cosmos cosmosdb remotion vercel netlify cloudflare supabase blazor dataverse stitch wiki azureml minecraft arduino solana cairo cosmos algorand ton substrate playwright deal gsap'.split(' ').filter(x => x !== 'zero'));
+
+// Woorden met meer betekenissen. Zonder een van de contextwoorden in de beschrijving gaat een skill waarschijnlijk over iets anders:
+// "resume" als cv heeft cv, career of candidate nodig, anders is het "hervatten".
+export const SENSE = table(`
+resume: cv career candidate applicant ats cover recruiter jobseeker employer
+job: hiring career resume posting recruiter employer candidate description vacancy role
+candidate: hiring interview recruiter recruiting resume applicant talent
+interview: candidate hiring user research customer question job talent
+lead: prospect sales crm outreach qualify qualification inbound marketing generation
+copy: copywriting headline landing marketing persuasive ad tone writing brand
+cold: email outreach prospect sales
+close: accounting month financial ledger period
+statement: financial income cash balance
+chart: data visualization plot graph dashboard bar visualize
+paper: research scientific academic literature journal manuscript citation
+post: social blog linkedin content instagram article
+letter: cover formal business recommendation resume
+ticket: support customer jira helpdesk triage
+support: customer ticket helpdesk service
+caption: subtitle video image srt instagram social
+form: signup pdf web field conversion survey input
+translate: translation language localization multilingual english
+translation: translate language localization multilingual
+contract: agreement legal clause nda terms negotiation
+compensation: salary pay benefit equity band
+review: feedback performance code audit
+article: blog content writing post news journal
+proposal: client sales grant business rfp quote
+quote: proposal client price pricing estimate sales
+meeting: minutes notes agenda transcript action attendee calendar
+tax: accounting return vat deduction filing income
+employee: hr onboarding hire performance people
+story: user agile narrative fiction writing backlog plot
+campaign: marketing ad email launch
+keyword: seo search
+brand: branding identity logo guideline voice marketing
+lesson: teaching student curriculum education classroom teacher learning
+training: course employee learning curriculum workshop model
+drug: pharmaceutical compound clinical medicine
+speech: audio transcription voice text public presentation
+calendar: schedule scheduling event meeting content appointment
+invoice: billing payment accounting receipt vendor
+budget: financial finance spending expense cost
+`);
+
+// Alledaagse onderwerpen: geen reden om een skill voor te stellen.
+export const EVERYDAY = new Set(('recipe cook cooking bake dinner lunch breakfast pasta soup cake pizza food eat drink coffee tea beer wine weather rain snow sunny temperature capital country city river mountain ocean planet moon sun star president king queen movie film actor song singer band joke riddle funny dog cat pet bird horse fish animal sleep tired hungry birthday holiday vacation weekend trip travel hotel flight beach football soccer tennis basketball match score tooth headache wife husband girlfriend boyfriend mother father baby kid friend love happy sad bored lonely old tall far deep population age born die died history war dinosaur world century year month tomorrow yesterday tonight morning evening night france germany spain italy europe africa asia america london paris berlin tokyo rome amsterdam garden plant flower tree car bike train horoscope lottery gift party wedding shopping clothes shoe').split(' '));
+
+// Paren van zwakke woorden die samen wél een taak zijn.
+export const PAIRS = [/\b(business|project|action|content|marketing|work|test|lesson|launch|study|weekly|daily|team) ?plan(ning)?s?\b/, /\buser (stor(y|ies)|research|guide|manual|interview|test|journey|flow)s?\b/, /\b(customer|user) (service|support|feedback)\b/, /\b(landing|web|sales|home|product|pricing) ?pages?\b/, /\b(error|commit) messages?\b/, /\b(process|step by step) (guide|documentation|description)\b/, /\bwork instructions?\b/, /\bto ?do list\b/, /\bproduct (launch|strategy|description|roadmap|requirements?|spec)s?\b/, /\bfeature (request|spec|list)s?\b/, /\bstatus (update|report)s?\b/, /\btext (message|summary)\b/];
+
+// Zwakke woorden die nooit alleen een taak vormen, ook niet als er verder niets staat.
+export const NEVER = new Set('build create improve write fix check work make plan day week month year time today hour number start add change update example list set part small big large quick fast people simple nice clear complete full short long new information question answer thank hello hi hey bit lot unit company app page user users'.split(' '));

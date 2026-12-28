@@ -1,0 +1,17 @@
+export default [
+  ['Skriv en stillingsannonse for en sykepleier i Bergen kommune', /job-post|draft-offer|recruit/],
+  ['Lag en PowerPoint-presentasjon om salgstallene for tredje kvartal', /pptx|slides|ppt|presentation/],
+  ['Oppsummer møtet og lag en liste over hvem som gjør hva', /meeting|summar|notes/],
+  ['Kan du se over denne taushetserklæringen og si hvilke risikoer den har?', /nda|contract/],
+  ['Hvordan får jeg nettsiden min høyere opp på Google?', /seo/],
+  ['Koden min krasjer med en feilmelding, hjelp meg å feilsøke', /debug|diagnos|bug|fix/],
+  ['Analyser konkurrentene våre innen strømsparing', /compet/],
+  ['Skriv en hyggelig purring på en ubetalt faktura', /invoice/],
+  ['Slå sammen to PDF-er til én fil', /pdf/],
+  ['Gjør CV-en min bedre til en jobb som prosjektleder', /resume/],
+  ['Hvorfor sier kundene opp abonnementet sitt, og hva kan vi gjøre?', /churn|retention|cancel/],
+  ['Lag en spørreundersøkelse om trivsel for de ansatte', /survey|feedback/],
+  ['Hva er hovedstaden i Canada?', null],
+  ['Har du en god oppskrift på pinnekjøtt?', null],
+  ['Blir det regn i Tromsø i morgen?', null],
+];

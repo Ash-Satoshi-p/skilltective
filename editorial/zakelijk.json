@@ -1,0 +1,2863 @@
+[
+ {
+  "skill": "genspark-ai/genoffice|job-description",
+  "tasks": [
+   "job description",
+   "job posting",
+   "job vacancy text",
+   "job ad for hiring",
+   "job advertisement",
+   "recruitment ad"
+  ],
+  "why": "Asks what the role must solve, then writes a publishable job description plus screening criteria."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|job-post-builder",
+  "tasks": [
+   "job posting",
+   "job description",
+   "hiring packet",
+   "recruit new employee"
+  ],
+  "why": "Builds the job post, interview guide and offer letter together from one hiring brief."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|interview-prep",
+  "tasks": [
+   "interview questions for candidates",
+   "hiring scorecard",
+   "questions to ask applicants"
+  ],
+  "why": "Gives interviewers a competency-based question bank, scorecard and debrief template."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|hiring-screener",
+  "tasks": [
+   "screen job applicants",
+   "shortlist candidates",
+   "rank job applications",
+   "reject applicant reply"
+  ],
+  "why": "Scores applications only against the stated rubric and drafts replies to every candidate."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|recruiting-pipeline",
+  "tasks": [
+   "recruiting pipeline",
+   "candidate pipeline stages",
+   "time to hire"
+  ],
+  "why": "Simple stage model and metrics for tracking candidates from sourcing to acceptance."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|draft-offer",
+  "tasks": [
+   "job offer letter",
+   "offer letter to candidate"
+  ],
+  "why": "Drafts the full offer letter with package, terms and notes for the hiring manager."
+ },
+ {
+  "skill": "genspark-ai/genoffice|labor-contract",
+  "tasks": [
+   "employment contract",
+   "employment agreement",
+   "freelance contractor agreement",
+   "internship agreement"
+  ],
+  "why": "Picks the right type of work contract first, then drafts it with a signing checklist."
+ },
+ {
+  "skill": "wshobson/agents|employment-contract-templates",
+  "tasks": [
+   "employment contract",
+   "employee handbook",
+   "HR policy"
+  ],
+  "why": "Templates for contracts, handbook and HR policies."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|policy-drafting",
+  "tasks": [
+   "employee policy",
+   "workplace policy",
+   "remote work policy",
+   "leave policy"
+  ],
+  "why": "Scopes an employment policy, checks where the law differs and flags what is unsettled."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|termination-review",
+  "tasks": [
+   "terminate employee",
+   "fire employee",
+   "dismissal of employee",
+   "layoff severance check"
+  ],
+  "why": "Checklist for high-risk flags, severance and final pay before letting someone go."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|onboarding",
+  "tasks": [
+   "new employee onboarding",
+   "onboarding checklist new hire",
+   "first week plan new colleague"
+  ],
+  "why": "Ready pre-start, day one, week one and 30/60/90 plan from a few facts."
+ },
+ {
+  "skill": "genspark-ai/genoffice|onboarding-plan",
+  "tasks": [
+   "new employee onboarding",
+   "30 60 90 day plan",
+   "probation period plan"
+  ],
+  "why": "Detailed 90-day plan with owners, completion criteria and milestones."
+ },
+ {
+  "skill": "genspark-ai/genoffice|performance-review",
+  "tasks": [
+   "performance review",
+   "annual employee appraisal",
+   "self assessment work",
+   "performance evaluation"
+  ],
+  "why": "Maps results to goals and asks for evidence instead of filling gaps with adjectives."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|performance-review",
+  "tasks": [
+   "performance review",
+   "self assessment work",
+   "rating calibration"
+  ],
+  "why": "Covers self-assessment, manager review and calibration templates."
+ },
+ {
+  "skill": "github/awesome-copilot|performance-review-writer",
+  "tasks": [
+   "peer review colleague",
+   "360 feedback",
+   "upward feedback to manager"
+  ],
+  "why": "Handles peer and upward reviews as well as self-assessments, in your own voice."
+ },
+ {
+  "skill": "refoundai/lenny-skills|giving-feedback",
+  "tasks": [
+   "give feedback to employee",
+   "difficult conversation",
+   "constructive criticism colleague"
+  ],
+  "why": "Prepares the conversation with proven feedback frameworks and roleplay."
+ },
+ {
+  "skill": "refoundai/lenny-skills|fixing-underperforming-teams",
+  "tasks": [
+   "underperforming employee",
+   "improvement plan employee",
+   "struggling team"
+  ],
+  "why": "Separates skill, will and leadership causes and ends in a recovery plan."
+ },
+ {
+  "skill": "refoundai/lenny-skills|coaching-development",
+  "tasks": [
+   "coach employee",
+   "employee development plan",
+   "mentoring team members"
+  ],
+  "why": "Turns skill gaps into a concrete coaching approach."
+ },
+ {
+  "skill": "refoundai/lenny-skills|managing-up",
+  "tasks": [
+   "communicate with my boss",
+   "manage up"
+  ],
+  "why": "Helps structure updates and disagreement with your own manager."
+ },
+ {
+  "skill": "refoundai/lenny-skills|building-a-promotion-case",
+  "tasks": [
+   "ask for promotion",
+   "promotion case"
+  ],
+  "why": "Collects proof of impact and gaps before you ask for a promotion."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|comp-analysis",
+  "tasks": [
+   "salary benchmark",
+   "compensation bands",
+   "what to pay a role"
+  ],
+  "why": "Structured benchmark and band analysis, also from an uploaded sheet."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|payroll-prep",
+  "tasks": [
+   "prepare payroll",
+   "timesheet hours payroll"
+  ],
+  "why": "Totals hours per person and flags anomalies before payroll runs; works from a spreadsheet."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|people-report",
+  "tasks": [
+   "headcount report",
+   "employee turnover analysis",
+   "HR analytics",
+   "attrition report"
+  ],
+  "why": "Turns HR data into headcount, attrition and diversity reports."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|org-planning",
+  "tasks": [
+   "organisation structure",
+   "org chart",
+   "headcount plan",
+   "reorganise team"
+  ],
+  "why": "Plans structure, headcount and hiring order with sensible benchmarks."
+ },
+ {
+  "skill": "refoundai/lenny-skills|team-culture",
+  "tasks": [
+   "team culture",
+   "employee engagement",
+   "team morale"
+  ],
+  "why": "Practical questions and frameworks for building culture."
+ },
+ {
+  "skill": "slavingia/skills|company-values",
+  "tasks": [
+   "company values",
+   "core values of business"
+  ],
+  "why": "Helps write specific, non-generic company values."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|policy-lookup",
+  "tasks": [
+   "explain company policy",
+   "leave entitlement question",
+   "expense policy question"
+  ],
+  "why": "Answers staff questions in plain language from a pasted handbook."
+ },
+ {
+  "skill": "jezweb/claude-skills|resume-cover-letter",
+  "tasks": [
+   "resume cv",
+   "write cv",
+   "create resume",
+   "curriculum vitae"
+  ],
+  "why": "Writes a CV or cover letter and respects regional format differences."
+ },
+ {
+  "skill": "genspark-ai/genoffice|resume-polisher",
+  "tasks": [
+   "improve cv",
+   "improve weak resume",
+   "resume cv",
+   "rewrite resume",
+   "review cv"
+  ],
+  "why": "Diagnoses the gap with the target job first, then rewrites without inventing experience."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|resume-tailor",
+  "tasks": [
+   "tailor resume to job",
+   "adapt cv to vacancy",
+   "customize resume"
+  ],
+  "why": "Section-by-section method for matching a CV to one vacancy truthfully."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|resume-ats-optimizer",
+  "tasks": [
+   "ats resume",
+   "resume keywords applicant tracking",
+   "cv not getting interviews"
+  ],
+  "why": "Checks format and keyword match against applicant tracking systems."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|resume-bullet-writer",
+  "tasks": [
+   "resume bullet points",
+   "quantify achievements cv"
+  ],
+  "why": "Turns duties into achievement statements with metrics."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|academic-cv-builder",
+  "tasks": [
+   "academic cv",
+   "cv for university position"
+  ],
+  "why": "Follows academic conventions for publications, grants and teaching."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|executive-resume-writer",
+  "tasks": [
+   "executive resume",
+   "senior leadership cv"
+  ],
+  "why": "Focused on director and board-level profiles."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|cover-letter-generator",
+  "tasks": [
+   "cover letter",
+   "motivation letter for job",
+   "application letter"
+  ],
+  "why": "Complete structure, openings and gap handling for a personal letter."
+ },
+ {
+  "skill": "genspark-ai/genoffice|interview-coach",
+  "tasks": [
+   "job interview preparation",
+   "prepare me for job interview",
+   "interview candidate preparation",
+   "mock interview",
+   "star answers"
+  ],
+  "why": "Predicts the questions from CV and vacancy and scripts honest answers."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|interview-prep-generator",
+  "tasks": [
+   "job interview preparation",
+   "star stories",
+   "questions to ask interviewer"
+  ],
+  "why": "Builds a bank of STAR stories from your own CV."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|salary-negotiation-prep",
+  "tasks": [
+   "salary negotiation",
+   "negotiate job offer",
+   "counter offer salary"
+  ],
+  "why": "Market research, strategy and scripts for the conversation."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|offer-comparison-analyzer",
+  "tasks": [
+   "compare job offers",
+   "which job offer to accept"
+  ],
+  "why": "Weighs total pay and personal priorities side by side."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|career-changer-translator",
+  "tasks": [
+   "career change",
+   "transferable skills",
+   "switch careers"
+  ],
+  "why": "Translates experience to a new field and explains the why."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|job-description-analyzer",
+  "tasks": [
+   "analyse job posting",
+   "should I apply for job",
+   "job match score"
+  ],
+  "why": "Scores your fit with a vacancy and shows the gaps."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|reference-list-builder",
+  "tasks": [
+   "job references list",
+   "professional references"
+  ],
+  "why": "Chooses, formats and briefs references."
+ },
+ {
+  "skill": "paramchoudhary/resumeskills|linkedin-profile-optimizer",
+  "tasks": [
+   "linkedin profile",
+   "linkedin headline",
+   "linkedin about section"
+  ],
+  "why": "Covers every profile section with recruiters in mind."
+ },
+ {
+  "skill": "sergebulaev/linkedin-skills|linkedin-profile-optimizer",
+  "tasks": [
+   "linkedin profile",
+   "linkedin profile audit"
+  ],
+  "why": "Scores nine profile parts and rewrites the weak ones."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|cold-email",
+  "tasks": [
+   "cold email",
+   "cold outreach",
+   "sales email to prospect",
+   "follow up email no reply"
+  ],
+  "why": "Covers opener, ask, follow-ups and deliverability in depth."
+ },
+ {
+  "skill": "n8n-io/n8n|cold-email",
+  "tasks": [
+   "cold email",
+   "cold email subject line"
+  ],
+  "why": "Compact version that works straight away with whatever you give it."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|draft-outreach",
+  "tasks": [
+   "outreach message to prospect",
+   "re-engage lost prospect",
+   "outreach sequence"
+  ],
+  "why": "Personalised outreach or multi-touch sequence that also works without a CRM."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|prospecting",
+  "tasks": [
+   "find prospects",
+   "sales prospecting",
+   "b2b lead list",
+   "qualify leads"
+  ],
+  "why": "From ideal customer to a scored, verified lead sheet, with compliance limits."
+ },
+ {
+  "skill": "ComposioHQ/awesome-claude-skills|lead-research-assistant",
+  "tasks": [
+   "find leads",
+   "lead generation",
+   "target companies for sales"
+  ],
+  "why": "Finds matching companies and suggests an approach for each."
+ },
+ {
+  "skill": "slavingia/skills|first-customers",
+  "tasks": [
+   "first customers",
+   "get first clients"
+  ],
+  "why": "Step-by-step plan for the first hundred customers."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|call-summary",
+  "tasks": [
+   "sales call summary",
+   "follow up after client call",
+   "customer call notes"
+  ],
+  "why": "Turns a pasted transcript into follow-up mail, internal summary and CRM updates."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|company-research",
+  "tasks": [
+   "research company before meeting",
+   "company profile",
+   "company background research"
+  ],
+  "why": "Structured company brief from publicly available sources."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|handle-objection",
+  "tasks": [
+   "sales objection",
+   "client says too expensive",
+   "respond to pushback price"
+  ],
+  "why": "Works out what the objection really means and builds the answer from pasted context."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|sales-enablement",
+  "tasks": [
+   "sales deck",
+   "sales one pager",
+   "demo script",
+   "sales talk track",
+   "objection handling document"
+  ],
+  "why": "Complete guidance for collateral that salespeople actually use."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|sales-value-narrative",
+  "tasks": [
+   "sales pitch",
+   "value story for buyers",
+   "why buy now"
+  ],
+  "why": "Why change, why now, why us, with claims that can be proven."
+ },
+ {
+  "skill": "jezweb/claude-skills|proposal-writer",
+  "tasks": [
+   "client proposal",
+   "quote for client",
+   "statement of work",
+   "quotation",
+   "price quote"
+  ],
+  "why": "Written for any service business: scope, price presentation, terms."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|proposal-builder",
+  "tasks": [
+   "client proposal",
+   "estimate for job",
+   "quote for client"
+  ],
+  "why": "Turns call notes, photos or an RFP into a costed proposal, also from uploads only."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|rfp-responder",
+  "tasks": [
+   "rfp response",
+   "tender response",
+   "bid for tender",
+   "security questionnaire"
+  ],
+  "why": "Splits mandatory from weighted requirements and helps decide whether to bid."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|pipeline-review",
+  "tasks": [
+   "sales pipeline review",
+   "stuck deals",
+   "pipeline health"
+  ],
+  "why": "Checks coverage, ageing and risk from a pipeline export."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|crm-hygiene-check",
+  "tasks": [
+   "clean up crm",
+   "crm data quality"
+  ],
+  "why": "Read-only audit with a fix list; an export is enough."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|revops",
+  "tasks": [
+   "lead scoring",
+   "lead qualification criteria",
+   "crm pipeline stages"
+  ],
+  "why": "Designs lead stages, scoring, routing and handover."
+ },
+ {
+  "skill": "genspark-ai/genoffice|sales-forecast",
+  "tasks": [
+   "sales forecast",
+   "revenue forecast",
+   "predict sales"
+  ],
+  "why": "Trend and seasonality with scenarios, and says when data is too thin."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|forecast",
+  "tasks": [
+   "sales forecast call",
+   "commit best case forecast"
+  ],
+  "why": "Builds the commit and best-case story from a pipeline export."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|account-plan",
+  "tasks": [
+   "key account plan",
+   "account strategy client"
+  ],
+  "why": "Goals, stakeholders, opportunities and risks for one customer."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|win-loss-review",
+  "tasks": [
+   "win loss analysis",
+   "why we lose deals"
+  ],
+  "why": "Finds patterns in won and lost deals from an export and transcripts."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|customer-health",
+  "tasks": [
+   "customer health check",
+   "quarterly business review client",
+   "client at risk"
+  ],
+  "why": "Reads relationship signals and prepares the review agenda."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|renewal-radar",
+  "tasks": [
+   "contract renewals customers",
+   "renewal risk"
+  ],
+  "why": "Lists upcoming renewals with timing and risk."
+ },
+ {
+  "skill": "refoundai/lenny-skills|enterprise-sales-motion",
+  "tasks": [
+   "enterprise sales",
+   "sell to large companies"
+  ],
+  "why": "Procurement, discovery and governance for large buyers."
+ },
+ {
+  "skill": "refoundai/lenny-skills|founder-sales",
+  "tasks": [
+   "founder sales",
+   "learn to sell"
+  ],
+  "why": "For founders who must do the selling themselves."
+ },
+ {
+  "skill": "phuryn/pm-skills|competitive-battlecard",
+  "tasks": [
+   "battlecard",
+   "sales battlecard competitor"
+  ],
+  "why": "Compact battlecard with comparison and objections, from web research."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|marketing-plan",
+  "tasks": [
+   "marketing plan",
+   "marketing strategy",
+   "annual marketing plan"
+  ],
+  "why": "Full plan with channels, budget, team and sequencing."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|campaign-plan",
+  "tasks": [
+   "marketing campaign",
+   "campaign brief",
+   "campaign plan"
+  ],
+  "why": "Brief with audience, messages, channels, calendar and metrics."
+ },
+ {
+  "skill": "genspark-ai/genoffice|campaign-planner",
+  "tasks": [
+   "marketing campaign",
+   "promotional campaign",
+   "promotion event budget"
+  ],
+  "why": "Plan with run-of-show, materials, budget and evaluation template."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|marketing-ideas",
+  "tasks": [
+   "marketing ideas",
+   "low budget marketing",
+   "promote my business"
+  ],
+  "why": "Picks from a large idea library to fit stage and budget."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|copywriting",
+  "tasks": [
+   "website copy",
+   "landing page copy",
+   "homepage text",
+   "sales copy",
+   "headline"
+  ],
+  "why": "Asks for the reader and proof first, then writes supportable copy."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|copy-editing",
+  "tasks": [
+   "edit marketing copy",
+   "proofread copy",
+   "tighten text"
+  ],
+  "why": "Improves existing copy in passes without rewriting it from scratch."
+ },
+ {
+  "skill": "genspark-ai/genoffice|brand-copy",
+  "tasks": [
+   "slogan",
+   "tagline",
+   "brand story"
+  ],
+  "why": "Several tagline and story versions to choose from."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|cro",
+  "tasks": [
+   "improve conversion rate",
+   "landing page not converting",
+   "landing page nobody buys",
+   "optimise landing page",
+   "lead form conversion"
+  ],
+  "why": "Diagnoses page and form problems in order of impact."
+ },
+ {
+  "skill": "github/awesome-copilot|landing-page-conversion-audit",
+  "tasks": [
+   "landing page audit",
+   "landing page review"
+  ],
+  "why": "Every finding names the element, the fault and the fix."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|ads",
+  "tasks": [
+   "google ads",
+   "facebook ads",
+   "meta ads",
+   "paid advertising",
+   "ppc campaign"
+  ],
+  "why": "Covers channel choice, structure, budget and fixing across platforms."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|ad-creative",
+  "tasks": [
+   "ad copy",
+   "advertisement text",
+   "ad headlines",
+   "ad creative"
+  ],
+  "why": "Generates and iterates ad text within platform limits."
+ },
+ {
+  "skill": "github/awesome-copilot|ad-campaign-analyzer",
+  "tasks": [
+   "analyse ad campaign results",
+   "wasted ad spend",
+   "ad performance"
+  ],
+  "why": "Shows what to cut, scale and test from exported data."
+ },
+ {
+  "skill": "ComposioHQ/awesome-claude-skills|competitive-ads-extractor",
+  "tasks": [
+   "competitor ads",
+   "ad library research"
+  ],
+  "why": "Collects and interprets the ads competitors run."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|emails",
+  "tasks": [
+   "email marketing",
+   "welcome email series",
+   "email automation",
+   "nurture sequence",
+   "win back email"
+  ],
+  "why": "Goal, timing and copy per message for automated flows."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|email-sequence",
+  "tasks": [
+   "email marketing",
+   "drip campaign",
+   "email sequence"
+  ],
+  "why": "Full sequence with branches, exits and benchmarks."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|email-subject-lines",
+  "tasks": [
+   "email subject line",
+   "improve open rate"
+  ],
+  "why": "Formulas, preview text and test advice for subject lines."
+ },
+ {
+  "skill": "bytedance/deer-flow|newsletter-generation",
+  "tasks": [
+   "newsletter",
+   "write newsletter",
+   "monthly newsletter",
+   "email newsletter",
+   "weekly digest"
+  ],
+  "why": "Researches, curates and writes a complete issue."
+ },
+ {
+  "skill": "boringmarketer/boring-marketing-skills|newsletter",
+  "tasks": [
+   "newsletter",
+   "newsletter edition"
+  ],
+  "why": "Picks a format and writes a sourced edition in your voice."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|newsletter",
+  "tasks": [
+   "more newsletter subscribers",
+   "monetise newsletter"
+  ],
+  "why": "Growth, retention and revenue plan per list size."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|brand-strategy",
+  "tasks": [
+   "brand strategy",
+   "branding",
+   "build brand"
+  ],
+  "why": "Foundation for purpose, positioning and personality."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|brand-guidelines",
+  "tasks": [
+   "brand guidelines",
+   "brand book",
+   "house style",
+   "corporate identity guide"
+  ],
+  "why": "One document for logo, colour, type, voice and usage."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|brand-voice",
+  "tasks": [
+   "tone of voice",
+   "brand voice",
+   "writing style guide brand"
+  ],
+  "why": "Voice guide with vocabulary, channel variants and examples."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|brand-review",
+  "tasks": [
+   "check text against brand guidelines",
+   "brand consistency"
+  ],
+  "why": "Flags deviations by severity with before and after fixes."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|brand-naming",
+  "tasks": [
+   "brand name",
+   "company name ideas",
+   "business name"
+  ],
+  "why": "Works from a naming strategy and tests each name."
+ },
+ {
+  "skill": "phuryn/pm-skills|product-name",
+  "tasks": [
+   "product name ideas",
+   "name new product"
+  ],
+  "why": "Five reasoned product names linked to brand values."
+ },
+ {
+  "skill": "ComposioHQ/awesome-claude-skills|domain-name-brainstormer",
+  "tasks": [
+   "domain name",
+   "website address ideas"
+  ],
+  "why": "Generates domains and checks what is available."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|rebranding",
+  "tasks": [
+   "rebrand",
+   "brand refresh"
+  ],
+  "why": "Diagnosis, brand equity and rollout plan."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|personal-brand",
+  "tasks": [
+   "personal brand",
+   "thought leadership"
+  ],
+  "why": "Positioning, bio, themes and platforms for a person."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|public-relations",
+  "tasks": [
+   "media pitch",
+   "press coverage",
+   "crisis communication",
+   "journalist"
+  ],
+  "why": "Covers newsworthiness, pitch, release and media lists."
+ },
+ {
+  "skill": "genspark-ai/genoffice|product-launch",
+  "tasks": [
+   "product launch announcement",
+   "launch faq"
+  ],
+  "why": "Launch plan including a ready press release and FAQ."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|launch",
+  "tasks": [
+   "product launch",
+   "launch plan",
+   "launch checklist"
+  ],
+  "why": "Phased launch across owned, rented and borrowed channels."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|events",
+  "tasks": [
+   "organise event",
+   "trade fair booth",
+   "conference",
+   "event planning business"
+  ],
+  "why": "Decides which events are worth it and plans before and after."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|webinar-marketing",
+  "tasks": [
+   "webinar",
+   "virtual event registrations"
+  ],
+  "why": "Plans or rescues a webinar stage by stage."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|referrals",
+  "tasks": [
+   "referral program",
+   "affiliate program",
+   "word of mouth"
+  ],
+  "why": "Rewards, payouts and launch for referral schemes."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|influencer-marketing",
+  "tasks": [
+   "influencer marketing",
+   "creator collaboration",
+   "brand ambassador"
+  ],
+  "why": "Vetting, contracts, briefs and disclosure rules."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|co-marketing",
+  "tasks": [
+   "partnership marketing",
+   "joint campaign partner"
+  ],
+  "why": "Finds partners and structures shared campaigns."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|community-marketing",
+  "tasks": [
+   "online community",
+   "build community"
+  ],
+  "why": "Platform choice, rituals and healthy growth."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|lead-magnets",
+  "tasks": [
+   "lead magnet",
+   "ebook download emails"
+  ],
+  "why": "Chooses and structures a giveaway that brings the right leads."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|offers",
+  "tasks": [
+   "irresistible offer",
+   "service package offer",
+   "guarantee and bonuses"
+  ],
+  "why": "Reworks the offer itself instead of only the text."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|sms",
+  "tasks": [
+   "sms marketing",
+   "text message campaign"
+  ],
+  "why": "Compliance, timing and message templates."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|whatsapp-marketing",
+  "tasks": [
+   "whatsapp marketing",
+   "whatsapp business messages"
+  ],
+  "why": "Setup, broadcast and customer flows for WhatsApp."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|performance-report",
+  "tasks": [
+   "marketing report",
+   "campaign results report",
+   "marketing kpi"
+  ],
+  "why": "Report with metrics, wins, misses and next steps."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|customer-research",
+  "tasks": [
+   "voice of customer",
+   "customer research"
+  ],
+  "why": "Finds and weighs real customer language from interviews and reviews."
+ },
+ {
+  "skill": "arnabbagxd/brand-building-skills|target-audience",
+  "tasks": [
+   "target audience",
+   "buyer persona",
+   "target group"
+  ],
+  "why": "Audience profile with language, motives and who it is not for."
+ },
+ {
+  "skill": "brianrwagner/ai-marketing-skills|case-study-builder",
+  "tasks": [
+   "customer case study",
+   "success story client",
+   "testimonial story"
+  ],
+  "why": "Three lengths of the same case for proposals, social and web."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|content-strategy",
+  "tasks": [
+   "content strategy",
+   "content plan",
+   "blog topics",
+   "editorial calendar"
+  ],
+  "why": "Prioritises topics by customer need and search value."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|draft-content",
+  "tasks": [
+   "blog post marketing",
+   "marketing content"
+  ],
+  "why": "Channel-specific drafts for blog, social, mail, press and cases."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|write-blog",
+  "tasks": [
+   "blog post",
+   "blog article",
+   "seo article"
+  ],
+  "why": "Research, outline and full article aimed at one search intent."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|content-repurposing",
+  "tasks": [
+   "repurpose content",
+   "turn article into posts"
+  ],
+  "why": "Turns one long piece into formats for several channels."
+ },
+ {
+  "skill": "nexscope-ai/amazon-skills|amazon-listing-optimization",
+  "tasks": [
+   "amazon listing",
+   "amazon product title bullets"
+  ],
+  "why": "Builds or audits an Amazon listing from keywords and product facts."
+ },
+ {
+  "skill": "ognjengt/founder-skills|brand-copywriter",
+  "tasks": [
+   "sales page copy",
+   "marketing copy"
+  ],
+  "why": "Writes two versions using different proven frameworks."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|seo-audit",
+  "tasks": [
+   "seo audit",
+   "improve google ranking",
+   "seo website",
+   "organic traffic dropped"
+  ],
+  "why": "Checks technical, on-page and content causes in the right order."
+ },
+ {
+  "skill": "AgriciDaniel/claude-seo|seo",
+  "tasks": [
+   "seo audit",
+   "seo analysis"
+  ],
+  "why": "Broad site analysis across technical, content and schema."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|ai-seo",
+  "tasks": [
+   "ai search visibility",
+   "get cited by chatgpt",
+   "mentioned by chatgpt",
+   "generative engine optimization",
+   "ai overviews"
+  ],
+  "why": "Practical method to be cited in AI answers, including what not to do."
+ },
+ {
+  "skill": "boringmarketer/boring-marketing-skills|keyword-research",
+  "tasks": [
+   "keyword research",
+   "search terms customers use",
+   "keywords for website"
+  ],
+  "why": "Uses free sources first and ends in a short decision queue."
+ },
+ {
+  "skill": "genspark-ai/genoffice|seo-content",
+  "tasks": [
+   "keyword clusters article",
+   "seo content",
+   "search friendly article"
+  ],
+  "why": "Keyword clusters plus an article written on top of them."
+ },
+ {
+  "skill": "AgriciDaniel/claude-seo|seo-local",
+  "tasks": [
+   "local seo",
+   "google business profile",
+   "google maps ranking"
+  ],
+  "why": "Audits profile, citations, reviews and location pages."
+ },
+ {
+  "skill": "boringmarketer/boring-marketing-skills|google-business-profile",
+  "tasks": [
+   "google business profile",
+   "google maps listing"
+  ],
+  "why": "Compares your profile with the top three and writes posts."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|link-building",
+  "tasks": [
+   "backlinks",
+   "link building"
+  ],
+  "why": "Checks whether links are the bottleneck and picks safe tactics."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|schema",
+  "tasks": [
+   "schema markup",
+   "structured data website"
+  ],
+  "why": "Correct JSON-LD types and validation."
+ },
+ {
+  "skill": "AgriciDaniel/claude-seo|seo-hreflang",
+  "tasks": [
+   "international seo",
+   "hreflang",
+   "multilingual website seo"
+  ],
+  "why": "Validates language and region targeting."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|site-architecture",
+  "tasks": [
+   "website structure",
+   "sitemap navigation"
+  ],
+  "why": "Plans pages, navigation, URLs and internal links."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|social",
+  "tasks": [
+   "social media post",
+   "social media strategy",
+   "social media content"
+  ],
+  "why": "Best general guide across platforms, hooks and formats."
+ },
+ {
+  "skill": "jezweb/claude-skills|social-media-posts",
+  "tasks": [
+   "social media post",
+   "facebook post",
+   "linkedin and instagram post"
+  ],
+  "why": "Copy-ready posts that respect limits per platform."
+ },
+ {
+  "skill": "genspark-ai/genoffice|social-media",
+  "tasks": [
+   "social media calendar",
+   "content calendar",
+   "week of posts"
+  ],
+  "why": "Pillars, calendar and a week of finished posts."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|content-calendar",
+  "tasks": [
+   "content calendar",
+   "posting schedule"
+  ],
+  "why": "Content mix, frequency and batch planning."
+ },
+ {
+  "skill": "sergebulaev/linkedin-skills|linkedin-post-writer",
+  "tasks": [
+   "linkedin post",
+   "write linkedin post",
+   "linkedin post hook"
+  ],
+  "why": "Hooks per goal, marks missing opinions and avoids AI tells."
+ },
+ {
+  "skill": "sergebulaev/linkedin-skills|linkedin-content-planner",
+  "tasks": [
+   "linkedin content plan",
+   "linkedin week planning"
+  ],
+  "why": "Seven-day plan with themes, formats and comment targets."
+ },
+ {
+  "skill": "Jakeschincariol/instagram-agent-skill|ig-caption",
+  "tasks": [
+   "instagram caption",
+   "instagram hashtags"
+  ],
+  "why": "Focus on the first line, one ask and search terms."
+ },
+ {
+  "skill": "Jakeschincariol/instagram-agent-skill|ig-plan",
+  "tasks": [
+   "instagram content plan",
+   "what to post instagram"
+  ],
+  "why": "Weekly plan with format, time and engagement round."
+ },
+ {
+  "skill": "Jakeschincariol/instagram-agent-skill|ig-reel",
+  "tasks": [
+   "instagram reel script",
+   "reels hook"
+  ],
+  "why": "Hook options, spoken script and on-screen text."
+ },
+ {
+  "skill": "ootto-ai/claude-content-skills|reel-scripter",
+  "tasks": [
+   "tiktok script",
+   "tiktok video",
+   "short video script"
+  ],
+  "why": "Simple prompt-based script for TikTok, Reels and Shorts."
+ },
+ {
+  "skill": "openclaudia/openclaudia-skills|thread-writer",
+  "tasks": [
+   "twitter thread",
+   "x thread",
+   "tweet"
+  ],
+  "why": "Structure and hooks for threads and posts."
+ },
+ {
+  "skill": "ootto-ai/claude-content-skills|bio-profile-optimizer",
+  "tasks": [
+   "social media bio",
+   "instagram bio"
+  ],
+  "why": "Rewrites bio and pinned posts to win follows."
+ },
+ {
+  "skill": "Jakeschincariol/youtube-agent-skill|yt-script",
+  "tasks": [
+   "youtube script",
+   "youtube video script"
+  ],
+  "why": "Hook options and a full script with retention beats."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|contract-review",
+  "tasks": [
+   "review contract",
+   "check contract before signing",
+   "rental contract",
+   "lease agreement review",
+   "contract risks",
+   "vendor contract review"
+  ],
+  "why": "Plain-language risk read and redlines for people without a lawyer in house."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|review-contract",
+  "tasks": [
+   "review contract",
+   "contract redline",
+   "contract clause analysis"
+  ],
+  "why": "Clause-by-clause review against your standard positions."
+ },
+ {
+  "skill": "genspark-ai/genoffice|contract-drafter",
+  "tasks": [
+   "draft contract",
+   "write agreement",
+   "service agreement",
+   "cooperation agreement"
+  ],
+  "why": "Collects all essentials first and adds a pre-signing risk list."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|contract-and-proposal-writer",
+  "tasks": [
+   "freelance contract",
+   "draft contract",
+   "master services agreement"
+  ],
+  "why": "Templates for US, EU, UK and German-speaking jurisdictions."
+ },
+ {
+  "skill": "phuryn/pm-skills|draft-nda",
+  "tasks": [
+   "draft nda",
+   "non disclosure agreement",
+   "confidentiality agreement"
+  ],
+  "why": "Explains clauses in plain words and marks what needs a lawyer."
+ },
+ {
+  "skill": "genspark-ai/genoffice|nda-drafter",
+  "tasks": [
+   "draft nda",
+   "mutual nda",
+   "non disclosure agreement"
+  ],
+  "why": "Decides one-way or mutual first, with clause notes."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|triage-nda",
+  "tasks": [
+   "review nda",
+   "check nda before signing"
+  ],
+  "why": "Fast green, yellow or red judgement of a received NDA."
+ },
+ {
+  "skill": "phuryn/pm-skills|privacy-policy",
+  "tasks": [
+   "privacy policy",
+   "privacy statement website"
+  ],
+  "why": "Covers data types and jurisdictions, flags legal review points."
+ },
+ {
+  "skill": "sushegaad/claude-skills-governance-risk-and-compliance|gdpr-compliance",
+  "tasks": [
+   "gdpr compliance",
+   "data processing agreement",
+   "dpia",
+   "privacy compliance audit",
+   "data subject request"
+  ],
+  "why": "Covers audits, documents, DPIA and requests in one skill."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|dpa-review",
+  "tasks": [
+   "review data processing agreement",
+   "dpa review"
+  ],
+  "why": "Reviews from the correct side, processor or controller."
+ },
+ {
+  "skill": "genspark-ai/genoffice|terms-of-service",
+  "tasks": [
+   "terms and conditions",
+   "terms of service"
+  ],
+  "why": "Derives the clauses from what the product really does."
+ },
+ {
+  "skill": "zebbern/claude-code-guide|tos-clause-scanner",
+  "tasks": [
+   "unfair terms",
+   "understand terms and conditions consumer",
+   "user agreement risks"
+  ],
+  "why": "Explains risky clauses from the consumer side."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|legal-risk-assessment",
+  "tasks": [
+   "legal risk",
+   "need a lawyer"
+  ],
+  "why": "Weighs severity and likelihood and says when to call a lawyer."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|compliance-check",
+  "tasks": [
+   "regulatory compliance check",
+   "is this allowed by law"
+  ],
+  "why": "Lists applicable rules, approvals and risk areas for a plan."
+ },
+ {
+  "skill": "genspark-ai/genoffice|policy-compliance",
+  "tasks": [
+   "internal compliance policy",
+   "compliance checklist"
+  ],
+  "why": "Writes the policy together with a tick-box checklist."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|demand-draft",
+  "tasks": [
+   "demand letter",
+   "formal notice letter",
+   "letter unpaid debt legal"
+  ],
+  "why": "Drafts a demand letter after a careful pre-send check."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|clearance",
+  "tasks": [
+   "trademark check",
+   "trademark availability"
+  ],
+  "why": "First-pass trademark screen that is clear about its limits."
+ },
+ {
+  "skill": "anthropics/claude-for-legal|marketing-claims-review",
+  "tasks": [
+   "check advertising claims",
+   "marketing claims legal"
+  ],
+  "why": "Sorts claims by what must be proven and suggests rewording."
+ },
+ {
+  "skill": "sushegaad/claude-skills-governance-risk-and-compliance|iso27001",
+  "tasks": [
+   "iso 27001",
+   "information security policy"
+  ],
+  "why": "Gap analysis, policies and controls for certification."
+ },
+ {
+  "skill": "sushegaad/claude-skills-governance-risk-and-compliance|soc2",
+  "tasks": [
+   "soc 2 audit",
+   "soc 2 readiness"
+  ],
+  "why": "Readiness, gaps and policies for SOC 2."
+ },
+ {
+  "skill": "sushegaad/claude-skills-governance-risk-and-compliance|eu-ai-act",
+  "tasks": [
+   "eu ai act",
+   "ai regulation compliance"
+  ],
+  "why": "Classifies risk level and lists the duties that follow."
+ },
+ {
+  "skill": "genspark-ai/genoffice|budget-planner",
+  "tasks": [
+   "annual budget",
+   "department budget",
+   "project budget",
+   "budget spreadsheet"
+  ],
+  "why": "Traceable formulas with assumptions on their own sheet."
+ },
+ {
+  "skill": "genspark-ai/genoffice|personal-finance",
+  "tasks": [
+   "personal budget",
+   "household budget",
+   "savings plan"
+  ],
+  "why": "Monthly budget and savings plan without investment advice."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|cash-flow-snapshot",
+  "tasks": [
+   "cash flow forecast",
+   "liquidity planning",
+   "can I pay salaries next month"
+  ],
+  "why": "30/60/90-day forecast that also runs on a CSV."
+ },
+ {
+  "skill": "wshobson/agents|startup-financial-modeling",
+  "tasks": [
+   "startup financial model",
+   "financial projections",
+   "runway burn rate"
+  ],
+  "why": "Three to five year model with scenarios for young companies."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|variance-analysis",
+  "tasks": [
+   "budget variance",
+   "budget versus actual",
+   "explain cost deviation"
+  ],
+  "why": "Breaks differences into drivers and writes the explanation."
+ },
+ {
+  "skill": "anthropics/financial-services|variance-commentary",
+  "tasks": [
+   "variance commentary",
+   "flux analysis"
+  ],
+  "why": "Short, strict table with driver per line."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|close-management",
+  "tasks": [
+   "month end close",
+   "monthly closing accounting",
+   "year end closing"
+  ],
+  "why": "Task order, dependencies and status per closing day."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|month-end-close",
+  "tasks": [
+   "month end close",
+   "closing checklist accounting"
+  ],
+  "why": "Adds critical path and proof for each reconciliation."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|financial-statements",
+  "tasks": [
+   "profit and loss statement",
+   "balance sheet",
+   "income statement",
+   "prepare financial statements"
+  ],
+  "why": "Prepares the three statements with period comparison."
+ },
+ {
+  "skill": "genspark-ai/genoffice|financial-statement-analysis",
+  "tasks": [
+   "analyse financial statements",
+   "financial ratios",
+   "analyse annual accounts"
+  ],
+  "why": "Reconciles first, then explains ratios for the chosen reader."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|journal-entry-prep",
+  "tasks": [
+   "journal entry",
+   "accruals bookkeeping",
+   "depreciation booking",
+   "debit credit"
+  ],
+  "why": "Standard entries with debits, credits and documentation."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|reconciliation",
+  "tasks": [
+   "bank reconciliation",
+   "reconcile accounts",
+   "ledger reconciliation"
+  ],
+  "why": "Method for matching, ageing and explaining differences."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|invoice-chase",
+  "tasks": [
+   "overdue invoice",
+   "payment reminder",
+   "unpaid invoice email",
+   "dunning"
+  ],
+  "why": "Reminder tone fits each customer; nothing is sent unasked."
+ },
+ {
+  "skill": "ComposioHQ/awesome-claude-skills|invoice-organizer",
+  "tasks": [
+   "organise invoices",
+   "sort receipts",
+   "invoices for tax return"
+  ],
+  "why": "Renames and files a messy folder of invoices and receipts."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|ap-processor",
+  "tasks": [
+   "supplier invoices processing",
+   "accounts payable",
+   "pay bills"
+  ],
+  "why": "Reads bills, codes them and prepares one payment decision."
+ },
+ {
+  "skill": "genspark-ai/genoffice|expense-report",
+  "tasks": [
+   "expense report",
+   "travel expenses claim",
+   "expense reimbursement"
+  ],
+  "why": "Extracts receipts and flags missing, double or over-limit items."
+ },
+ {
+  "skill": "genspark-ai/genoffice|invoice-tax-checklist",
+  "tasks": [
+   "invoice requirements",
+   "vat invoice checklist",
+   "invoice tax questions"
+  ],
+  "why": "Asks every question before invoicing and invents no tax rates."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|tax-season-organizer",
+  "tasks": [
+   "prepare taxes for accountant",
+   "tax documents",
+   "tax return business preparation"
+  ],
+  "why": "Accountant-ready packet; US tax only, other countries get a closed-books packet."
+ },
+ {
+  "skill": "anthropics/financial-services|dcf-model",
+  "tasks": [
+   "business valuation",
+   "dcf valuation",
+   "company worth"
+  ],
+  "why": "Thorough cash-flow valuation with sensitivity tables."
+ },
+ {
+  "skill": "anthropics/financial-services|comps-analysis",
+  "tasks": [
+   "comparable company analysis",
+   "valuation multiples"
+  ],
+  "why": "Peer comparison with operating metrics and multiples."
+ },
+ {
+  "skill": "anthropics/financial-services|3-statement-model",
+  "tasks": [
+   "three statement model",
+   "integrated financial model"
+  ],
+  "why": "Links income statement, balance sheet and cash flow."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|saas-revenue-growth-metrics",
+  "tasks": [
+   "saas metrics",
+   "mrr arr churn"
+  ],
+  "why": "Explains and calculates revenue, retention and growth metrics."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|saas-economics-efficiency-metrics",
+  "tasks": [
+   "unit economics",
+   "ltv cac payback"
+  ],
+  "why": "Unit economics, margin and cash efficiency with benchmarks."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|audit-support",
+  "tasks": [
+   "internal audit controls",
+   "audit preparation finance",
+   "sox controls"
+  ],
+  "why": "Control testing, samples and workpapers."
+ },
+ {
+  "skill": "anthropics/financial-services|dd-checklist",
+  "tasks": [
+   "due diligence checklist",
+   "acquire company"
+  ],
+  "why": "Checklists per workstream with status and red flags."
+ },
+ {
+  "skill": "anthropics/skills|xlsx",
+  "tasks": [
+   "excel spreadsheet",
+   "excel file",
+   "spreadsheet formulas",
+   "excel chart",
+   "csv to excel"
+  ],
+  "why": "Official skill for creating, fixing and checking spreadsheets."
+ },
+ {
+  "skill": "anthropics/skills|pptx",
+  "tasks": [
+   "powerpoint presentation",
+   "pptx slides",
+   "edit powerpoint",
+   "slide deck"
+  ],
+  "why": "Official skill for building and editing PowerPoint files."
+ },
+ {
+  "skill": "anthropics/skills|docx",
+  "tasks": [
+   "word document",
+   "docx",
+   "track changes word",
+   "edit word file",
+   "word template"
+  ],
+  "why": "Official skill for Word files, comments and tracked changes."
+ },
+ {
+  "skill": "anthropics/skills|pdf",
+  "tasks": [
+   "merge pdf",
+   "split pdf",
+   "fill pdf form",
+   "convert pdf",
+   "extract text from pdf",
+   "ocr scanned pdf"
+  ],
+  "why": "Official skill that covers practically every PDF task."
+ },
+ {
+  "skill": "genspark-ai/genoffice|slide-planner",
+  "tasks": [
+   "presentation outline",
+   "powerpoint presentation storyline",
+   "plan presentation slides"
+  ],
+  "why": "Agrees on the story per slide before building anything."
+ },
+ {
+  "skill": "genspark-ai/genoffice|executive-deck",
+  "tasks": [
+   "management presentation",
+   "board presentation",
+   "executive slides"
+  ],
+  "why": "Slide titles carry the conclusion, the body is proof."
+ },
+ {
+  "skill": "genspark-ai/genoffice|business-report",
+  "tasks": [
+   "business report",
+   "write memo",
+   "management report document"
+  ],
+  "why": "Fixed structure with conclusion first and sourced numbers."
+ },
+ {
+  "skill": "anthropics/skills|doc-coauthoring",
+  "tasks": [
+   "write long document together",
+   "decision document"
+  ],
+  "why": "Guided co-writing that ends with a test on a fresh reader."
+ },
+ {
+  "skill": "genspark-ai/genoffice|data-cleaning",
+  "tasks": [
+   "clean excel data",
+   "remove duplicates spreadsheet",
+   "standardise data table"
+  ],
+  "why": "Agrees on rules and logs every change."
+ },
+ {
+  "skill": "genspark-ai/genoffice|kpi-dashboard",
+  "tasks": [
+   "kpi dashboard",
+   "kpi spreadsheet",
+   "target versus actual"
+  ],
+  "why": "Defines each metric before building the dashboard."
+ },
+ {
+  "skill": "googleworkspace/cli|recipe-create-expense-tracker",
+  "tasks": [
+   "google sheets expense tracker",
+   "expense tracker sheet"
+  ],
+  "why": "Quick start when you work in Google Sheets."
+ },
+ {
+  "skill": "genspark-ai/genoffice|meeting-minutes",
+  "tasks": [
+   "meeting minutes",
+   "meeting notes",
+   "minutes from transcript"
+  ],
+  "why": "Separates discussion, decisions and actions and never guesses names."
+ },
+ {
+  "skill": "phuryn/pm-skills|summarize-meeting",
+  "tasks": [
+   "meeting summary",
+   "meeting notes",
+   "summarise meeting"
+  ],
+  "why": "Clean summary with decisions and action items, works in any chat."
+ },
+ {
+  "skill": "product-on-purpose/pm-skills|foundation-meeting-agenda",
+  "tasks": [
+   "meeting agenda",
+   "agenda for meeting",
+   "kickoff meeting agenda"
+  ],
+  "why": "Time-boxed agenda for ten types of meeting."
+ },
+ {
+  "skill": "product-on-purpose/pm-skills|foundation-meeting-recap",
+  "tasks": [
+   "meeting action items",
+   "meeting recap email",
+   "meeting follow up"
+  ],
+  "why": "Recap per topic with owner and date for each action."
+ },
+ {
+  "skill": "product-on-purpose/pm-skills|foundation-meeting-brief",
+  "tasks": [
+   "prepare important meeting",
+   "prepare for client meeting",
+   "meeting preparation"
+  ],
+  "why": "Private prep: positions, questions, answers and asks."
+ },
+ {
+  "skill": "refoundai/lenny-skills|running-meetings",
+  "tasks": [
+   "run better meetings",
+   "too many meetings",
+   "facilitate meeting"
+  ],
+  "why": "Checks which meetings are needed and how to lead them."
+ },
+ {
+  "skill": "ComposioHQ/awesome-claude-skills|meeting-insights-analyzer",
+  "tasks": [
+   "analyse my communication in meetings",
+   "meeting speaking habits"
+  ],
+  "why": "Feedback on how you talk and listen, from transcripts."
+ },
+ {
+  "skill": "genspark-ai/genoffice|email-drafter",
+  "tasks": [
+   "write email",
+   "business email",
+   "reply to email",
+   "professional email",
+   "apology email",
+   "decline email"
+  ],
+  "why": "Clarifies purpose, relation and deadline, in your language and English."
+ },
+ {
+  "skill": "rightnow-ai/openfang|email-writer",
+  "tasks": [
+   "write email",
+   "formal email"
+  ],
+  "why": "Short guide to clear, polite business mail across cultures."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|inbox-manager",
+  "tasks": [
+   "inbox overload",
+   "sort emails",
+   "triage email",
+   "organise inbox"
+  ],
+  "why": "Ranks what needs you and drafts the replies for approval."
+ },
+ {
+  "skill": "odysseus-dev/odysseus|scheduling-coordination",
+  "tasks": [
+   "schedule meeting",
+   "find meeting time",
+   "calendar appointment",
+   "time zones meeting"
+  ],
+  "why": "Tool-neutral steps for availability, time zones and confirmation."
+ },
+ {
+  "skill": "googleworkspace/cli|gws-calendar",
+  "tasks": [
+   "google calendar",
+   "google calendar event"
+  ],
+  "why": "Direct control of Google Calendar."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|draft-response",
+  "tasks": [
+   "reply to customer",
+   "respond to customer complaint",
+   "angry customer",
+   "customer service email",
+   "refund request reply"
+  ],
+  "why": "Adapts tone to the situation, including bad news and refusals."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|ticket-triage",
+  "tasks": [
+   "support ticket triage",
+   "prioritise tickets"
+  ],
+  "why": "Category, priority, route and a first reply per ticket."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|customer-escalation",
+  "tasks": [
+   "escalate customer issue",
+   "escalation support"
+  ],
+  "why": "Packs impact, steps and history for the right team."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|kb-article",
+  "tasks": [
+   "knowledge base article",
+   "help center article",
+   "support faq"
+  ],
+  "why": "Searchable help article from a solved problem."
+ },
+ {
+  "skill": "boringmarketer/boring-marketing-skills|reviews",
+  "tasks": [
+   "reply to google review",
+   "negative review response",
+   "get more reviews"
+  ],
+  "why": "Writes owed replies and sets up a fair review request."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|review-reputation",
+  "tasks": [
+   "online reviews",
+   "reputation management"
+  ],
+  "why": "Bundles reviews, tickets and mail into themes with quotes."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|churn-prevention",
+  "tasks": [
+   "reduce churn",
+   "customer retention",
+   "subscription cancellations"
+  ],
+  "why": "Cancellation flow, save offers and failed payments."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|retention-diagnostic-advisor",
+  "tasks": [
+   "why customers leave",
+   "customer retention analysis"
+  ],
+  "why": "Finds the cause before choosing a retention programme."
+ },
+ {
+  "skill": "phuryn/pm-skills|create-prd",
+  "tasks": [
+   "prd",
+   "product requirements document"
+  ],
+  "why": "Lean, decision-ready template of one to two pages."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|write-spec",
+  "tasks": [
+   "prd",
+   "feature spec",
+   "functional requirements"
+  ],
+  "why": "Asks for goals and non-goals and phases a big request."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|roadmap-update",
+  "tasks": [
+   "product roadmap",
+   "update roadmap"
+  ],
+  "why": "Creates or reshuffles a roadmap in several common formats."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|now-next-later-roadmap",
+  "tasks": [
+   "product roadmap",
+   "now next later roadmap"
+  ],
+  "why": "Roadmap of outcomes with a release plan underneath."
+ },
+ {
+  "skill": "product-on-purpose/pm-skills|define-prioritization-framework",
+  "tasks": [
+   "prioritise features",
+   "rice score",
+   "moscow prioritisation"
+  ],
+  "why": "Scores with several methods and shows where they disagree."
+ },
+ {
+  "skill": "phuryn/pm-skills|prioritize-features",
+  "tasks": [
+   "prioritise backlog",
+   "feature prioritization"
+  ],
+  "why": "Quick top five from a list of ideas."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|user-story",
+  "tasks": [
+   "user story",
+   "acceptance criteria"
+  ],
+  "why": "User stories with testable criteria and clear pitfalls."
+ },
+ {
+  "skill": "phuryn/pm-skills|user-stories",
+  "tasks": [
+   "user story",
+   "backlog items"
+  ],
+  "why": "Compact story format based on INVEST."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|sprint-planning",
+  "tasks": [
+   "sprint planning",
+   "plan sprint"
+  ],
+  "why": "Goal, capacity and must-haves versus stretch."
+ },
+ {
+  "skill": "phuryn/pm-skills|retro",
+  "tasks": [
+   "retrospective",
+   "sprint retro"
+  ],
+  "why": "Leads to a few owned, dated improvements."
+ },
+ {
+  "skill": "genspark-ai/genoffice|okr-planner",
+  "tasks": [
+   "okr",
+   "objectives and key results",
+   "team goals"
+  ],
+  "why": "Separates goals from tasks and makes results measurable."
+ },
+ {
+  "skill": "product-on-purpose/pm-skills|foundation-okr-writer",
+  "tasks": [
+   "okr",
+   "review okrs",
+   "quarterly goals"
+  ],
+  "why": "Coaches and audits OKRs and refuses invented baselines."
+ },
+ {
+  "skill": "phuryn/pm-skills|north-star-metric",
+  "tasks": [
+   "north star metric",
+   "key product metrics"
+  ],
+  "why": "One leading metric with its inputs, checked on seven criteria."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|metrics-review",
+  "tasks": [
+   "product metrics review",
+   "metric dropped"
+  ],
+  "why": "Finds what moved, why and what to do."
+ },
+ {
+  "skill": "phuryn/pm-skills|release-notes",
+  "tasks": [
+   "release notes",
+   "product update announcement"
+  ],
+  "why": "User-facing notes from tickets or changelogs."
+ },
+ {
+  "skill": "phuryn/pm-skills|interview-script",
+  "tasks": [
+   "customer interview questions",
+   "user interview script"
+  ],
+  "why": "Questions about past behaviour, never leading."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|synthesize-research",
+  "tasks": [
+   "analyse customer interviews",
+   "user research synthesis",
+   "customer feedback themes"
+  ],
+  "why": "Ranks themes by frequency and impact."
+ },
+ {
+  "skill": "phuryn/pm-skills|survey-design",
+  "tasks": [
+   "survey",
+   "questionnaire",
+   "customer satisfaction survey",
+   "nps survey"
+  ],
+  "why": "Starts from the decision and tests the questions."
+ },
+ {
+  "skill": "genspark-ai/genoffice|survey-analyst",
+  "tasks": [
+   "analyse survey results",
+   "questionnaire results"
+  ],
+  "why": "Cleans responses, cross-tabs and reports."
+ },
+ {
+  "skill": "phuryn/pm-skills|user-personas",
+  "tasks": [
+   "user persona",
+   "customer persona"
+  ],
+  "why": "Three personas from research data."
+ },
+ {
+  "skill": "phuryn/pm-skills|customer-journey-map",
+  "tasks": [
+   "customer journey",
+   "customer journey map"
+  ],
+  "why": "Stages, emotions and opportunities end to end."
+ },
+ {
+  "skill": "phuryn/pm-skills|ideal-customer-profile",
+  "tasks": [
+   "ideal customer profile",
+   "icp"
+  ],
+  "why": "Derives the best-fit customer from research data."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|senior-pm",
+  "tasks": [
+   "project plan",
+   "project plan milestones",
+   "project charter",
+   "raci matrix",
+   "project management"
+  ],
+  "why": "Templates for charter, RACI, risks and reporting."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|status-report",
+  "tasks": [
+   "project status report",
+   "progress report management"
+  ],
+  "why": "Green, yellow, red report with risks and decisions."
+ },
+ {
+  "skill": "genspark-ai/genoffice|weekly-report",
+  "tasks": [
+   "weekly report",
+   "monthly report work",
+   "weekly update"
+  ],
+  "why": "Sorts loose notes into done, doing, blocked and next."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|stakeholder-update",
+  "tasks": [
+   "stakeholder update",
+   "update for leadership"
+  ],
+  "why": "Same progress, adapted to each audience."
+ },
+ {
+  "skill": "phuryn/pm-skills|stakeholder-map",
+  "tasks": [
+   "stakeholder analysis",
+   "stakeholder map",
+   "communication plan project"
+  ],
+  "why": "Power and interest grid with a communication plan."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|risk-assessment",
+  "tasks": [
+   "risk assessment",
+   "risk register",
+   "risk matrix"
+  ],
+  "why": "General matrix and register for any project or process."
+ },
+ {
+  "skill": "phuryn/pm-skills|pre-mortem",
+  "tasks": [
+   "pre mortem",
+   "what could go wrong project"
+  ],
+  "why": "Imagines failure first and separates real from imagined risks."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|decision-rights-matrix",
+  "tasks": [
+   "raci",
+   "who decides",
+   "decision matrix roles"
+  ],
+  "why": "One accountable person per decision."
+ },
+ {
+  "skill": "refoundai/lenny-skills|high-stakes-decisions",
+  "tasks": [
+   "make difficult decision",
+   "business decision"
+  ],
+  "why": "Frames irreversible choices and reduces bias."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|capacity-plan",
+  "tasks": [
+   "capacity planning",
+   "team workload",
+   "resource planning"
+  ],
+  "why": "Compares load with capacity and shows the choices."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|change-management",
+  "tasks": [
+   "change management",
+   "resistance to change",
+   "new software rollout"
+  ],
+  "why": "ADKAR-based plan with messages and resistance patterns."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|internal-comms",
+  "tasks": [
+   "internal announcement",
+   "announcement to employees",
+   "reorganisation message"
+  ],
+  "why": "Announcement, FAQ and manager points in the right order."
+ },
+ {
+  "skill": "anthropics/skills|internal-comms",
+  "tasks": [
+   "company newsletter",
+   "internal communication",
+   "staff update"
+  ],
+  "why": "Formats for updates, newsletters and FAQs."
+ },
+ {
+  "skill": "genspark-ai/genoffice|sop-writer",
+  "tasks": [
+   "standard operating procedure",
+   "sop",
+   "work instruction",
+   "procedure document"
+  ],
+  "why": "Separates procedure from policy and covers exceptions."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|process-doc",
+  "tasks": [
+   "sop",
+   "business process documentation",
+   "process flowchart",
+   "raci process"
+  ],
+  "why": "Complete process document with owner, steps and exceptions."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|process-optimization",
+  "tasks": [
+   "improve business process",
+   "process bottleneck",
+   "workflow efficiency"
+  ],
+  "why": "Maps the present, finds waste and proposes the new flow."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|vendor-review",
+  "tasks": [
+   "vendor comparison",
+   "compare suppliers",
+   "supplier evaluation",
+   "choose vendor"
+  ],
+  "why": "Total cost, risk and negotiation points per supplier."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|vendor-management",
+  "tasks": [
+   "supplier performance",
+   "vendor scorecard",
+   "sla compliance"
+  ],
+  "why": "Scores existing suppliers and advises keep or replace."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|procurement-optimizer",
+  "tasks": [
+   "reduce purchasing costs",
+   "cut software subscriptions",
+   "procurement spend"
+  ],
+  "why": "Finds the few categories where savings are real."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|inventory-planner",
+  "tasks": [
+   "inventory planning",
+   "reorder stock",
+   "stock levels"
+  ],
+  "why": "Reorder dates and amounts from sales history, also CSV."
+ },
+ {
+  "skill": "refoundai/lenny-skills|time-energy-management",
+  "tasks": [
+   "time management",
+   "prioritise my work",
+   "work overload"
+  ],
+  "why": "Finds time leaks and sets boundaries."
+ },
+ {
+  "skill": "genspark-ai/genoffice|business-plan",
+  "tasks": [
+   "business plan",
+   "business plan for bank",
+   "startup business plan"
+  ],
+  "why": "Fits the reader and keeps story and numbers consistent."
+ },
+ {
+  "skill": "jezweb/claude-skills|strategy-document",
+  "tasks": [
+   "business plan",
+   "strategic plan",
+   "small business strategy"
+  ],
+  "why": "Lean or full plan, SWOT and goals for small firms."
+ },
+ {
+  "skill": "phuryn/pm-skills|swot-analysis",
+  "tasks": [
+   "swot analysis",
+   "strengths weaknesses"
+  ],
+  "why": "Clear SWOT that ends in recommended actions."
+ },
+ {
+  "skill": "genspark-ai/genoffice|swot-strategy",
+  "tasks": [
+   "swot analysis",
+   "pest analysis"
+  ],
+  "why": "Asks which decision it serves, then combines SWOT and PEST."
+ },
+ {
+  "skill": "phuryn/pm-skills|pestle-analysis",
+  "tasks": [
+   "pestle analysis",
+   "macro environment"
+  ],
+  "why": "Six external factors with impact on your business."
+ },
+ {
+  "skill": "phuryn/pm-skills|porters-five-forces",
+  "tasks": [
+   "porter five forces",
+   "industry analysis"
+  ],
+  "why": "Rates each force and its consequence."
+ },
+ {
+  "skill": "phuryn/pm-skills|ansoff-matrix",
+  "tasks": [
+   "ansoff matrix",
+   "growth options"
+  ],
+  "why": "Growth routes ordered by risk."
+ },
+ {
+  "skill": "phuryn/pm-skills|business-model",
+  "tasks": [
+   "business model canvas",
+   "business model"
+  ],
+  "why": "All nine blocks with notes on viability."
+ },
+ {
+  "skill": "phuryn/pm-skills|lean-canvas",
+  "tasks": [
+   "lean canvas",
+   "startup canvas"
+  ],
+  "why": "One-page test of a new business idea."
+ },
+ {
+  "skill": "phuryn/pm-skills|value-proposition",
+  "tasks": [
+   "value proposition",
+   "unique selling point"
+  ],
+  "why": "Six-part template with a worked example."
+ },
+ {
+  "skill": "phuryn/pm-skills|competitor-analysis",
+  "tasks": [
+   "competitor analysis",
+   "competitive landscape",
+   "competitor research",
+   "compare competitors"
+  ],
+  "why": "Five direct competitors and where you can differ."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|competitor-profiling",
+  "tasks": [
+   "competitor analysis",
+   "competitor profile",
+   "competitor pricing research"
+  ],
+  "why": "Dated profiles that keep facts and inference apart."
+ },
+ {
+  "skill": "deanpeters/Product-Manager-Skills|market-landscape-scan",
+  "tasks": [
+   "market research",
+   "market analysis",
+   "industry overview"
+  ],
+  "why": "Maps segments, players and gaps with cited evidence."
+ },
+ {
+  "skill": "phuryn/pm-skills|market-sizing",
+  "tasks": [
+   "market size",
+   "tam sam som",
+   "market potential"
+  ],
+  "why": "Top-down and bottom-up estimates with assumptions."
+ },
+ {
+  "skill": "phuryn/pm-skills|market-segments",
+  "tasks": [
+   "market segmentation",
+   "customer segments"
+  ],
+  "why": "Three to five segments with needs and fit."
+ },
+ {
+  "skill": "coreyhaines31/marketingskills|pricing",
+  "tasks": [
+   "pricing strategy",
+   "set price",
+   "raise prices",
+   "pricing page"
+  ],
+  "why": "Value metric, packages and how to move existing customers."
+ },
+ {
+  "skill": "phuryn/pm-skills|pricing-strategy",
+  "tasks": [
+   "pricing strategy",
+   "competitive pricing"
+  ],
+  "why": "Compares models and willingness to pay."
+ },
+ {
+  "skill": "phuryn/pm-skills|gtm-strategy",
+  "tasks": [
+   "go to market strategy",
+   "enter new market"
+  ],
+  "why": "Channels, message, metrics and launch timeline."
+ },
+ {
+  "skill": "refoundai/lenny-skills|positioning",
+  "tasks": [
+   "positioning",
+   "differentiate from competitors"
+  ],
+  "why": "Finds the real alternative and the value only you have."
+ },
+ {
+  "skill": "refoundai/lenny-skills|international-expansion",
+  "tasks": [
+   "international expansion",
+   "expand abroad"
+  ],
+  "why": "Weighs countries and local adaptation."
+ },
+ {
+  "skill": "emotixco/claude-skills-founder|pitch-deck",
+  "tasks": [
+   "pitch deck",
+   "investor presentation",
+   "investor pitch"
+  ],
+  "why": "Twelve slides with headline, content and speaker notes."
+ },
+ {
+  "skill": "iOfficeAI/OfficeCLI|officecli-pitch-deck",
+  "tasks": [
+   "pitch deck",
+   "fundraising deck powerpoint"
+  ],
+  "why": "Builds the finished PowerPoint, with arcs per sector."
+ },
+ {
+  "skill": "emotixco/claude-skills-founder|fundraise-prep",
+  "tasks": [
+   "raise funding",
+   "find investors",
+   "startup fundraising"
+  ],
+  "why": "Readiness, round size, target list and timeline."
+ },
+ {
+  "skill": "refoundai/lenny-skills|fundraising",
+  "tasks": [
+   "startup fundraising",
+   "bootstrapping or investors"
+  ],
+  "why": "Helps choose the funding route and sharpen the story."
+ },
+ {
+  "skill": "github/awesome-copilot|gtm-board-and-investor-communication",
+  "tasks": [
+   "investor update",
+   "board meeting preparation",
+   "shareholder update"
+  ],
+  "why": "What to tell board and investors, bad news included."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|board-deck-builder",
+  "tasks": [
+   "board deck",
+   "board presentation"
+  ],
+  "why": "Standard order and story for a board pack."
+ },
+ {
+  "skill": "emotixco/claude-skills-founder|validate-idea",
+  "tasks": [
+   "validate business idea",
+   "is my business idea good"
+  ],
+  "why": "Scores the idea and proposes cheap experiments."
+ },
+ {
+  "skill": "slavingia/skills|validate-idea",
+  "tasks": [
+   "validate business idea",
+   "test business idea"
+  ],
+  "why": "Checks demand by selling a manual version first."
+ },
+ {
+  "skill": "jezweb/claude-skills|award-application",
+  "tasks": [
+   "grant application",
+   "award application",
+   "subsidy application",
+   "funding application"
+  ],
+  "why": "Maps your evidence to the selection criteria and word limits."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|grant-rfp-writer",
+  "tasks": [
+   "grant application",
+   "nonprofit grant",
+   "subsidy opportunities"
+  ],
+  "why": "Go or no-go first, then drafts from earlier material."
+ },
+ {
+  "skill": "refoundai/lenny-skills|executive-communication",
+  "tasks": [
+   "present to executives",
+   "convince management"
+  ],
+  "why": "Pyramid-style story for busy decision makers."
+ },
+ {
+  "skill": "hkuds/deeptutor|public-speaking-rehearsal",
+  "tasks": [
+   "speech",
+   "public speaking",
+   "practise presentation",
+   "keynote talk"
+  ],
+  "why": "Structure and rehearsal rounds, works in any chat."
+ },
+ {
+  "skill": "samber/cc-skills|press-release-writer",
+  "tasks": [
+   "press release",
+   "write press release",
+   "news release"
+  ],
+  "why": "Finds the real news angle first and follows regional press conventions."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|invoice-generator",
+  "tasks": [
+   "create invoice",
+   "invoice for client",
+   "make customer invoice",
+   "invoice template"
+  ],
+  "why": "Complete invoice with payment details; tax lines are marked for you to confirm."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|professional-translator",
+  "tasks": [
+   "translate document",
+   "translate text",
+   "translate email",
+   "translation"
+  ],
+  "why": "Keeps tone and meaning and flags phrases that need a choice."
+ },
+ {
+  "skill": "JimLiu/baoyu-skills|baoyu-translate",
+  "tasks": [
+   "translate document",
+   "translate article"
+  ],
+  "why": "Quick, normal or refined translation for longer texts with files."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|complaint-letter",
+  "tasks": [
+   "complaint letter",
+   "complain to company",
+   "ask refund as customer"
+  ],
+  "why": "Facts, demand and deadline in a firm but polite tone."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|demand-letter",
+  "tasks": [
+   "demand letter",
+   "formal demand for payment"
+  ],
+  "why": "Short general version with clear placeholders."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|grant-proposal",
+  "tasks": [
+   "grant proposal",
+   "grant application",
+   "charity funding application"
+  ],
+  "why": "Full structure from need to budget, built around the funder priorities."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|rfp-writer",
+  "tasks": [
+   "write rfp",
+   "request for proposal",
+   "invite suppliers to bid"
+  ],
+  "why": "Weighted criteria so that bids can be compared."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|gantt-roadmap",
+  "tasks": [
+   "gantt chart",
+   "project timeline",
+   "project schedule milestones"
+  ],
+  "why": "Dated tasks, dependencies and milestones as a chart."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|risk-register",
+  "tasks": [
+   "risk register",
+   "project risks"
+  ],
+  "why": "Full register with scoring, heat map, owners and mitigation."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|wedding-speech",
+  "tasks": [
+   "wedding speech",
+   "best man speech",
+   "wedding toast"
+  ],
+  "why": "One story line from laughter to warmth, short enough to hold attention."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|eulogy-writer",
+  "tasks": [
+   "eulogy",
+   "funeral speech"
+  ],
+  "why": "Gentle questions first, then a text that can be read aloud."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|public-speaking-prep",
+  "tasks": [
+   "speech",
+   "anniversary speech",
+   "prepare talk",
+   "public speaking nerves"
+  ],
+  "why": "Structure, opening, close and rehearsal plan for one specific talk."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|ask-for-a-raise",
+  "tasks": [
+   "ask for raise",
+   "pay rise request boss"
+  ],
+  "why": "Evidence, number, timing and exact words for your own boss."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|resignation-letter",
+  "tasks": [
+   "resignation letter",
+   "quit job letter"
+  ],
+  "why": "Short clean letter plus the talk that comes before it."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|reference-letter",
+  "tasks": [
+   "reference letter",
+   "letter of recommendation"
+  ],
+  "why": "Specific evidence instead of empty praise."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|product-description",
+  "tasks": [
+   "product description",
+   "webshop product text",
+   "product listing copy"
+  ],
+  "why": "Benefit-led text with search terms and one answered objection."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|trade-quote-builder",
+  "tasks": [
+   "quote for tradesperson",
+   "painting quote",
+   "construction quote",
+   "quote for renovation work"
+  ],
+  "why": "Internal costing plus a one-page quote with exclusions for trades."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|company-event-ops",
+  "tasks": [
+   "company party",
+   "organise company party",
+   "organise staff event",
+   "team event"
+  ],
+  "why": "Starts from the goal, then budget, suppliers and roles."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|event-budget-plan",
+  "tasks": [
+   "event budget",
+   "budget for event"
+  ],
+  "why": "Includes the costs that people forget and a sized contingency."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|event-run-of-show",
+  "tasks": [
+   "event schedule",
+   "run of show"
+  ],
+  "why": "Minute-by-minute cues with owners and fallbacks."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|expense-policy",
+  "tasks": [
+   "expense policy",
+   "travel policy company"
+  ],
+  "why": "Clear limits and process, with tax points left to check."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|bookkeeping-categorization",
+  "tasks": [
+   "bookkeeping",
+   "chart of accounts",
+   "categorise transactions"
+  ],
+  "why": "Chart of accounts and rules for the tricky cases."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|board-minutes",
+  "tasks": [
+   "board minutes",
+   "shareholder meeting minutes"
+  ],
+  "why": "Formal record with quorum, conflicts and resolutions."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|apology-letter",
+  "tasks": [
+   "apology letter",
+   "apologise to customer"
+  ],
+  "why": "Owns the mistake, names the impact and the remedy."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|layoff-communication",
+  "tasks": [
+   "layoff announcement",
+   "redundancy message to staff"
+  ],
+  "why": "Order, script and wording for hard news with dignity."
+ },
+ {
+  "skill": "mohitagw15856/pm-claude-skills|contract-review",
+  "tasks": [
+   "review contract",
+   "summarise contract"
+  ],
+  "why": "Key terms, flagged and missing clauses and a plain summary."
+ }
+]

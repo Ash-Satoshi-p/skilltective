@@ -1,0 +1,17 @@
+export default [
+  ['Kadıköy\'deki restoranımız için garson iş ilanı metni yazar mısın?', /job-post|draft-offer|recruit/],
+  ['Üçüncü çeyrek satış sonuçlarını anlatan bir PowerPoint sunumu hazırla', /pptx|slides|ppt|presentation/],
+  ['Bu toplantı notlarını özetle ve aksiyon maddelerini çıkar', /meeting|summar|notes/],
+  ['Tedarikçiyle imzalayacağımız gizlilik sözleşmesini riskler açısından incele', /nda|contract/],
+  ['Google\'da üst sıralara çıkmak için web sitemin SEO analizini yap', /seo/],
+  ['Python kodum hata veriyor, hatayı bulup düzeltir misin?', /debug|diagnos|bug|fix/],
+  ['Rakiplerimizi analiz eden bir rapor istiyorum', /compet/],
+  ['Ödenmemiş fatura için müşteriye nazik bir hatırlatma e-postası yaz', /invoice/],
+  ['İki PDF dosyasını birleştir', /pdf/],
+  ['Özgeçmişimi yazılım mühendisi pozisyonu için geliştir', /resume/],
+  ['Abonelik iptallerini azaltmak için ne yapabiliriz?', /churn|retention/],
+  ['Excel\'de aylık bütçe tablosu oluştur', /xlsx|budget|spreadsheet/],
+  ['Avustralya\'nın başkenti neresi?', null],
+  ['Bana kolay bir mercimek çorbası tarifi ver', null],
+  ['Yarın İzmir\'de hava nasıl olacak?', null],
+];

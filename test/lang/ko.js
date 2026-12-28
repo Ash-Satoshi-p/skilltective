@@ -1,0 +1,17 @@
+export default [
+  ['간호사 채용공고를 작성해 주세요', /job-post|recruit|hiring/],
+  ['이 용역계약서 검토하고 독소조항 있는지 봐줘', /contract|legal/],
+  ['엑셀 매출 데이터로 그래프 만들어줘', /xlsx|chart|viz|visuali|excel/],
+  ['투자자용 IR 발표자료 PPT 10장짜리로 만들어줘', /pptx|slide|deck|presentation|pitch|investor/],
+  ['경쟁사 3곳의 가격 정책을 비교해서 표로 정리해줘', /compet|pricing/],
+  ['파이썬 코드에서 자꾸 에러가 나는데 고쳐줘', /debug|bug|fix/],
+  ['회의 녹음 파일로 회의록 작성해줘', /meeting|transcri|notes|minutes/],
+  ['잠재고객에게 보낼 콜드메일 초안 써줘', /cold|outreach|prospect|email/],
+  ['구독 해지율이 높은데 어떻게 하면 줄일 수 있을까요?', /churn|retention/],
+  ['인스타그램에 올릴 카페 홍보글 써줘', /social|content|copy|instagram/],
+  ['PDF 파일 여러 개를 하나로 합쳐줘', /pdf/],
+  ['고객 만족도 설문지 만들어 주세요', /survey/],
+  ['프랑스의 수도는 어디야?', null],
+  ['김치찌개 맛있게 끓이는 법 알려줘', null],
+  ['내일 서울 날씨 어때?', null],
+];

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.skilltective/skilltective",
+  "title": "Skilltective",
+  "description": "Finds the right AI skill for your task among 580,000+ public Agent Skills. Free, no sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.skilltective.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.skilltective.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Ash-Satoshi-p/skilltective",
+    "source": "github"
+  }
+}

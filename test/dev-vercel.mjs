@@ -1,0 +1,19 @@
+// Draait het ingepakte Vercel-pakket lokaal met een echte Postgres (PGlite) en een nagebootste GitHub-aanmelding. node test/dev-vercel.mjs <pakket> <poort> [--dicht]
+import fs from 'node:fs'; import http from 'node:http'; import path from 'node:path'; import { pathToFileURL } from 'node:url';
+import { PGlite } from './edge/node_modules/@electric-sql/pglite/dist/index.js';
+const [, , pack, port, closed] = process.argv, dir = path.resolve(pack), site = `http://localhost:${port}`;
+if (!closed) {
+  const db = new PGlite(); await db.exec('create role anon; create role authenticated; create role service_role bypassrls; grant usage on schema public to anon, authenticated, service_role;'); await db.exec(fs.readFileSync(dir + '/database.sql', 'utf8')); await db.exec('set role service_role'); let line = Promise.resolve();
+  http.createServer(async (q, s) => { let b = ''; for await (const c of q) b += c; line = line.then(async () => { try { const rpc = q.url.match(/\/rpc\/(\w+)$/)?.[1]; if (!rpc) return s.end(JSON.stringify((await db.query('select skill_id,n,sum from skill_rating_totals')).rows)); const a = Object.entries(JSON.parse(b)); const r = (await db.query(`select ${rpc}(${a.map(([k], i) => `${k} => $${i + 1}`).join(', ')}) as r`, a.map(x => x[1]))).rows[0].r; r === null || r === '' ? s.writeHead(204).end() : s.end(JSON.stringify(r)); } catch (e) { console.error(e.message); s.writeHead(500).end(e.message); } }); }).listen(+port + 1);
+  Object.assign(process.env, { SUPABASE_URL: `http://127.0.0.1:${+port + 1}`, SUPABASE_SERVICE_ROLE_KEY: 'sleutel', STATS_KEY: 'a'.repeat(24), GITHUB_CLIENT_ID: 'app', GITHUB_CLIENT_SECRET: 'geheim' });
+  const real = fetch, J = x => new Response(JSON.stringify(x)), names = ['anthropics/skills', 'anthropics/leeg'];
+  globalThis.fetch = async (u, i) => { const x = new URL(u.url || u); if (x.pathname === '/login/oauth/access_token') return J({ access_token: 't' }); if (x.hostname !== 'api.github.com') return real(u, i); if (x.pathname === '/user') return J({ login: 'anthropics' }); if (/^\/users/.test(x.pathname)) return J(names.map(full_name => ({ full_name, owner: { login: 'anthropics' } }))); if (/trees/.test(x.pathname)) return J({ tree: /leeg/.test(x.pathname) ? [] : [{ path: 'a/SKILL.md' }, { path: 'b/SKILL.md' }] }); if (/^\/repos/.test(x.pathname)) return J({ full_name: x.pathname.slice(7), stargazers_count: 7 }); return J({}); };
+}
+process.env.SITE_URL = site; const api = await import(pathToFileURL(dir + '/api/server.js')), rules = JSON.parse(fs.readFileSync(dir + '/vercel.json')).rewrites, type = { html: 'text/html; charset=utf-8', js: 'text/javascript', json: 'application/json', woff2: 'font/woff2', webp: 'image/webp', png: 'image/png', svg: 'image/svg+xml' };
+http.createServer(async (q, s) => {
+  const u = new URL(q.url, site), hit = rules.find(r => new RegExp('^' + r.source.replace(/:\w+/g, '([^/]+)') + '$').test(u.pathname));
+  if (!hit || hit.destination.endsWith('.html')) { if (hit) u.pathname = hit.destination.replace(':slug', u.pathname.split('/')[2]); const f = path.join(dir, 'public', u.pathname === '/' ? 'index.html' : path.normalize(u.pathname)); return fs.existsSync(f) ? s.writeHead(200, { 'Content-Type': type[f.split('.').pop()] || 'text/plain' }).end(fs.readFileSync(f)) : s.writeHead(404).end(); }
+  if (/^\/github\/start/.test(u.pathname) && u.searchParams.has('direct')) u.searchParams.delete('direct');
+  const p = u.pathname; u.pathname = '/api/server'; u.searchParams.set('p', p); const chunks = []; for await (const c of q) chunks.push(c);
+  const r = await api[q.method](new Request(u, { method: q.method, headers: q.headers, body: chunks.length ? Buffer.concat(chunks) : undefined })), h = Object.fromEntries(r.headers); const c = r.headers.getSetCookie(); if (c.length) h['set-cookie'] = c; s.writeHead(r.status, h).end(Buffer.from(await r.arrayBuffer()));
+}).listen(port, () => console.log('klaar', site));

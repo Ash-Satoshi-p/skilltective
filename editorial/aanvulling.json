@@ -1,0 +1,138 @@
+[
+ {
+  "skill": "nowork-studio/notfair-plugin|meta-tags-optimizer",
+  "tasks": [
+   "meta titles and descriptions",
+   "meta tags",
+   "title tags meta descriptions",
+   "seo title description"
+  ],
+  "why": "Doet titels en omschrijvingen samen, met varianten en tekenlimieten."
+ },
+ {
+  "skill": "alirezarezvani/claude-skills|social-content",
+  "tasks": [
+   "twitter thread",
+   "x thread",
+   "tweets",
+   "thread of tweets",
+   "social media post"
+  ],
+  "why": "Haakjes, lengte en vorm per platform, ook draadjes."
+ },
+ {
+  "skill": "affaan-m/ECC|database-migrations",
+  "tasks": [
+   "database migration",
+   "zero downtime migration",
+   "add column to table",
+   "schema change without downtime"
+  ],
+  "why": "Veilige stappen voor schema- en datamigraties."
+ },
+ {
+  "skill": "nexu-io/open-design|docx",
+  "tasks": [
+   "tracked changes word",
+   "suggest changes in word document"
+  ],
+  "why": "Word met wijzigingen bijhouden en opmerkingen."
+ },
+ {
+  "skill": "Significant-Gravitas/AutoGPT|software-test-planning",
+  "tasks": [
+   "test plan",
+   "test strategy",
+   "what to test",
+   "testing plan risks"
+  ],
+  "why": "Compleet testplan, los van een taal of framework."
+ },
+ {
+  "skill": "Significant-Gravitas/AutoGPT|user-interview-guide",
+  "tasks": [
+   "user interview guide",
+   "interview questions for users",
+   "customer interview questions",
+   "research interview guide"
+  ],
+  "why": "Doel, screener, open vragen en notitieformat."
+ },
+ {
+  "skill": "anthropics/claude-cookbooks|analyzing-financial-statements",
+  "tasks": [
+   "analyze financial statements",
+   "financial ratios",
+   "profitability liquidity debt ratio",
+   "annual accounts analysis"
+  ],
+  "why": "Berekent en duidt de gangbare kengetallen."
+ },
+ {
+  "skill": "openai/plugins|gantt-chart-visualization",
+  "tasks": [
+   "gantt chart",
+   "project schedule dependencies",
+   "project timeline"
+  ],
+  "why": "Planning met afhankelijkheden als Gantt."
+ },
+ {
+  "skill": "paperclipai/paperclip|design-critique",
+  "tasks": [
+   "design critique",
+   "critique mockup",
+   "feedback on design visual hierarchy"
+  ],
+  "why": "Gestructureerde kritiek op een bestaand ontwerp."
+ },
+ {
+  "skill": "anthropics/knowledge-work-plugins|design-critique",
+  "tasks": [
+   "design critique",
+   "review mockup",
+   "design feedback",
+   "visual hierarchy readability"
+  ],
+  "why": "Feedback op bruikbaarheid, hierarchie en consistentie."
+ },
+ {
+  "skill": "bytedance/deer-flow|systematic-literature-review",
+  "tasks": [
+   "literature review",
+   "review of scientific articles",
+   "find papers and summarize"
+  ],
+  "why": "Zoekt en vat meerdere artikelen samen."
+ },
+ {
+  "skill": "genspark-ai/genoffice|terms-of-service",
+  "tasks": [
+   "terms and conditions",
+   "general terms conditions of sale",
+   "webshop terms",
+   "terms of service"
+  ],
+  "why": "Schrijft voorwaarden op basis van wat je aanbiedt."
+ },
+ {
+  "skill": "sickn33/agentic-awesome-skills|legal-advisor",
+  "tasks": [
+   "terms and conditions",
+   "privacy policy draft",
+   "disclaimer",
+   "legal notice website"
+  ],
+  "why": "Vraagt naar het rechtsgebied en schrijft een concept."
+ },
+ {
+  "skill": "hermes-hq/hodios-dist|respond-to-cease-and-desist",
+  "tasks": [
+   "respond to cease and desist",
+   "received copyright claim",
+   "received demand letter",
+   "reply to infringement claim"
+  ],
+  "why": "Voor wie zelf een claim krijgt, in gewone taal."
+ }
+]
