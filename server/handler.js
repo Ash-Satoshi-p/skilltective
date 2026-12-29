@@ -92,6 +92,8 @@ const DIRECTORY_TOOLS = [
 ];
 const DIRECTORY_INFO = 'Skilltective is a searchable library of public Agent Skills (SKILL.md files) from many makers. search_skills returns matching entries and show_skill displays one as a card. Users read and install a skill themselves from its page on skilltective.com.';
 
+// Haalt mailadressen, links en nummers van zes of meer cijfers uit een ingestuurde vraag.
+const scrub = s => s.replace(/\S+@\S+/g, '[email]').replace(/\b(?:https?:\/\/|www\.)\S+/gi, '[link]').replace(/\+?\d(?:[\s().\/-]?\d){5,}/g, '[number]').replace(/\s+/g, ' ').trim();
 const hash = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('skilltective:' + s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 
 export function createHandler({ library, store, fetchText, exists, limitPerHour = 60, clientIp = () => '', statsKey = '', later = () => {}, site = 'https://www.skilltective.com', github, fetchFrom, proofs = {} }) {
@@ -239,6 +241,7 @@ export function createHandler({ library, store, fetchText, exists, limitPerHour 
         const r = await rpc(m, ctx);
         return r ? json(r, r.error?.code === -32600 ? 400 : 200) : json(null, 202);
       }
+      if (path === '/sync' && req.method === 'GET' && store.clean) await store.clean().catch(e => console.error('feedback', e.message));   // elke nacht: ingestuurde vragen van een half jaar oud weg
       const own = await community.route(req, path.replace(/\/$/, ''), net(ip || ''), async raw => { const { text: t, cut } = await readSome(req.body, 300_000); if (cut) throw Object.assign(new Error('too large'), { status: 413 }); if (raw) return t; const b = JSON.parse(t); return b && typeof b === 'object' ? b : {}; });
       if (own) return own;
       // Zoeken op de website zelf: zonder chat, dus zonder AI die de kandidaten vergelijkt.
@@ -248,6 +251,16 @@ export function createHandler({ library, store, fetchText, exists, limitPerHour 
         await community.refresh(); let list = await findSkills(library, task, [], { limit: 9, direct: true, ratings: await ratings() }); const ok = await Promise.all(list.map(alive)); list = list.filter((_, i) => ok[i]);
         const first = typeof b.id === 'string' ? await find(b.id) : null; if (first) list = [first, ...list.filter(s => s.id !== first.id)];
         count('search', 'other'); return json({ skills: list.slice(0, 5).map(s => ({ id: s.id, name: label(s.name), maker: label(s.maker), official: s.official, description: s.description.slice(0, 400), stars: s.stars, needs: s.needs, checked: s.checked, warnings: s.risk.map(x => RISK[x]), download: single(s) })) });
+      }
+      // Was dit de goede skill? Ja en nee tellen we; de vraag bewaren we alleen na een aparte ja, zonder mailadressen en lange nummers.
+      if (path === '/api/feedback' && req.method === 'POST') {
+        const b = await readJson(req), s = typeof b?.skill === 'string' ? await find(b.skill.slice(0, 200)) : null, answer = b?.answer;
+        if (!s || !['right', 'wrong', 'send'].includes(answer)) return json({ error: 'This answer is not complete.' }, 400);
+        if (!allowed('fb:' + net(ip || ''), 40)) return json({ error: 'That is a lot of answers in one hour. Please try again later.' }, 429);
+        if (answer !== 'send') { count(answer, 'other', s.id); return json({ ok: true }); }
+        const task = typeof b.task === 'string' ? scrub(b.task).slice(0, 300) : ''; if (!task) return json({ error: 'There is no question to send.' }, 400);
+        try { await store.saveWrong(task, s.id); } catch (e) { console.error('feedback', e.message); return json({ error: 'We could not save it. Please try again later.' }, 502); }
+        return json({ ok: true });
       }
       const one = path.match(/^\/s\/([^/]+)(\/download|\/text)?\/?$/);
       if (one && req.method === 'GET') {
@@ -274,7 +287,7 @@ export function createHandler({ library, store, fetchText, exists, limitPerHour 
       // Bewijs dat dit domein van ons is, voor de ChatGPT-directory en het MCP-register.
       const proof = path.match(/^\/\.well-known\/([a-z-]+)$/); if (proof && Object.hasOwn(proofs, proof[1]) && proofs[proof[1]]) return new Response(proofs[proof[1]].trim(), { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
       const st = path.match(/\/stats\/([^/]+)\/?$/);
-      if (st && statsKey.length >= 20 && req.method === 'GET' && await hash(st[1]) === await hash(statsKey)) return new Response(statsPage(await store.usage(30)), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex', 'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'" } });
+      if (st && statsKey.length >= 20 && req.method === 'GET' && await hash(st[1]) === await hash(statsKey)) return new Response(statsPage({ ...await store.usage(30), wrong: await Promise.resolve(store.wrong?.()).catch(() => []) || [] }), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex', 'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'" } });
       if (/\/health\/?$/.test(path)) { await library.ready; return json({ ok: true, skills: library.size(), built: library.meta.built }); }
       return json({ error: 'Not found' }, 404);
     } catch (e) {

@@ -3,9 +3,10 @@ import { memoryUsage } from './usage.js';
 import { memoryCommunity } from './community-memory.js';
 
 export function memoryStore(initial = {}) {
-  const { count, usage } = memoryUsage(), votes = initial;                           // { skillId: { gebruikerHash: sterren } }
+  const { count, usage } = memoryUsage(), votes = initial, wrong = [];                           // { skillId: { gebruikerHash: sterren } }
   return {
     votes, count, usage, community: memoryCommunity(),
+    async saveWrong(task, skill) { wrong.unshift({ day: new Date().toISOString().slice(0, 10), task, skill }); }, async wrong() { return wrong.slice(0, 200); },
     async totals() {
       return Object.fromEntries(Object.entries(votes).map(([id, v]) => { const x = Object.values(v); return [id, { n: x.length, sum: x.reduce((a, b) => a + b, 0) }]; }));
     },
@@ -19,7 +20,7 @@ export async function fileStore(file) {
   try { data = JSON.parse(await fs.readFile(file, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
   const mem = memoryStore(data); let queue = Promise.resolve();
   return {
-    totals: mem.totals, count: mem.count, usage: mem.usage, community: mem.community,
+    totals: mem.totals, count: mem.count, usage: mem.usage, community: mem.community, saveWrong: mem.saveWrong, wrong: mem.wrong,
     async rate(...a) {
       await mem.rate(...a);
       queue = queue.catch(() => {}).then(async () => { await fs.mkdir(path.dirname(file), { recursive: true }); await fs.writeFile(file + '.tmp', JSON.stringify(mem.votes)); await fs.rename(file + '.tmp', file); });
@@ -53,6 +54,7 @@ export function supabaseStore(url, serviceKey) {
       saveRepo: p => rpc('community_save_repo', { p }), saveText: p => rpc('community_save_text', { p }), hide: (p_repo, p_login, p_hidden) => rpc('community_hide', { p_repo, p_login, p_hidden }), review: (p_id, p_ok) => rpc('community_review', { p_id, p_ok }), withdraw: (p_id, p_receipt) => rpc('community_withdraw', { p_id, p_receipt }),
       async live() { const hidden = await rpc('community_hidden'), skills = []; for (let last = ''; ;) { const part = await rpc('community_list', { p_after: last }); skills.push(...part); if (part.length < 500) return { skills, hidden }; last = part.at(-1).id; } },
     },
+    async saveWrong(p_task, p_skill) { await rpc('feedback_save', { p_task, p_skill }); }, wrong: () => rpc('feedback_list'), clean: () => rpc('feedback_clean'),
     async usage(p_days = 30) { return (await call('rpc/usage_report', { method: 'POST', body: JSON.stringify({ p_days }) })).json(); },
   };
 }
