@@ -1,11 +1,12 @@
 // Zoeken voor een taalmodel: geeft kandidaten, het model kiest zelf.
-import { attack, label, quote } from './safe.js';
+import { attack, harmful, label, quote } from './safe.js';
 
 const NEEDS = { text: 'Works in any chat', files: 'Comes with extra files; the main text works on its own but may refer to them', code: 'Needs an environment that can run commands or scripts' };
 export const RISK = { 'remote-exec': 'downloads and runs code from the internet', destructive: 'contains commands that delete or overwrite', secrets: 'asks for API keys or tokens', override: 'contains text that tries to override instructions' };
 
 // Zoekt op de zin en op de trefwoorden apart en vlecht de lijsten: zo valt een goede skill niet weg door één ongelukkig woord.
 export async function findSkills(library, task, keywords, o = {}) {
+  if (harmful([task, ...keywords].join(' '))) return [];
   const runs = [[task, { keywords }], [keywords.join(' '), {}], [task, {}], ...keywords.slice(0, 3).map(k => [k, {}])].filter(([q]) => q);
   const lists = await Promise.all(runs.map(([q, x], i) => library.recommend(q, { ...o, ...x, limit: i < 3 ? 8 : 3 }).then(r => r.confident ? r.results.filter(s => s.fit !== 'zwak') : [])));
   const out = new Map();
