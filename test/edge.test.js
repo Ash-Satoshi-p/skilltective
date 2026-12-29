@@ -117,3 +117,17 @@ test('zoeken en kopiëren op de website', async () => {
   assert.equal((await c('POST', '/api/find', { task: '  ' })).status, 400); assert.equal((await c('POST', '/api/find', '{"task":5}')).status, 400); assert.equal((await c('GET', '/api/find')).status, 404);
   r = await c('GET', '/s/anthropics.pdf/text'); assert.equal(r.t, 'tekst'); assert.match(r.h.get('content-type'), /text\/plain/); for (let i = 0; i < 125; i++) r = await c('POST', '/api/find', { task: 'pdf' }, { 'x-ip': '8.8.8.8' }); assert.equal(r.status, 429);
 });
+
+test('was dit de goede skill', async () => {
+  const store = memoryStore(), c = make(store, fakeGithub({})), say = (body, ip) => c('POST', '/api/feedback', body, ip ? { 'x-ip': ip } : {}), skill = 'anthropics.pdf';
+  assert.equal((await say({ skill, answer: 'right' })).status, 200); assert.equal((await say({ skill, answer: 'wrong', task: 'geheim' })).status, 200); assert.deepEqual(await store.wrong(), []);
+  assert.equal((await say({ skill, answer: 'send', task: 'Mail  jan@voorbeeld.nl of bel +31 6 12345678 over https://x.nl/a, 25 kopjes in 2027' })).status, 200);
+  assert.equal((await store.wrong())[0].task, 'Mail [email] of bel [number] over [link] 25 kopjes in 2027');
+  await say({ skill, answer: 'send', task: 'x'.repeat(500) + '' }); assert.equal((await store.wrong())[0].task.length, 300);
+  for (const b of [{ skill, answer: 'send' }, { skill, answer: 'send', task: '  ' }, { skill, answer: 'send', task: 5 }, { skill: 'bestaat.niet', answer: 'right' }, { skill, answer: 'maybe' }, null, { answer: 'right' }]) assert.equal((await say(b, '2.2.2.2')).status, 400, JSON.stringify(b));
+  await say({ skill, answer: 'send', task: '<script>alert(1)</script>' }); const page = await c('GET', '/stats/' + ADMIN); assert.equal(page.status, 200); assert.match(page.t, /&#60;script/); assert.doesNotMatch(page.t, /<script/); assert.match(page.t, /Wrong skill, said people/);
+  let cleaned = 0; await make({ ...memoryStore(), clean: async () => { cleaned++; } }, fakeGithub({}))('GET', '/sync'); assert.equal(cleaned, 1); assert.ok((await make({ ...memoryStore(), clean: async () => { throw new Error('weg'); } }, fakeGithub({}))('GET', '/sync')).status < 500);
+  let r; for (let i = 0; i < 45; i++) r = await say({ skill, answer: 'right' }, '3.3.3.3'); assert.equal(r.status, 429);
+  const down = make({ ...memoryStore(), saveWrong: async () => { throw new Error('weg'); }, wrong: async () => { throw new Error('weg'); } }, fakeGithub({}));
+  assert.equal((await down('POST', '/api/feedback', { skill, answer: 'send', task: 'iets' })).status, 502); assert.equal((await down('GET', '/stats/' + ADMIN)).status, 200);
+});
