@@ -1,6 +1,6 @@
 # Skilltective
 
-**The right AI skill, right inside your chat.** Tell Claude, ChatGPT or Copilot what you want to do. Skilltective searches 583,885 public Agent Skills (`SKILL.md` files) and suggests the one that fits.
+**The right AI skill, right inside your chat.** Tell Claude, ChatGPT, Grok or Copilot what you want to do. Skilltective searches 583,885 public Agent Skills (`SKILL.md` files) and suggests the one that fits.
 
 [![In the Claude directory](https://img.shields.io/badge/Claude_directory-listed-2443c4)](https://claude.ai/directory/skilltective) [![Free to use](https://img.shields.io/badge/price-free-ffcb2e)](https://www.skilltective.com) [![21 languages](https://img.shields.io/badge/languages-21-2443c4)](core/lang) [![Licence: PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm_Noncommercial-lightgrey)](LICENSE.md)
 
@@ -29,6 +29,7 @@ This asks the live service, which uses the full library.
 | Claude directory | [Open the listing](https://claude.ai/directory/skilltective) and choose Connect. Shows you the skill, and you add it yourself |
 | Claude, full version | [Open Claude with everything filled in](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Skilltective&connectorUrl=https%3A%2F%2Fwww.skilltective.com%2Fmcp), then choose Continue and Add |
 | ChatGPT | Plugins, the plus button, Add custom MCP server, paste `https://www.skilltective.com/mcp`, no authentication |
+| Grok | [Connect Apps](https://grok.com/connectors), Add a custom connector, paste `https://www.skilltective.com/mcp`, no headers |
 | VS Code and other MCP clients | Streamable HTTP server at `https://www.skilltective.com/mcp` |
 | Website | Type your task on [skilltective.com](https://www.skilltective.com) and copy the skill |
 
@@ -97,4 +98,4 @@ The source code is public under the [PolyForm Noncommercial licence](LICENSE.md)
 
 Using [skilltective.com](https://www.skilltective.com) and adding Skilltective to your chat is free for everyone, companies included.
 
-Skills belong to their makers and keep their own licence. Three.js is MIT licensed. The fonts Funnel Display, Funnel Sans and Pixelify Sans are under the SIL Open Font License. Claude, ChatGPT and Copilot belong to their owners, and this project is independent of them.
+Skills belong to their makers and keep their own licence. Three.js is MIT licensed. The fonts Funnel Display, Funnel Sans and Pixelify Sans are under the SIL Open Font License. Claude, ChatGPT, Grok and Copilot belong to their owners, and this project is independent of them.
