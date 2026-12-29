@@ -26,6 +26,10 @@
       "destination": "/api/server?p=/api/find"
     },
     {
+      "source": "/api/feedback",
+      "destination": "/api/server?p=/api/feedback"
+    },
+    {
       "source": "/s/:id/text",
       "destination": "/api/server?p=/s/:id/text"
     },
