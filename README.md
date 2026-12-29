@@ -98,4 +98,6 @@ The source code is public under the [PolyForm Noncommercial licence](LICENSE.md)
 
 Using [skilltective.com](https://www.skilltective.com) and adding Skilltective to your chat is free for everyone, companies included.
 
-Skills belong to their makers and keep their own licence. Three.js is MIT licensed. The fonts Funnel Display, Funnel Sans and Pixelify Sans are under the SIL Open Font License. Claude, ChatGPT, Grok and Copilot belong to their owners, and this project is independent of them.
+Skills belong to their makers and keep their own licence. The maker of a skill is responsible for it. Skilltective only helps you find it, and its automatic scan can miss things. Read a skill before you use it. See the [terms](https://www.skilltective.com/terms).
+
+Three.js is MIT licensed. The fonts Funnel Display, Funnel Sans and Pixelify Sans are under the SIL Open Font License. Claude, ChatGPT, Grok and Copilot belong to their owners, and this project is independent of them.
