@@ -56,3 +56,39 @@ An AI skill is a text file with a proven way of working that an AI follows for o
 - [Best AI skills for studying](https://www.skilltective.com/best/studying): For flashcards, practice and a schedule you can keep.
 - [Best AI skills for translation](https://www.skilltective.com/best/translation): For translations that keep the tone, not just the words.
 - [Best AI skills for proofreading](https://www.skilltective.com/best/proofreading): To find mistakes and rough sentences without losing your own voice.
+- [Best AI skills for planning a trip](https://www.skilltective.com/best/travel-plans): For anyone who wants a day-by-day plan with times, costs and what to book first.
+- [Best AI skills for packing lists](https://www.skilltective.com/best/packing-lists): Lists that look at the weather, the length of your trip and how much luggage you can take.
+- [Best AI skills for weekly meal plans](https://www.skilltective.com/best/meal-plans): A week of dinners with a shopping list, made around what your household likes.
+- [Best AI skills for wedding speeches and vows](https://www.skilltective.com/best/wedding-speeches): For the best man, maid of honour, parents and the couple who want it to sound like themselves.
+- [Best AI skills for planning a wedding](https://www.skilltective.com/best/wedding-planning): From the budget and the guest list to a schedule for the day itself.
+- [Best AI skills for birthday parties](https://www.skilltective.com/best/birthday-parties): A theme, a timed schedule, games and food that fit the age and the budget.
+- [Best AI skills for gift ideas](https://www.skilltective.com/best/gift-ideas): Tell it who the gift is for, the occasion and your budget.
+- [Best AI skills for children’s stories](https://www.skilltective.com/best/childrens-stories): Bedtime stories and picture book texts that fit the age of the child.
+- [Best AI skills for complaint and cancellation letters](https://www.skilltective.com/best/letters): Cancel a contract, complain, appeal a fine or write to an official body, in the right tone.
+- [Best AI skills for recommendation letters](https://www.skilltective.com/best/recommendation-letters): For managers and teachers who want to be specific and honest.
+- [Best AI skills for household budgets](https://www.skilltective.com/best/personal-budget): See where the money goes and make a plan you can keep.
+- [Best AI skills for workout plans](https://www.skilltective.com/best/workout-plans): A weekly plan that fits your level, your time and the equipment you have.
+- [Best AI skills for running plans](https://www.skilltective.com/best/running): From a first 5K to a marathon, built up step by step.
+- [Best AI skills for learning a language](https://www.skilltective.com/best/language-learning): Practise by talking, with corrections and words that come back at the right time.
+- [Best AI skills for making flashcards](https://www.skilltective.com/best/flashcards): Turn notes or a chapter into cards you can study or import in Anki.
+- [Best AI skills for writing a thesis](https://www.skilltective.com/best/thesis): An outline, a plan per chapter and help with the main claim, while the work stays yours.
+- [Best AI skills for making invoices](https://www.skilltective.com/best/invoices): A complete invoice from one or two sentences.
+- [Best AI skills for quotes for customers](https://www.skilltective.com/best/quotes): Clear prices, what is included and what is not.
+- [Best AI skills for naming a business](https://www.skilltective.com/best/business-names): Names with a reason behind them, and a check whether they are still free.
+- [Best AI skills for designing a logo](https://www.skilltective.com/best/logos): From a short brief to a mark that also works small and in one colour.
+- [Best AI skills for product descriptions](https://www.skilltective.com/best/product-descriptions): For web shops: honest, easy to scan and written for the buyer.
+- [Best AI skills for writing newsletters](https://www.skilltective.com/best/newsletters): A clear subject line, a good opening and a layout people read to the end.
+- [Best AI skills for YouTube scripts](https://www.skilltective.com/best/youtube-scripts): A strong opening, a clear story and lines that are easy to say out loud.
+- [Best AI skills for starting a podcast](https://www.skilltective.com/best/podcasts): The idea, the format, the first episodes and what to ask your guests.
+- [Best AI skills for editing videos](https://www.skilltective.com/best/video-editing): What to cut, how to keep the pace, and tools that do the first edit for you.
+- [Best AI skills for making infographics](https://www.skilltective.com/best/infographics): Turn text and numbers into one clear picture.
+- [Best AI skills for drawing diagrams](https://www.skilltective.com/best/diagrams): Flowcharts, process diagrams and sketches of how something works.
+- [Best AI skills for making surveys](https://www.skilltective.com/best/surveys): Questions people understand, and help with reading the answers.
+- [Best AI skills for writing procedures](https://www.skilltective.com/best/procedures): Write down how the work is done, so a new colleague can follow it.
+- [Best AI skills for salary negotiation](https://www.skilltective.com/best/salary-negotiation): Know what you are worth and what to say when they answer.
+- [Best AI skills for building with React](https://www.skilltective.com/best/react): Components that are easy to reuse, typed and accessible.
+- [Best AI skills for writing tests](https://www.skilltective.com/best/testing): Unit tests that catch real mistakes, with Jest, Vitest or pytest.
+- [Best AI skills for finding bugs](https://www.skilltective.com/best/debugging): Find the cause first, then fix it once.
+- [Best AI skills for git commits](https://www.skilltective.com/best/git-commits): Clear messages and small, sensible commits.
+- [Best AI skills for API documentation](https://www.skilltective.com/best/api-docs): Reference pages and guides developers can work with.
+- [Best AI skills for checking code for security problems](https://www.skilltective.com/best/security-review): Look for weak spots, leaked keys and unsafe packages before you ship.

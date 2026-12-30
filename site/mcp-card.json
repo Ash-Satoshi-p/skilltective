@@ -1,0 +1,10 @@
+{
+  "name": "Skilltective",
+  "description": "Finds the AI skill (SKILL.md) that best fits your task, among the public Agent Skills on GitHub. Free, no account.",
+  "url": "https://www.skilltective.com/mcp",
+  "transport": "streamable-http",
+  "authentication": "none",
+  "website": "https://www.skilltective.com",
+  "repository": "https://github.com/Ash-Satoshi-p/skilltective",
+  "support": "support@skilltective.com"
+}
