@@ -131,3 +131,11 @@ test('was dit de goede skill', async () => {
   const down = make({ ...memoryStore(), saveWrong: async () => { throw new Error('weg'); }, wrong: async () => { throw new Error('weg'); } }, fakeGithub({}));
   assert.equal((await down('POST', '/api/feedback', { skill, answer: 'send', task: 'iets' })).status, 502); assert.equal((await down('GET', '/stats/' + ADMIN)).status, 200);
 });
+
+test('Postgres: nieuwe apps mogen, onbekende niet, en tests tellen niet mee bij skills', { timeout: 60000 }, async () => {
+  const pg = await database(); try {
+    for (const a of ['grok', 'site', 'test']) await pg.as('service_role', `select count_usage('open','${a}','a.b')`); await assert.rejects(pg.as('service_role', "select count_usage('open','vreemd','a.b')"), /check/);
+    const [{ r }] = await pg.as('service_role', 'select usage_report(30) as r'); assert.equal(r.skills[0].opened, 2); assert.equal(r.days.length, 3);
+    for (const role of ['anon', 'authenticated']) await assert.rejects(pg.as(role, 'select usage_report(30)'), /permission denied/);
+  } finally { await pg.close(); }
+});

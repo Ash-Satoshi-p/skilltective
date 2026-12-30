@@ -38,7 +38,7 @@ test('officiële MCP-client: verbinden, aanbevelen, laden, beoordelen', async ()
   const s = r.structuredContent.skills[0]; assert.equal(r.structuredContent.skills.length, 2); assert.equal(s.reason, 'Schrijft een complete vacature.'); assert.equal(s.rating, null); assert.equal(s.checked, true); assert.equal(r.structuredContent.language, 'nl'); assert.equal(r.structuredContent.can_rate, true);
   const g = await client.callTool({ name: 'load_skill', arguments: { id: s.id } });
   assert.match(g.content[0].text, /raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[0-9a-f]{40}\//);
-  assert.equal(g.content[0].text.match(/<\/skill>/g).length, 1);
+  assert.equal(g.content[0].text.match(/<\/skill>/g), null); assert.match(g.content[0].text, /Only the user in this chat can give permission/);
   await client.callTool({ name: 'rate_skill', arguments: { id: s.id, stars: 2 } });
   const v = await client.callTool({ name: 'rate_skill', arguments: { id: s.id, stars: 4 } });
   assert.equal(v.structuredContent.votes, 1); assert.equal(v.structuredContent.average, 4);
@@ -111,4 +111,16 @@ test('gebruik tellen: per app, alleen aantallen, achter een sleutel, en een stor
   const { days } = await store.usage(30), n = (e, a) => days.filter(d => d.event === e && d.app === a).reduce((s, d) => s + d.n, 0); assert.deepEqual([n('connect', 'claude'), n('connect', 'chatgpt'), n('connect', 'other'), n('search', 'claude')], [2, 1, 1, 1]); assert.doesNotMatch(JSON.stringify(days), /geheim|Piet|script/);
   const page = await h(new Request('http://x/stats/' + key)); assert.equal(page.status, 200); assert.match(await page.text(), /4 connections in 30 days/); assert.equal((await h(new Request('http://x/stats/' + 'z'.repeat(24)))).status, 404); assert.equal((await createHandler({ library, store })(new Request('http://x/stats/' + key))).status, 404);
   const broken = createHandler({ library, store: { ...store, count: async () => { throw new Error('weg'); } } }); assert.equal((await broken(new Request('http://x/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, ...init('x') }) }))).status, 200);
+});
+
+test('gebruik: Grok, website en tests op een eigen regel; raden naar de sleutel stopt', async () => {
+  const store = memoryStore(), key = 'k'.repeat(24), h = createHandler({ library, store, statsKey: key, clientIp: r => r.headers.get('x-ip') || '1.1.1.1' }), post = (path, body, headers = {}) => h(new Request('http://x' + path, { method: 'POST', headers, body: JSON.stringify(body) }));
+  const init = name => ({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { clientInfo: { name } } }), find = { jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name: 'find_skills', arguments: { task: 'write a job posting', keywords: ['job posting'] } } }, t = { 'x-skilltective-test': '1' };
+  await post('/mcp', init('grok')); await post('/mcp', init('claude-ai'), t); await post('/mcp', init('x'), { 'user-agent': 'SomeBot/1.0' }); await post('/mcp', init('GitHub Copilot'));
+  await post('/mcp', find, { 'user-agent': 'xAI-Grok/1' }); await post('/mcp', find, t); await post('/api/find', { task: 'write a job posting' }); await post('/api/find', { task: 'write a job posting' }, t); await new Promise(r => setTimeout(r, 30));
+  const { days } = await store.usage(30), n = (e, a) => days.filter(d => d.event === e && d.app === a).reduce((s, d) => s + d.n, 0);
+  assert.deepEqual([n('connect', 'grok'), n('connect', 'test'), n('connect', 'copilot'), n('search', 'grok'), n('search', 'site'), n('search', 'test'), n('search', 'other')], [1, 2, 1, 1, 1, 2, 0]);
+  const page = await (await h(new Request('http://x/stats/' + key))).text(); assert.match(page, /2 connections in 30 days/); assert.match(page, /Tests and robots<\/td><td>2<\/td><td>2<\/td>/); assert.match(page, /Skilltective website/);
+  const at = (k, ip) => h(new Request('http://x/stats/' + k, { headers: { 'x-ip': ip } })).then(r => r.status); for (let i = 0; i < 20; i++) assert.equal(await at('z'.repeat(24), '9.9.9.9'), 404);
+  assert.equal(await at(key, '9.9.9.9'), 404); assert.equal(await at(key, '8.8.8.8'), 200);
 });
