@@ -2,7 +2,7 @@
 
 **The right AI skill, right inside your chat.** Tell Claude, ChatGPT, Grok or Copilot what you want to do. Skilltective searches 594,912 public Agent Skills (`SKILL.md` files) and suggests the one that fits.
 
-[![In the Claude directory](https://img.shields.io/badge/Claude_directory-listed-2443c4)](https://claude.ai/directory/skilltective) [![Free to use](https://img.shields.io/badge/price-free-ffcb2e)](https://www.skilltective.com) [![21 languages](https://img.shields.io/badge/languages-21-2443c4)](core/lang) [![Licence: PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm_Noncommercial-lightgrey)](LICENSE.md)
+[![In the Claude directory](https://img.shields.io/badge/Claude_directory-listed-2443c4)](https://claude.ai/directory/skilltective) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/ash-satoshi-p/skilltective) [![Free to use](https://img.shields.io/badge/price-free-ffcb2e)](https://www.skilltective.com) [![21 languages](https://img.shields.io/badge/languages-21-2443c4)](core/lang) [![Licence: PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm_Noncommercial-lightgrey)](LICENSE.md)
 
 ![Someone asks for a job posting for a nurse, and a card appears with a fitting skill and two others](docs/demo.gif)
 
