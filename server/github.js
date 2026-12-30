@@ -1,6 +1,7 @@
 // Haalt skills uit een openbare GitHub-repo. Alles wat binnenkomt is van een onbekende: grenzen op grootte, aantal en tijd.
 import { clean, front, limits, overrides, RISKS, TERMINAL, usable } from './parse.js';
 import { attack } from '../core/safe.js';
+import { inspect } from '../core/guard.js';
 
 const MB = 1e6, MAX = { packed: 80 * MB, open: 500 * MB, files: 100_000, skill: 200_000, skills: 100 };
 const fail = message => Object.assign(new Error(message), { user: true });
@@ -48,6 +49,7 @@ export function screen(source, { files = 0, scripts = 0, fallback = '', repo = '
   if (name.length < 2) return no('The name is missing.'); if (description.length < 25) return no('The description is too short. Say what the skill does and when to use it.');
   if (p.body.trim().length < 80) return no('The skill has almost no instructions.');
   if (overrides(name + ' ' + description) || risk.includes('override')) return no('It contains text that tells an AI to ignore its instructions or hide something from the user.');
+  const found = inspect(source).block; if (found.length) return no(`It ${found.join(' and ')}.`);
   if (attack(name, description, repo)) return no('Skills for breaking into systems or accounts are not accepted.');
   if (!usable(name, description)) return no('It looks like a template, or its purpose is not allowed here.');
   return { skill: { name, description, limits: limits(description, p.body), needs: scripts || TERMINAL.test(p.body) ? 3 : files ? 2 : 1, files, scripts, risk } };

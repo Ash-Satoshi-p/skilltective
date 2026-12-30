@@ -7,7 +7,7 @@ const enc = new TextEncoder(), hex = b => [...new Uint8Array(b)].map(x => x.toSt
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 export const token = (n = 24) => hex(crypto.getRandomValues(new Uint8Array(n)));
 
-export function createCommunity({ library, store, site, github = {}, fetch = globalThis.fetch, adminKey = '', limiter, hash, json, later }) {
+export function createCommunity({ library, store, site, github = {}, fetch = globalThis.fetch, adminKey = '', guess = () => true, wrongKey = () => {}, limiter, hash, json, later }) {
   const on = !!store.community, signIn = on && !!github.id && !!github.secret, REFRESH = 60_000;
   const isAdmin = async key => adminKey.length >= 20 && await hash(key) === await hash(adminKey);
 
@@ -97,10 +97,11 @@ export function createCommunity({ library, store, site, github = {}, fetch = glo
     const get = req.method === 'GET', post = req.method === 'POST', u = new URL(req.url);
     if (path === '/api/intake' && get) return json({ open: on, github: signIn, login: await who(req) });
     const review = path.match(/^\/review\/([^/]+)$/); if (review) {
-      if (!on || !await isAdmin(review[1])) return json({ error: 'Not found' }, 404); if (get) return page(reviewPage(await store.community.pending()));
+      if (!on || !guess(ip)) return json({ error: 'Not found' }, 404); if (!await isAdmin(review[1])) { wrongKey(ip); return json({ error: 'Not found' }, 404); } if (get) return page(reviewPage(await store.community.pending()));
       if (post) { const f = new URLSearchParams(await readBody(true)); await store.community.review(String(f.get('id') || ''), f.get('ok') === '1'); await refresh(true); return go(path); }
     }
     const shown = path.match(/^\/skill\/([^/]+)$/); if (shown && get) { await refresh(); let id = ''; try { id = decodeURIComponent(shown[1]); } catch { /* geen geldige naam */ } const s = await library.get(id); if (!s || s.hidden) return json({ error: 'Not found' }, 404); return s.text ? new Response(s.text, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "default-src 'none'; sandbox" } }) : go(s.url); }
+    if (path === '/sync' && get && !limiter('sync', 6)) return json({ error: 'Try again later.' }, 429);
     if (path === '/sync' && get) return on ? json(await sync()) : json({ error: 'Not open' }, 503);
     if (path === '/github/start' && get && signIn) return start(); if (path === '/github/callback' && get && signIn) return callback(req, u);
     if (!/^\/api\/(submit|mine|connect|hide|withdraw|signout)$/.test(path)) return null;
