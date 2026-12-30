@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import http from 'node:http';
+import { createHash } from 'node:crypto';
 import zlib from 'node:zlib';
 import { createHandler } from '../server/handler.js';
 import { fetchRepo, parseLink, readTar, screen } from '../server/github.js';
@@ -104,7 +105,9 @@ test('Directory-versie: alleen zoeken en tonen, geen instructies van buiten', as
 
 test('pagina en download van een skill', async () => {
   const store = memoryStore(), c = make(store, fakeGithub({})); await store.community.saveText({ id: 'community.raar', name: 'Raar <b>', description: 'Beschrijving met "aanhaling" en <script>alert(1)</script>', body: 'tekst é', risk: [], files: 0, scripts: 0, needs: 1, receipt_hash: 'x' }); await store.community.review('community.raar', true);
-  let r = await c('GET', '/s/community.raar'); assert.equal(r.status, 200); assert.doesNotMatch(r.t, /<script|<b>/); assert.match(r.t, /Download for Claude/); assert.match(r.h.get('content-security-policy'), /default-src 'none'/);
+  let r = await c('GET', '/s/community.raar'); assert.equal(r.status, 200); assert.equal(r.t.match(/<script/g).length, 1); assert.doesNotMatch(r.t, /<b>/); assert.match(r.t, /Download for Claude/); assert.match(r.h.get('content-security-policy'), /default-src 'none'/);
+  // Alleen ons eigen script mag draaien: de hash in de kop hoort bij precies die tekst.
+  { const own = r.t.match(/<script>([\s\S]*?)<\/script>/)[1], h = createHash('sha256').update(own).digest('base64'), csp = r.h.get('content-security-policy'); assert.ok(csp.includes(`script-src 'sha256-${h}';`)); assert.doesNotMatch(csp.split('script-src')[1].split(';')[0], /unsafe|self|\*/); }
   r = await c('GET', '/s/community.raar/download'); assert.equal(r.h.get('content-type'), 'application/zip'); assert.equal(r.h.get('content-disposition'), 'attachment; filename="raar-b.zip"'); assert.match(r.t, /^PK\u0003\u0004[\s\S]*raar-b\/SKILL\.mdtekst é/);
   r = await c('GET', '/s/anthropics.pdf'); assert.match(r.t, /more than one file and runs scripts/); assert.doesNotMatch(r.t, /Download for Claude/); assert.equal((await c('GET', '/s/anthropics.pdf/download')).status, 303);
   assert.equal((await c('GET', '/s/bestaat.niet')).status, 404); assert.equal((await c('GET', '/s/%E0%A4%A')).status, 404); await library.setOwn([]);
