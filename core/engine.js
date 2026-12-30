@@ -10,13 +10,18 @@ export const PRIOR = { mean: 3.5, weight: 5 }; // een nieuwe skill begint op 3,5
 const plain = norm;
 const rawWords = s => words(s).map(x => x.w);
 
+const ENDS = [[/ization$/, 'ize'], [/(?<=[a-z]{4})ations?$/, 'ate'], [/(?<=[a-z]{3})ing$/, ''], [/(?<=[a-z]{3})ed$/, ''], [/(?<=[a-z]{4})ment$/, '']], stems = new Map();
 export function stem(w) {
+  let v = stems.get(w); if (v !== undefined) return v;
+  if (stems.size > 20000) stems.clear(); v = cut(w); if (w.length < 40) stems.set(w, v); return v;
+}
+function cut(w) {
   if (w.length < 4 || /\d/.test(w)) return w;
   if (/ies$/.test(w) && w.length > 4) return w.slice(0, -3) + 'y';
   if (/(ss|us|is)$/.test(w)) return w;
   if (/(sses|shes|ches|xes|zes)$/.test(w)) w = w.slice(0, -2);
   else if (/s$/.test(w)) w = w.slice(0, -1);
-  for (const [re, add] of [[/ization$/, 'ize'], [/(?<=[a-z]{4})ations?$/, 'ate'], [/(?<=[a-z]{3})ing$/, ''], [/(?<=[a-z]{3})ed$/, ''], [/(?<=[a-z]{4})ment$/, '']]) {
+  for (const [re, add] of ENDS) {
     if (re.test(w)) {
       w = w.replace(re, add);
       if (!add && /([bdfgmnprt])\1$/.test(w)) w = w.slice(0, -1);
@@ -29,9 +34,9 @@ export function stem(w) {
 export const tokenize = s => rawWords(s).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
 
 // Eén begrip per woord in de prompt; elk begrip kent varianten met een gewicht.
-export function parsePrompt(prompt, known = () => false) {
+export function parsePrompt(prompt, known = () => false, everyday = false) {
   prompt = prompt.slice(0, 12000);
-  const { lang, objectLast, items } = analyse(prompt, known), concepts = [], seen = new Map(), low = plain(prompt);
+  const { lang, objectLast, items } = analyse(prompt, known, everyday), concepts = [], seen = new Map(), low = plain(prompt);
   for (const [re, add] of PHRASES) {
     const m = low.match(re); if (!m) continue;
     const at = low.length === prompt.length ? m.index : 0;

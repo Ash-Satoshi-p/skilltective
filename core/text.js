@@ -2,14 +2,16 @@
 // en levert Engelse zoekwoorden met hun plek in de oorspronkelijke tekst.
 import { LANGS } from './lang/index.js';
 import { STOP } from './lexicon.js';
+import { MORE } from './everyday.js';
 
 const MAP = { ß: 'ss', ø: 'o', ł: 'l', đ: 'd', ð: 'd', ı: 'i', æ: 'ae', œ: 'oe', þ: 'th' };
-export const norm = s => String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670\u093c]/g, '')
+const ASCII = /^[\x00-\x7f]*$/, PLAIN = /^[a-z0-9]+$/i, EASY = /^[a-z0-9]+\*?$/;      // gewone letters hoeven niet door de dure stappen: scheelt een kwart van het opstarten
+export const norm = s => ASCII.test(s = String(s)) ? s.toLowerCase() : s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670\u093c]/g, '')
   .replace(/[ßøłđðıæœþ]/g, c => MAP[c]).replace(/ى/g, 'ي').replace(/ة/g, 'ه').normalize('NFC');
 
 // Een overgang tussen schriften is een woordgrens: "Terraform를" is Terraform + 를.
 const WORD = /[\p{Script=Latin}\p{N}]+\.js\b|(?:[\p{Script=Latin}\p{N}]\p{M}*)+(?:[+#]+)?|(?:(?!\p{Script=Latin})[\p{L}\p{M}\p{N}])+/gu;
-export const words = s => [...String(s).matchAll(WORD)].map(m => ({ w: norm(m[0]).replace('.', ''), start: m.index, end: m.index + m[0].length }));
+export const words = s => PLAIN.test(s = String(s)) ? [{ w: s.toLowerCase(), start: 0, end: s.length }] : [...s.matchAll(WORD)].map(m => ({ w: norm(m[0]).replace('.', ''), start: m.index, end: m.index + m[0].length }));
 
 const NOSPACE = /[\u3040-\u30ff\u3400-\u9fff\u0e00-\u0e7f]/;
 // Staartwoorden die in een samenstelling weinig zeggen: vacaturetekst gaat over de vacature.
@@ -21,8 +23,12 @@ function compile(l) {
   for (const line of l.words.trim().split('\n')) {
     const at = line.lastIndexOf(':'); if (at < 1) continue;
     const val = line.slice(at + 1).trim().split(/[\s-]+/).filter(Boolean);
-    for (const raw of line.slice(0, at).split(/[,|]/).flatMap(k => /[,|]/.test(line.slice(0, at)) ? [k] : k.trim().split(/\s+/))) {
+    const left = line.slice(0, at);
+    for (const raw of /[,|]/.test(left) ? left.split(/[,|]/) : left.trim().split(/\s+/)) {
       const key = raw.trim(); if (!key) continue;
+      if (EASY.test(key)) {                                      // verreweg de meeste regels: één woord in gewone letters, met of zonder *
+        const star = key.endsWith('*'), w = star ? key.slice(0, -1) : key, into = star ? prefix : exact; if (!into.has(w)) into.set(w, val); max = Math.max(max, w.length); continue;
+      }
       const parts = key.split(/[\s'’-]+/).map(p => ({ star: p.endsWith('*'), w: norm(p.replace(/\*$/, '')) })).filter(p => p.w);
       if (!l.segment && parts.length === 1) { const mixed = words(key.replace(/\*$/, '')); if (mixed.length > 1) parts.splice(0, 1, ...mixed.map((x, i) => ({ w: x.w, star: i === mixed.length - 1 && key.endsWith('*') }))); }
       if (parts.length > 1) { const k = parts[0].w.slice(0, 2); (phrases.get(k) || phrases.set(k, []).get(k)).push({ parts, val }); }
@@ -35,8 +41,16 @@ function compile(l) {
   const stop = new Set(l.stop.trim().split(/\s+/).map(norm));
   return { ...l, exact, prefix, phrases, stop, max };
 }
-const langs = LANGS.map(compile), byCode = new Map(langs.filter(l => l.script || !langs.some(x => x !== l && x.script && x.code === l.code)).map(l => [l.code, l]));
-const anyStop = new Set(langs.flatMap(l => [...l.stop]));
+const base = LANGS.map(compile), index = ls => new Map(ls.filter(l => l.script || !ls.some(x => x !== l && x.script && x.code === l.code)).map(l => [l.code, l])), codes = index(base);
+const anyStop = new Set(base.flatMap(l => [...l.stop]));
+// Voor het zoekvak op de site: dezelfde talen, met de alledaagse woorden ervoor. Pas gemaakt als iemand daar zoekt.
+let homely;
+const daily = () => homely ||= base.map(l => {
+  if (!Object.hasOwn(MORE, l.code)) return l;
+  const m = compile({ stop: '', words: MORE[l.code].split('\n').map(x => x.replace(/:(?=[^:]*$)/, ',:')).join('\n') }), phrases = new Map(l.phrases);
+  for (const [k, v] of m.phrases) phrases.set(k, [...v.map(p => ({ ...p, home: true })), ...(l.phrases.get(k) || [])].sort((a, b) => b.parts.length - a.parts.length));
+  return { ...l, exact: new Map([...l.exact, ...m.exact]), phrases, stop: new Set([...l.stop].filter(w => !m.exact.has(w))), max: Math.max(l.max, m.max) };
+});
 export const languages = LANGS.map(l => ({ code: l.code, name: l.name }));
 
 let over = 0;                                                    // hoeveel letters de laatste voorvoegseltreffer overliet
@@ -69,7 +83,12 @@ function compound(l, w, depth = 0) {
 
 const match = (l, p, toks, i) => p.parts.every((x, k) => { const w = toks[i + k]?.w; return w && (x.star ? w.startsWith(x.w) : w === x.w || (k === 0 && (l.prefixes || []).some(q => w === q + x.w))); });
 
-export function detect(text, known = () => false) {
+// Korte Engelse vragen lijken snel op een andere taal ("reduce stress", "find cheap flights"). In het zoekvak telt een Engels werkwoord vooraan.
+const VERB = new Set('write make find buy choose learn fix grow reduce explain help build get give improve prepare teach clean cook draw lose save sell create how what'.split(' ')), ENGLISH = new Set('the my with for and of to how our your'.split(' '));
+export function detect(text, known = () => false, everyday = false) {
+  if (everyday === 'en') return [];                              // de vraag is al omgezet naar Engelse zoekwoorden
+  if (everyday) { const w = words(text.slice(0, 600)).map(x => x.w); if (VERB.has(w[0]) && !/[^\x00-\x7f]/.test(text) || w.some(x => ENGLISH.has(x)) && !detect(text, known).length) return []; }
+  const langs = everyday ? daily() : base, byCode = everyday ? index(langs) : codes;
   const toks = words(text.slice(0, 4000)).slice(0, 200), all = toks.map(t => t.w).join(' '), raw = text.slice(0, 4000).toLowerCase().normalize('NFC');
   const has = re => re.test(all);
   let pool = langs;
@@ -102,8 +121,8 @@ export function detect(text, known = () => false) {
 }
 
 /** @returns {{lang:string, items:{terms:string[], word:string, start:number, end:number, weight:number, known:boolean, foreign:boolean}[]}} */
-export function analyse(text, known) {
-  const toks = words(text.slice(0, 12000)).slice(0, 400), use = detect(text, known), main = use[0], items = [];
+export function analyse(text, known, everyday = false) {
+  const toks = words(text.slice(0, 12000)).slice(0, 400), use = detect(text, known, everyday), main = use[0], items = [];
   const push = (t, terms, weight = 1, foreign = true, start = t.start, end = t.end) => items.push({ terms, word: text.slice(start, end), start, end, weight, foreign });
   for (let i = 0; i < toks.length; i++) {
     const t = toks[i]; let done = false;
@@ -123,6 +142,8 @@ export function analyse(text, known) {
     for (const l of use) {                                       // vaste combinaties van woorden
       for (const p of l.phrases.get(t.w.slice(0, 2)) || []) {
         if (match(l, p, toks, i)) {
+          // "hacer un presupuesto | familiar": loopt een alledaagse combinatie verder door, dan gaat die voor.
+          if (everyday && !p.home && p.parts.some((_, k) => k && (l.phrases.get(toks[i + k].w.slice(0, 2)) || []).some(q => q.home && k + q.parts.length > p.parts.length && match(l, q, toks, i + k)))) continue;
           if (p.val.length) push(t, p.val, 1, true, t.start, toks[i + p.parts.length - 1].end); i += p.parts.length - 1; done = true; break;
         }
       }

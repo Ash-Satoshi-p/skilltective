@@ -5,9 +5,10 @@ const NEEDS = { text: 'Works in any chat', files: 'Comes with extra files; the m
 export const RISK = { 'remote-exec': 'downloads and runs code from the internet', destructive: 'contains commands that delete or overwrite', secrets: 'asks for API keys or tokens', override: 'contains text that tries to override instructions' };
 
 // Zoekt op de zin en op de trefwoorden apart en vlecht de lijsten: zo valt een goede skill niet weg door één ongelukkig woord.
+// Zonder trefwoorden (het zoekvak op de site) zijn de eerste en de derde zoekopdracht gelijk: dan één keer.
 export async function findSkills(library, task, keywords, o = {}) {
   if (harmful([task, ...keywords].join(' '))) return [];
-  const runs = [[task, { keywords }], [keywords.join(' '), {}], [task, {}], ...keywords.slice(0, 3).map(k => [k, {}])].filter(([q]) => q);
+  const runs = [[task, { keywords }], [keywords.join(' '), {}], [keywords.length ? task : '', {}], ...keywords.slice(0, 3).map(k => [k, {}])].filter(([q]) => q);
   const lists = await Promise.all(runs.map(([q, x], i) => library.recommend(q, { ...o, ...x, limit: i < 3 ? 8 : 3 }).then(r => r.confident ? r.results.filter(s => s.fit !== 'zwak') : [])));
   const out = new Map();
   lists.forEach((l, k) => l.forEach((s, i) => { const x = out.get(s.id) || { s, p: 0 }; x.p += (k < 3 ? 1 : 0.6) / (i + 2); out.set(s.id, x); }));

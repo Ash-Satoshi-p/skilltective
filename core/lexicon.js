@@ -181,7 +181,7 @@ export const PAIRS = [/\b(business|project|action|content|marketing|work|test|le
 export const NEVER = new Set('build create improve write fix check work make plan day week month year time today hour number start add change update example list set part small big large quick fast people simple nice clear complete full short long new information question answer thank hello hi hey bit lot unit company app page user users'.split(' '));
 
 // Werkwoorden die in het zoekvak niets over het onderwerp zeggen ("choose a laptop", "learn guitar").
-export const GENERIC = new Set('choose pick find get need want help learn play grow train move buy sell save lose stop begin cancel compare organize organise manage apply reply prepare pack fix invest explain teach show tell give better cheap cheaper good best used new own'.split(' '));
+export const GENERIC = new Set('choose pick find get need want help learn play grow train move buy sell save lose stop begin cancel compare organize organise manage apply reply prepare pack fix invest explain teach show tell give better cheap cheaper good best used new own fill complain'.split(' '));
 
 // Alledaagse vragen in het zoekvak, in de woorden waarmee makers zo'n skill beschrijven. Alleen voor het zoekvak op de site.
 export const ASK = [
@@ -210,7 +210,7 @@ export const ASK = [
   [/\b(train|training|raise) (my|a|the|our) (puppy|dog)\b/, 'puppy dog training plan'],
   [/\b(trip|holiday|vacation|weekend|travel) (to|in) \w+/, 'plan trip travel itinerary'],
   [/\b(fix|repair|maintain) (my|a|the) (bike|bicycle)\b/, 'bicycle repair maintenance'],
-  [/\b(write|give|make) (a|my) toast\b/, 'wedding toast speech'],
+  [/\b(write|give|make) (a|my) toast\b/, 'toast speech'],
   [/\bbuild (a|my) (bookshelf|table|shelf|bench|desk|bed|cabinet)\b/, 'woodworking furniture project'],
   [/\bteach (my|a) (kid|child|son|daughter|toddler) (how )?to read\b/, 'teach child reading phonics'],
   [/\bbedtime story\b/, 'bedtime story children'],
