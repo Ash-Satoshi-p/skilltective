@@ -1,0 +1,483 @@
+{
+ "organize a fundraiser for an animal shelter": {
+  "cslawyer1985.fundraiser-contract-compliance": 0,
+  "skills-on-ai.fundraising-event-planning": 1,
+  "pedronauck.fundraising": 0,
+  "emotixco.fundraise-prep": 0,
+  "datbeat.event-fundraiser": 1,
+  "wonsukchoi.fundraiser": 1,
+  "baneeishaque.shelter": 0,
+  "lionelsimai.animal-shelter-operations": 0,
+  "hermes-hq.plan-fundraising-event": 1
+ },
+ "get more customers for my hair salon": {
+  "weshopai.hair-color-change": 0,
+  "mr-nobody-anonymous.hair-salon-pricing": 0,
+  "wondelai.one-page-marketing": 1,
+  "mr-nobody-anonymous.salon-marketing-plan": 1,
+  "coreyhaines31.marketing-plan": 1,
+  "mohitagw15856.marketing-funnel-plan": 0,
+  "hashgraph-online.imagera-hairstyle-try-on": 0,
+  "coreyhaines31.marketing-ideas": 0,
+  "aicodedecode.salon-no-show-deposit": 0,
+  "modbender.book-beauty": 0
+ },
+ "fill in a health insurance claim": {
+  "mr-nobody-anonymous.health-insurance": 0,
+  "mohitagw15856.insurance-claim-appeal": 0,
+  "mohitagw15856.insurance-claim": 1,
+  "the-thought-magician.in-insurance-medicine-claim": 0,
+  "fdu-ins.claim": 1,
+  "the-thought-magician.in-hosp-insurance-claim-help": 0,
+  "ferroxlabs.health-insurance-navigator": 1,
+  "the-thought-magician.in-health-insurance-claim-parents": 0
+ },
+ "clean up messy data in Excel": {
+  "amey-thakur.spreadsheet-data-cleaning": 1,
+  "genspark-ai.data-cleaning": 1,
+  "jsonbored.csv-excel-data-wrangler": 1,
+  "anthropics.clean-data-xls": 1,
+  "hermes-hq.clean-messy-spreadsheet": 1,
+  "anthropics.xlsx": 1
+ },
+ "write meeting minutes": {
+  "phuryn.summarize-meeting": 1,
+  "daymade.meeting-minutes-taker": 1,
+  "mohitagw15856.board-minutes": 0,
+  "polar-bear-org.proj-meeting-minutes": 1,
+  "asgard-ai-platform.ops-meeting-minutes": 1,
+  "genspark-ai.meeting-minutes": 1
+ },
+ "create a chess training plan": {
+  "mohitagw15856.chess-opening-coach": 0,
+  "aicodedecode.chess-analyzer": 0,
+  "baestheorem.chess": 0,
+  "amey-thakur.chess-improvement": 1,
+  "ferroxlabs.chess-strategist": 1
+ },
+ "make a study schedule for my final exams": {
+  "scratchpad-sh.study-guide": 1,
+  "hkuds.clawhub-studying": 1,
+  "mohitagw15856.exam-study-plan": 1,
+  "genspark-ai.study-plan": 1,
+  "mohitagw15856.exam-prep-planner": 1,
+  "hkuds.clawhub-study": 1
+ },
+ "make a plan to pay off my credit card": {
+  "the-thought-magician.in-credit-card-due": 0,
+  "the-thought-magician.in-credit-on-upi": 0,
+  "mohitagw15856.debt-payoff-plan": 1,
+  "the-thought-magician.in-card-bill-pay-bbps": 0,
+  "cashflow-tech.debt": 1,
+  "joellewis.debt-management": 1
+ },
+ "fix the wifi at home": {
+  "endman100.card-wifi-setup": 0,
+  "ferroxlabs.wifi-troubleshooter": 1,
+  "m1nga.wifi-max-optimizer": 1,
+  "aiskillstore.wifi-management": 0,
+  "chenyqthu.omada-wifi-troubleshoot": 0,
+  "baestheorem.wifi-scout": 0
+ },
+ "write a complaint letter about a broken washing machine": {
+  "mohitagw15856.complaint-letter": 1,
+  "the-thought-magician.in-appliance-complaint": 0
+ },
+ "make a family tree": {
+  "viascopi.balkan-family-tree": 0,
+  "llamadrive.family-tree": 0,
+  "biotender-max.bio-comparative-genomics-gene-family-evolution": 0,
+  "gabrielmoreira.interactive-family-tree-builder": 1,
+  "davila7.family-tree-builder": 1,
+  "knownasnaffy.gedcom-explorer": 0,
+  "leonchaox.phylogenetics": 0
+ },
+ "make a chore chart for kids": {
+  "friedbotstudio.chore": 0,
+  "bytedance.chart-visualization": 0,
+  "ferroxlabs.chore-organizer": 1,
+  "ra3orblade.chores": 0,
+  "hermes-hq.create-chore-chart": 1
+ },
+ "write a short film script": {
+  "benaios.youtube-scripting": 0,
+  "mengto.making-of-film": 0,
+  "jtydhr88.sw-format-adaptation": 1,
+  "fal-ai-community.fal-script-writer": 1,
+  "changhochien.film-script-generator": 1,
+  "guaardvark.film-crew": 0
+ },
+ "make a simple website for my restaurant": {
+  "leonxlnx.design-taste-frontend": 1,
+  "ecnu-icalk.validate-restaurant-cuisine-type": 0,
+  "iterationlayer.extract-restaurant-menu-from-website": 0,
+  "tensology.motion-web-site-builder": 0,
+  "motionsites-ai.3d-website-builder": 0,
+  "flowkit-labs.doany-website-builder": 0,
+  "jhamidun.website-builder": 0,
+  "maxberck.saas-landing-director": 0,
+  "danielmiessler.restaurants": 0,
+  "awaik.restaurant-yandex": 0
+ },
+ "make a packing list for a beach vacation": {
+  "firecrawl.hurricane-season-beach-rental-booking-hedge": 0,
+  "ferroxlabs.family-vacation-planning": 0,
+  "nkzono99.beach": 0,
+  "solanabr.skill-packs": 0,
+  "ferroxlabs.packing-assistant": 1
+ },
+ "write a motivation letter for a master's program": {
+  "mohitagw15856.fr-lettre-de-motivation": 0,
+  "valentinnikolaev.write-cover-letter": 1,
+  "terminalskills.cover-letter": 1,
+  "paramchoudhary.cover-letter-generator": 0,
+  "itsual.referral-programs": 0,
+  "aipoch.personal-statement": 1
+ },
+ "summarize my lecture notes": {
+  "adobe.adobe-summarize-media": 0,
+  "openclaw.summarize": 1,
+  "phuryn.summarize-meeting": 0,
+  "hermes-hq.convert-lecture-notes-to-cornell": 1,
+  "xcrrr.note-taker": 1,
+  "purvanshbhatt.lecture-notes": 1,
+  "scratchpad-sh.cornell-notes": 1,
+  "lord1egypt.lecture-transcript-to-study-notes": 1,
+  "anthropics.call-summary": 0
+ },
+ "prepare questions for my doctor appointment": {
+  "mohitagw15856.medical-appointment-advocate": 1,
+  "hermes-hq.doctor-visit-track": 1,
+  "the-thought-magician.in-doctor-visit-prep": 1,
+  "mohitagw15856.doctor-visit-prep": 1,
+  "ferroxlabs.doctor-appointment-prep": 1,
+  "hermes-hq.prepare-doctor-questions": 1
+ },
+ "learn to draw portraits": {
+  "hermes-hq.plan-drawing-practice": 1,
+  "hungnn2810.draw-sprite": 0,
+  "significant-gravitas.draw-engineering-drawing": 0,
+  "earthtojake.engineering-drawing": 0,
+  "enesozturk.dimensional-drawing": 0,
+  "skills-on-ai.drawing": 1,
+  "ferroxlabs.drawing-fundamentals-beginner": 1,
+  "gosuda.explain-concept": 0,
+  "sickn33.draw": 0
+ },
+ "write a lesson plan about volcanoes for 10 year olds": {
+  "purvanshbhatt.lesson-planning": 1,
+  "mohitagw15856.teaching-lesson-plan": 1,
+  "genspark-ai.lesson-plan": 1,
+  "ferroxlabs.lesson-plan-design": 1,
+  "mohitagw15856.lesson-plan-builder": 1,
+  "hkuds.clawhub-lesson-plan-architect": 1
+ },
+ "help me understand a lab report": {
+  "mastra-ai.understand-issue": 0,
+  "hkuds.socratic-tutor": 0,
+  "ferroxlabs.understanding-lab-results": 1,
+  "purvanshbhatt.lab-reports": 0,
+  "jeffreytse.write-lab-report": 0,
+  "shareai-lab.understanding-first-report": 0
+ },
+ "organize my digital photos": {
+  "hermes-hq.digital-declutter-track": 0,
+  "mohitagw15856.digital-death-plan": 0,
+  "chatcut-inc.digital-human": 0,
+  "curiositech.digital-estate-planner": 0,
+  "ferroxlabs.digital-photo-organizer": 1,
+  "sigmastudioz.senior-digital-skills": 0,
+  "betterpromptme.photo-booth-reflection-cozy-digital-portrait": 0,
+  "hermes-hq.plan-digital-legacy": 0
+ },
+ "plan a team offsite for 20 people": {
+  "polar-bear-org.deck-offsite": 0,
+  "hermes-hq.plan-strategy-offsite": 0,
+  "the-nam-shub.team-offsite-and-culture-building": 1,
+  "datbeat.offsite-planning": 1,
+  "mohitagw15856.offsite-planner": 1,
+  "andy-hnu.running-offsites": 1,
+  "hermes-hq.plan-an-event": 0
+ },
+ "price my handmade jewelry": {
+  "scavio-ai.pandora-jewelry-api": 0,
+  "ecnu-icalk.d-d-magical-jewelry-pricing-and-inventory-generation": 0,
+  "ferroxlabs.handmade-seller": 1,
+  "nexscope-ai.ecommerce.etsy-product-query": 0,
+  "lusor-ai.etsy": 0
+ },
+ "apply for a scholarship": {
+  "the-thought-magician.in-minority-scholarship-2": 0,
+  "nomadamas.korean-scholarship-search": 0,
+  "the-thought-magician.in-od-post-matric-scholarship": 0,
+  "the-thought-magician.in-scholarship-form-help": 0,
+  "the-thought-magician.in-scholarship-nsp": 0,
+  "hermes-hq.plan-scholarship-applications": 1,
+  "mohitagw15856.scholarship-essay": 1,
+  "the-thought-magician.in-scholar-apply": 0
+ },
+ "write product descriptions for my online store": {
+  "hermes-hq.plan-online-store": 0,
+  "hermes-hq.write-product-description": 1,
+  "mohitagw15856.product-description": 1,
+  "ferroxlabs.product-description": 1,
+  "sebaperiesdigit-create.product-description-writer": 1,
+  "wesleysmits.writing-product-descriptions": 1,
+  "openai.shopify-onboarding-merchant": 0,
+  "checkout-page.product-copy": 1
+ },
+ "track my monthly expenses": {
+  "lord1egypt.expenselog-conversational-expense-tracking": 1,
+  "sundial-org.finance-tracker": 1,
+  "kingkaonix.aholake-expense-tracker": 1,
+  "baneeishaque.expense-tracker": 1,
+  "javimosch.expense-tracker": 1,
+  "bytesagain.budget-tracker-personal-finance-expense-auditor": 1,
+  "hermes-hq.track-business-expenses": 0
+ },
+ "my laptop is very slow": {
+  "arshiaecho.janitor-device": 1,
+  "loopyluci.brain-computer-troubleshooting": 0,
+  "firecrawl.laptop-fleet-refresh-quote-check": 0,
+  "septa-serpenta-seraph.cachyos-laptop": 0,
+  "nvidia.nvidia-app": 0,
+  "leoyeai.computer": 1,
+  "fritzprix.computer-diagnosis": 1,
+  "javimosch.laptop-detect": 0,
+  "the-thought-magician.in-free-laptop-scooty": 0
+ },
+ "give feedback to an underperforming employee": {
+  "refoundai.giving-feedback": 1,
+  "microsoft.skill-feedback": 0,
+  "manager-dot-dev.feedback": 1,
+  "refoundai.fixing-underperforming-teams": 0,
+  "lionelsimai.employment-law-feedback-complaints": 0
+ },
+ "organize a football tournament for my club": {
+  "machina-sports.football-data": 0,
+  "machina-sports.volleyball-data": 0,
+  "machina-sports.tennis-data": 0,
+  "skills-on-ai.event-planning": 1,
+  "clawic.football": 0,
+  "lionelsimai.esports-event-plan": 0,
+  "lionelsimai.event-plan": 1,
+  "hermes-hq.plan-an-event": 0,
+  "firecrawl.loan-player-progress-report": 0
+ },
+ "make a flyer for my bakery": {
+  "vm0-ai.event-flyer-pack": 1,
+  "anthropics.canvas-design": 1,
+  "mikefluff.flyer-maker": 1,
+  "abdelrahmanmostafa-eng.create-flyer": 1,
+  "suzheng.k2f-flyer": 1,
+  "hashgraph-online.imagera-poster-with-real-text": 1
+ },
+ "write a letter to the city council": {
+  "firecrawl.council-district-constituent-issue-brief": 0,
+  "affaan-m.council": 0,
+  "nexu-io.html-ppt-zhangzara-peoples-platform": 0,
+  "eddiebelaval.letter-writer": 1,
+  "hermes-hq.write-formal-letter": 1,
+  "cslawyer1985.tender-letter": 0,
+  "ferroxlabs.business-letter": 1,
+  "thecolab-ai.nz-council-meetings": 0
+ },
+ "fix a merge conflict in git": {
+  "warpdotdev.resolve-merge-conflicts": 1,
+  "the-vibe-company.resolving-merge-conflicts": 1,
+  "michaelweissdev.git-merge-conflicts": 1,
+  "yeachan-heo.fix-merge-conflicts": 1,
+  "racurry.merge-conflicts": 1,
+  "laurigates.git-conflicts": 1,
+  "mattermost.conflicts": 1,
+  "rlaope.omh-git-workflow": 1
+ },
+ "calculate how much mortgage I can afford": {
+  "dvcrn.mortgage": 1,
+  "joellewis.lending": 0,
+  "esoteria-hq.financial-planning": 0,
+  "bytesagain.mortgage-calculator": 0,
+  "jeffreytse.calculate-mortgage-affordability": 1
+ },
+ "make a cleaning rota for a shared house": {
+  "hermes-hq.build-care-rota": 0,
+  "mohitagw15856.cn-family-care-rota": 0,
+  "hermes-hq.plan-cleaning-schedule": 1,
+  "l4ci.rota-capture": 0,
+  "l4ci.rota-pause": 0,
+  "l4ci.rota-brainstorm": 0,
+  "ferroxlabs.chore-organizer": 1
+ },
+ "write lyrics for a rap song": {
+  "a5c-ai.lyric-writing": 1,
+  "minimax-ai.minimax-music-gen": 0,
+  "awesome-genmedia.lyrics-generation": 1,
+  "bitwize-music-studio.lyric-writer": 1,
+  "hermes-hq.write-song-lyrics": 1,
+  "asvskartheek.writing-rap-lyrics": 1
+ },
+ "plan a vegetable garden in raised beds": {
+  "ferroxlabs.vegetable-garden-planning": 1,
+  "jeffreytse.design-raised-bed-system": 1,
+  "hermes-hq.plan-vegetable-garden": 1,
+  "human-avatar.s4ag-vegetables": 1,
+  "jeffreytse.design-garden-layout": 1
+ },
+ "write a project proposal for a client": {
+  "amey-thakur.proposal-writing": 1,
+  "polar-bear-org.start-first-client-proposal": 1,
+  "indranilbanerjee.client-proposal": 1,
+  "qa-aman.client-proposal": 1,
+  "anthropics.investment-proposal": 0,
+  "tartinerlabs.proposal": 1,
+  "anthropics.proposal-builder": 1,
+  "jezweb.proposal-writer": 1
+ },
+ "schreibe eine Kündigung für meinen Mietvertrag": {
+  "genspark-ai.contract-drafter": 0,
+  "arunrlverma.legal-letter-writer": 0,
+  "mohitagw15856.demand-letter": 0,
+  "cslawyer1985.tender-letter": 0,
+  "mohitagw15856.property-offer-letter": 0,
+  "genspark-ai.labor-contract": 0,
+  "mohitagw15856.contract-review": 0
+ },
+ "vraag huurtoeslag aan": {
+  "jeremylongshore.bamboohr-core-workflow-b": 0,
+  "tinh2.benefits-fraud": 0,
+  "hermes-hq.appeal-benefits-decision": 0,
+  "doctormozg.govern": 0,
+  "ferroxlabs.special-needs-trust-overview": 0
+ },
+ "Rechnung für einen Kunden schreiben": {
+  "membranedev.invoiced": 0,
+  "anthropics.invoice-chase": 0,
+  "significant-gravitas.invoice-drafting-and-issue": 1,
+  "davepoon.szamlazz-invoicing": 0,
+  "bryanzk.invoice-filing": 0,
+  "buildwithreef.invoice-chaser": 0,
+  "mohitagw15856.invoice-generator": 1
+ },
+ "maak een schoonmaakrooster voor het huis": {
+  "hermes-hq.plan-cleaning-schedule": 1,
+  "ferroxlabs.weekly-cleaning-schedule": 1,
+  "bytesagain.cleaning": 1,
+  "cbrock84.capacity-and-demand-planning": 0,
+  "jeremylongshore.analyzing-capacity-planning": 0,
+  "mohitagw15856.capacity-planning": 0,
+  "anthropics.capacity-plan": 0,
+  "ahang1598.household-constitution": 0,
+  "ferroxlabs.chore-organizer": 1,
+  "naodeng.capacity-planning-analysis": 0
+ },
+ "maak een trainingsschema voor hardlopen": {
+  "polar-bear-org.ldg-plan-the-build": 0,
+  "modu-ai.education-course-followup-sequence": 0,
+  "kursku.webinar-training": 0,
+  "ferroxlabs.running-coach": 1,
+  "canquedehuiyi-cpu.course-plan": 0,
+  "polar-bear-org.ld-training-plan": 0,
+  "polar-bear-org.ld-onboarding-training-plan": 0,
+  "polar-bear-org.fac-training-session-plan": 0,
+  "travisjneuman.course-material-creator": 0,
+  "polar-bear-org.ldg-train-the-trainers": 0
+ },
+ "iş görüşmesine hazırlan": {
+  "anthropics.recruiting-pipeline": 0,
+  "genspark-ai.interview-coach": 1,
+  "yunyueli.job-intel": 0,
+  "significant-gravitas.interview-coordination": 0,
+  "chen3tu.interview-preparation": 1,
+  "anthropics.interview-prep": 0,
+  "paramchoudhary.interview-prep-generator": 1,
+  "phuryn.interview-script": 0,
+  "knownasnaffy.interview": 1
+ },
+ "परीक्षा के लिए पढ़ाई का टाइम टेबल बनाओ": {
+  "hkuds.clawhub-studying": 1,
+  "whyzsm.education-training-program-team": 0,
+  "clawic.exam": 1,
+  "mohitagw15856.teaching-lesson-plan": 0,
+  "genspark-ai.lesson-plan": 0,
+  "mohitagw15856.exam-study-plan": 1,
+  "genspark-ai.study-plan": 1,
+  "googleworkspace.gws-calendar": 0,
+  "openclaudia.content-calendar": 0,
+  "aicodedecode.study-planner": 1
+ },
+ "escribir una carta de queja al banco": {
+  "polar-bear-org.cs-complaint-handling-procedure": 0,
+  "khalilbenaz.complaint-letter-writer": 0,
+  "hermes-hq.write-complaint-letter": 1,
+  "mohitagw15856.uk-nhs-complaint-letter": 0,
+  "mohitagw15856.complaint-letter": 1,
+  "canquedehuiyi-cpu.to-tickets": 0,
+  "cslawyer1985.challenge-complaint": 0,
+  "ilyautov.handle-complaint": 0
+ },
+ "plane einen Kindergeburtstag": {
+  "minagayid.event-planning": 1,
+  "skills-on-ai.event-planning": 1,
+  "lionelsimai.birthday-party-planner": 1,
+  "skills-on-ai.birthday-reminders": 0,
+  "hermes-hq.plan-an-event": 1,
+  "ferroxlabs.milestone-birthday": 0,
+  "hermes-hq.plan-kids-party": 1
+ },
+ "organizzare una festa di compleanno": {
+  "minagayid.event-planning": 1,
+  "kursku.birthday-automation": 0,
+  "wubin1836.ai-hive-life-birthday-greeting-video": 0,
+  "lionelsimai.birthday-party-planner": 1,
+  "composiohq.file-organizer": 0,
+  "openclaudia.organize-skills": 0,
+  "mohitagw15856.company-event-ops": 0,
+  "skills-on-ai.birthday-reminders": 0,
+  "ferroxlabs.milestone-birthday": 0,
+  "hermes-hq.plan-kids-party": 0
+ },
+ "organiser un tournoi de pétanque": {
+  "ghaida.organize": 0,
+  "skills-on-ai.event-planning": 1,
+  "mohitagw15856.event-budget-plan": 0,
+  "lionelsimai.event-plan": 1,
+  "seb1n.file-organization": 0,
+  "composiohq.file-organizer": 0,
+  "galaxy-dawn.latex-conference-template-organizer": 0,
+  "openclaudia.organize-skills": 0,
+  "coreyhaines31.events": 0,
+  "hermes-hq.plan-an-event": 0
+ },
+ "escrever um e-mail para reclamar de um produto": {
+  "composio-community.support-ticket-triage": 0,
+  "modu-ai.cs-draft-response": 0,
+  "genspark-ai.email-drafter": 1,
+  "rightnow-ai.email-writer": 1,
+  "khalilbenaz.complaint-letter-writer": 0,
+  "mohitagw15856.complaint-letter": 1,
+  "borghei.newsletter": 0,
+  "ilyautov.handle-complaint": 0
+ },
+ "शादी की योजना बनाओ": {
+  "trompetilla.wed": 0,
+  "ferroxlabs.plan-a-wedding": 1,
+  "hermes-hq.plan-wedding": 1,
+  "mohitagw15856.wedding-speech": 0,
+  "hkuds.public-speaking-rehearsal": 0,
+  "ferroxlabs.wedding-planner": 1,
+  "mohitagw15856.wedding-logistics-planner": 1,
+  "curiositech.wedding-immortalist": 0
+ },
+ "schrijf een bezwaarschrift tegen een boete": {
+  "hermes-hq.write-donor-appeal": 0,
+  "fdu-ins.appeal-claim": 0,
+  "mohitagw15856.demand-letter": 0,
+  "mohitagw15856.reference-letter": 0,
+  "mohitagw15856.fine-appeal-letter": 1,
+  "jezweb.resume-cover-letter": 0,
+  "mohitagw15856.complaint-letter": 0,
+  "paramchoudhary.cover-letter-generator": 0,
+  "mohitagw15856.community-appeal-and-thanks": 0,
+  "hermes-hq.appeal-parking-ticket": 1
+ }
+}

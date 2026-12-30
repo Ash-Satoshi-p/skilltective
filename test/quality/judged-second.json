@@ -1,0 +1,280 @@
+{
+ "organize a garage sale": {
+  "drizzer14.moe-garage": 0,
+  "v8.garage": 0,
+  "agentpmt.estate-and-garage-sale-fetcher-and-route-planner": 0,
+  "modbender.book-garage-door": 0,
+  "mengto.build-custom-car-garages": 0
+ },
+ "write a babysitter instruction sheet": {
+  "glebis.job-babysitter": 0,
+  "mblode.pr-babysitter": 0,
+  "tech-leads-club.not-your-babysitter": 0,
+  "a5c-ai.babysit-babysitter-issues": 0,
+  "a5c-ai.catalog-babysitter-users": 0
+ },
+ "help me write a toast for my parents anniversary": {
+  "jayrha.public-speaking-coach": 1,
+  "kalyvask.speech-coach": 1,
+  "mohitagw15856.wedding-speech": 0,
+  "ferroxlabs.personal-speech": 1,
+  "hkuds.public-speaking-rehearsal": 0,
+  "bytesagain.speech-writer": 0
+ },
+ "make a list of questions to ask when renting an apartment": {
+  "mohitagw15856.cn-expat-rental-guide": 0,
+  "scavio-ai.rent-com-api": 0,
+  "scavio-ai.apartment-list-api": 0,
+  "firecrawl.property-listings": 0,
+  "mvanhorn.pp-apartments": 0
+ },
+ "write a letter to my child's teacher about bullying": {
+  "the-thought-magician.in-report-women-child-crime-ncrp": 0,
+  "wonsukchoi.kindergarten-teacher": 0,
+  "clawic.teacher": 0,
+  "hermes-hq.write-student-recommendation-letter": 0,
+  "mohitagw15856.cn-home-school-comms": 0
+ },
+ "plan a camping weekend with two toddlers": {
+  "seaxen.camp-1": 0,
+  "lawve-ai.weekend": 0,
+  "reggiechan74.camp-planning-knowledge": 0,
+  "skills-on-ai.camping": 0,
+  "tmcfarlane.make-camp": 0
+ },
+ "set up a filing system for my paperwork at home": {
+  "jameswong2011.filing": 0,
+  "javimosch.fil": 0,
+  "skills-on-ai.home-reset-system": 0,
+  "ferroxlabs.paper-document-organization": 1,
+  "kellyjanderson.system-skills": 0
+ },
+ "write a bio for my dating profile": {
+  "hermes-hq.write-dating-profile": 1,
+  "davepoon.dating-profile-coach": 1,
+  "ecnu-icalk.dating-bio-for-wealthy-women": 0,
+  "mohitagw15856.personal-bio": 0,
+  "ootto-ai.bio-profile-optimizer": 0,
+  "mohitagw15856.dating-profile-doctor": 1
+ },
+ "plan a science fair project about electricity": {
+  "alterlab-ieu.alterlab-open-science": 0,
+  "wentorai.open-science-guide": 0,
+  "skills-on-ai.event-planning": 0,
+  "hermes-hq.community-event-planning-track": 0,
+  "the-thought-magician.in-science-project-help": 0,
+  "ferroxlabs.science-fair-advisor": 1,
+  "coreyhaines31.events": 0,
+  "hermes-hq.plan-science-fair-project": 1,
+  "hermes-hq.plan-an-event": 0
+ },
+ "how do I remove a red wine stain": {
+  "ferroxlabs.stain-removal-guide": 1,
+  "bytesagain.wine": 0,
+  "mohitagw15856.wine-pairing": 0,
+  "hermes-hq.remove-stain": 1
+ },
+ "make a price list for my cleaning company": {
+  "lionelsimai.cleaning-pricing-guide": 1,
+  "hermes-hq.plan-cleaning-schedule": 0,
+  "coreyhaines31.pricing": 0,
+  "whawkinsiv.pricing": 0,
+  "bytesagain.cleaning": 0,
+  "nexscope-ai.price-optimization-tool": 0,
+  "klotzkette.honorar-pricing-bearbeiten": 0,
+  "phuryn.pricing-strategy": 0
+ },
+ "prepare an agenda for a parents meeting": {
+  "significant-gravitas.one-to-one-agenda": 0,
+  "jeffreytse.write-meeting-agenda": 1,
+  "polar-bear-org.proj-kickoff-meeting-agenda": 0,
+  "product-on-purpose.foundation-meeting-agenda": 1,
+  "scratchpad-sh.meeting-agenda": 1,
+  "mohitagw15856.cn-family-care-meeting": 0,
+  "mohitagw15856.cn-parent-meeting": 0,
+  "alirezarezvani.meetings": 1
+ },
+ "write a thank you email after a job interview": {
+  "polar-bear-org.recruit-interview-scheduling": 0,
+  "cbrock84.hiring-and-interviewing": 0,
+  "polar-bear-org.recruit-rejection-email": 0,
+  "kevin-2023-code.job-prep": 0,
+  "genspark-ai.email-drafter": 1,
+  "ferroxlabs.thank-you-email-writer": 1,
+  "rightnow-ai.email-writer": 1
+ },
+ "make a budget for our wedding": {
+  "ferroxlabs.plan-a-wedding": 0,
+  "mohitagw15856.wedding-speech": 0,
+  "mohitagw15856.event-budget-plan": 1,
+  "genspark-ai.budget-planner": 0,
+  "the-thought-magician.in-wedding-budget": 0,
+  "mohitagw15856.wedding-budget": 1
+ },
+ "improve my handwriting": {
+  "wentorai.handwriting-recognition-guide": 0,
+  "8eeth0ven.inko-handwriting": 0,
+  "yyc-cube.glmocr-handwriting": 0,
+  "jongwony.handwriting": 0,
+  "sandeeprdy1729.handwriting-recognition": 0,
+  "danilo-znamerovszkij.draw-your-font": 0
+ },
+ "plan a route to visit five clients in one day": {
+  "hiqs-labs.five": 0,
+  "benchflow-ai.ortools-routing-modeling": 0,
+  "jeremylongshore.owner-routing": 0,
+  "iamshimanto.client-routing": 0,
+  "hermes-hq.plan-museum-visit": 0
+ },
+ "write a warning letter to an employee who is always late": {
+  "polar-bear-org.hr-written-warning": 1,
+  "ncaq.warning": 0,
+  "sunyifeisb-art.initial-assessment-memorandum-fda-warning-letter-pharmaceutical": 0,
+  "agent-ecosystem.warnings-only-skill": 0,
+  "azalith-9.draft-warning-letter": 1
+ },
+ "make a crossword puzzle for my class": {
+  "caravaca-labs.puzzletide-crossword": 1,
+  "tdryhf.puzzlegenio": 1,
+  "ferroxlabs.game-puzzle-designer": 0,
+  "ferroxlabs.puzzle-designer": 0,
+  "caravaca-labs.puzzletide-printable-puzzles": 1
+ },
+ "convert a list of names into a table in Excel": {
+  "github.convert-excel-to-md": 0,
+  "kngender5.excel-generation": 1,
+  "terminalskills.excel-processor": 1,
+  "paulrberg.spreadsheets": 1,
+  "anthropics.xlsx": 1,
+  "community-access.excel-accessibility": 0
+ },
+ "write a cancellation email to my gym": {
+  "mohitagw15856.fr-lettre-de-resiliation": 0,
+  "coreyhaines31.churn-prevention": 0,
+  "genspark-ai.email-drafter": 1,
+  "rightnow-ai.email-writer": 1,
+  "reggiechan74.draft-camp-emails": 0,
+  "aiskillstore.fitness-email-marketing-specialist": 0
+ },
+ "plan my first month as a freelancer": {
+  "readdle.spark-persona-freelancer": 0,
+  "kursku.contract-template-freelancer": 0,
+  "mohitagw15856.first-client-contract": 0,
+  "ferroxlabs.freelancer-toolkit": 1,
+  "jeremylongshore.freelancer-review": 0,
+  "boringmarketer.pitch-the-fix": 0
+ },
+ "schrijf een uitnodiging voor een jubileum": {
+  "mebusw.jackyshen-create-invitation-email": 0,
+  "suzheng.k2f-invitation": 1,
+  "polar-bear-org.fac-pre-work-invitation": 0,
+  "abdelrahmanmostafa-eng.create-event-invitation": 1,
+  "rubyt5673.booth-invitation-writer": 0,
+  "mohitagw15856.demand-letter": 0,
+  "mohitagw15856.reference-letter": 0,
+  "jezweb.resume-cover-letter": 0,
+  "mohitagw15856.complaint-letter": 0,
+  "paramchoudhary.cover-letter-generator": 0
+ },
+ "maak een inwerkplan voor een stagiair": {
+  "kursku.onboarding-new-employee": 1,
+  "jeffreytse.design-employee-onboarding": 1,
+  "skills-on-ai.employee-onboarding": 1,
+  "anthropics.onboarding": 1,
+  "genspark-ai.onboarding-plan": 1,
+  "travisjneuman.onboarding-guide-creator": 1,
+  "a5c-ai.onboarding-workflow": 1
+ },
+ "einen Flohmarkt organisieren": {
+  "modu-ai.marketing-personal-branding": 0,
+  "nicepkg.marketing": 0,
+  "modu-ai.marketing-keyword-research": 0,
+  "modu-ai.commerce-market-research": 0,
+  "coreyhaines31.marketing-plan": 0,
+  "composiohq.file-organizer": 0,
+  "openclaudia.marketing-ideas": 0,
+  "sundial-org.marketing-skills": 0,
+  "nomadamas.market-event-impact": 0,
+  "davila7.marketing-psychology": 0
+ },
+ "escribir una carta de recomendación para un alumno": {
+  "mohitagw15856.teaching-lesson-plan": 0,
+  "genspark-ai.lesson-plan": 0,
+  "mohitagw15856.reference-letter": 1,
+  "wubin1836.ai-hive-life-cover-letter": 0,
+  "terminalskills.cover-letter": 0,
+  "mohitagw15856.complaint-letter": 0,
+  "paramchoudhary.cover-letter-generator": 0,
+  "canquedehuiyi-cpu.teaching-kit": 0
+ },
+ "preparar una entrevista de trabajo": {
+  "significant-gravitas.user-interview-guide": 0,
+  "cbrock84.hiring-and-interviewing": 0,
+  "genspark-ai.interview-coach": 1,
+  "anthropics.interview-prep": 0,
+  "shawnpang.interview-kit": 0,
+  "phuryn.interview-script": 0,
+  "phuryn.summarize-interview": 0
+ },
+ "écrire une annonce pour vendre ma voiture": {
+  "omer-metin.ai-ad-creative": 0,
+  "coreyhaines31.ad-creative": 0,
+  "boringmarketer.creative": 0,
+  "hyperfx-ai.ad-creative-generation": 0,
+  "aaron-he-zhu.ad-creative-builder": 0,
+  "supercmohq.generating-image-ads": 0,
+  "coreyhaines31.ads": 0,
+  "agents-store.ad-creatives": 0
+ },
+ "organiser un déménagement": {
+  "clawic.house": 0,
+  "hermes-hq.moving-house-track": 1,
+  "seb1n.file-organization": 0,
+  "w159.codebase-organization": 0,
+  "mohitagw15856.relocation-planner": 1,
+  "composiohq.file-organizer": 0,
+  "galaxy-dawn.latex-conference-template-organizer": 0,
+  "openclaudia.organize-skills": 0,
+  "mohitagw15856.moving-house-checklist": 1,
+  "ferroxlabs.moving-checklist": 1
+ },
+ "scrivere una lettera di dimissioni": {
+  "mohitagw15856.demand-letter": 0,
+  "mohitagw15856.reference-letter": 0,
+  "jezweb.resume-cover-letter": 0,
+  "terminalskills.cover-letter": 0,
+  "anthropics.process-letter": 0,
+  "mohitagw15856.complaint-letter": 0,
+  "paramchoudhary.cover-letter-generator": 0
+ },
+ "fazer um currículo para o primeiro emprego": {
+  "phuryn.review-resume": 0,
+  "mohitagw15856.resume": 1,
+  "genspark-ai.job-description": 0,
+  "ailabs-393.resume-manager": 1,
+  "genspark-ai.resume-polisher": 1,
+  "jezweb.resume-cover-letter": 1,
+  "paramchoudhary.resume-tailor": 1
+ },
+ "जन्मदिन के लिए भाषण लिखो": {
+  "genspark-ai.executive-deck": 0,
+  "hkuds.public-speaking-rehearsal": 0,
+  "danielmiessler.presentation": 0,
+  "mohitagw15856.public-speaking-prep": 0,
+  "genspark-ai.slide-planner": 0,
+  "asgeirtj.presentations": 0,
+  "anthropics.pptx": 0
+ },
+ "zaplanuj remont łazienki": {
+  "jeremylongshore.plane": 0,
+  "housegarofalo.renovate": 0,
+  "davila7.planning": 0,
+  "thedotmack.make-plan": 0,
+  "mr-nobody-anonymous.renovation-plan": 1,
+  "jeffreytse.design-renovation-project-plan": 1,
+  "zereight.plan": 0,
+  "clawic.home-renovation": 1,
+  "ferroxlabs.home-renovation-planner": 1,
+  "vegardjorg.plans": 0
+ }
+}

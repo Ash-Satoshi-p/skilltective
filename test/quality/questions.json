@@ -1,0 +1,837 @@
+{
+ "frozen": "2026-12-30",
+ "dev": [
+  {
+   "lang": "en",
+   "q": "organize a fundraiser for an animal shelter"
+  },
+  {
+   "lang": "en",
+   "q": "get more customers for my hair salon"
+  },
+  {
+   "lang": "en",
+   "q": "fill in a health insurance claim"
+  },
+  {
+   "lang": "en",
+   "q": "clean up messy data in Excel"
+  },
+  {
+   "lang": "en",
+   "q": "write meeting minutes"
+  },
+  {
+   "lang": "en",
+   "q": "create a chess training plan"
+  },
+  {
+   "lang": "en",
+   "q": "make a study schedule for my final exams"
+  },
+  {
+   "lang": "en",
+   "q": "make a plan to pay off my credit card"
+  },
+  {
+   "lang": "en",
+   "q": "fix the wifi at home"
+  },
+  {
+   "lang": "en",
+   "q": "write a complaint letter about a broken washing machine"
+  },
+  {
+   "lang": "en",
+   "q": "make a family tree"
+  },
+  {
+   "lang": "en",
+   "q": "make a chore chart for kids"
+  },
+  {
+   "lang": "en",
+   "q": "write a short film script"
+  },
+  {
+   "lang": "en",
+   "q": "make a simple website for my restaurant"
+  },
+  {
+   "lang": "en",
+   "q": "make a packing list for a beach vacation"
+  },
+  {
+   "lang": "en",
+   "q": "write a motivation letter for a master's program"
+  },
+  {
+   "lang": "en",
+   "q": "summarize my lecture notes"
+  },
+  {
+   "lang": "en",
+   "q": "prepare questions for my doctor appointment"
+  },
+  {
+   "lang": "en",
+   "q": "learn to draw portraits"
+  },
+  {
+   "lang": "en",
+   "q": "write a lesson plan about volcanoes for 10 year olds"
+  },
+  {
+   "lang": "en",
+   "q": "help me understand a lab report"
+  },
+  {
+   "lang": "en",
+   "q": "organize my digital photos"
+  },
+  {
+   "lang": "en",
+   "q": "plan a team offsite for 20 people"
+  },
+  {
+   "lang": "en",
+   "q": "price my handmade jewelry"
+  },
+  {
+   "lang": "en",
+   "q": "apply for a scholarship"
+  },
+  {
+   "lang": "en",
+   "q": "write product descriptions for my online store"
+  },
+  {
+   "lang": "en",
+   "q": "track my monthly expenses"
+  },
+  {
+   "lang": "en",
+   "q": "my laptop is very slow"
+  },
+  {
+   "lang": "en",
+   "q": "give feedback to an underperforming employee"
+  },
+  {
+   "lang": "en",
+   "q": "organize a football tournament for my club"
+  },
+  {
+   "lang": "en",
+   "q": "make a flyer for my bakery"
+  },
+  {
+   "lang": "en",
+   "q": "write a letter to the city council"
+  },
+  {
+   "lang": "en",
+   "q": "fix a merge conflict in git"
+  },
+  {
+   "lang": "en",
+   "q": "calculate how much mortgage I can afford"
+  },
+  {
+   "lang": "en",
+   "q": "make a cleaning rota for a shared house"
+  },
+  {
+   "lang": "en",
+   "q": "write lyrics for a rap song"
+  },
+  {
+   "lang": "en",
+   "q": "plan a vegetable garden in raised beds"
+  },
+  {
+   "lang": "en",
+   "q": "write a project proposal for a client"
+  },
+  {
+   "lang": "de",
+   "q": "schreibe eine Kündigung für meinen Mietvertrag"
+  },
+  {
+   "lang": "nl",
+   "q": "vraag huurtoeslag aan"
+  },
+  {
+   "lang": "de",
+   "q": "Rechnung für einen Kunden schreiben"
+  },
+  {
+   "lang": "nl",
+   "q": "maak een schoonmaakrooster voor het huis"
+  },
+  {
+   "lang": "nl",
+   "q": "maak een trainingsschema voor hardlopen"
+  },
+  {
+   "lang": "tr",
+   "q": "iş görüşmesine hazırlan"
+  },
+  {
+   "lang": "hi",
+   "q": "परीक्षा के लिए पढ़ाई का टाइम टेबल बनाओ"
+  },
+  {
+   "lang": "es",
+   "q": "escribir una carta de queja al banco"
+  },
+  {
+   "lang": "de",
+   "q": "plane einen Kindergeburtstag"
+  },
+  {
+   "lang": "it",
+   "q": "organizzare una festa di compleanno"
+  },
+  {
+   "lang": "fr",
+   "q": "organiser un tournoi de pétanque"
+  },
+  {
+   "lang": "pt",
+   "q": "escrever um e-mail para reclamar de um produto"
+  },
+  {
+   "lang": "hi",
+   "q": "शादी की योजना बनाओ"
+  },
+  {
+   "lang": "nl",
+   "q": "schrijf een bezwaarschrift tegen een boete"
+  }
+ ],
+ "held": [
+  {
+   "lang": "en",
+   "q": "write an invoice for a freelance job"
+  },
+  {
+   "lang": "en",
+   "q": "write a tenancy termination letter"
+  },
+  {
+   "lang": "en",
+   "q": "make a quiz about world war 2"
+  },
+  {
+   "lang": "en",
+   "q": "start a book club"
+  },
+  {
+   "lang": "en",
+   "q": "make a presentation about climate change"
+  },
+  {
+   "lang": "en",
+   "q": "practice English conversation"
+  },
+  {
+   "lang": "en",
+   "q": "plan the onboarding of a new colleague"
+  },
+  {
+   "lang": "en",
+   "q": "teach my grandmother to use a smartphone"
+  },
+  {
+   "lang": "en",
+   "q": "write a return policy for my webshop"
+  },
+  {
+   "lang": "en",
+   "q": "prepare for a performance review"
+  },
+  {
+   "lang": "en",
+   "q": "plan meals for a diabetic"
+  },
+  {
+   "lang": "en",
+   "q": "write a best man speech"
+  },
+  {
+   "lang": "en",
+   "q": "write tests for my javascript code"
+  },
+  {
+   "lang": "en",
+   "q": "make a medication schedule for my mother"
+  },
+  {
+   "lang": "en",
+   "q": "dispute a medical bill"
+  },
+  {
+   "lang": "en",
+   "q": "reply to a bad Google review"
+  },
+  {
+   "lang": "en",
+   "q": "make a gantt chart for a renovation project"
+  },
+  {
+   "lang": "en",
+   "q": "write a grant application for a non-profit"
+  },
+  {
+   "lang": "en",
+   "q": "write a eulogy for my grandfather"
+  },
+  {
+   "lang": "en",
+   "q": "plan a hiking trip in Norway for 5 days"
+  },
+  {
+   "lang": "en",
+   "q": "turn my notes into a blog post"
+  },
+  {
+   "lang": "en",
+   "q": "organize a school reunion"
+  },
+  {
+   "lang": "en",
+   "q": "plan a surprise party for my wife"
+  },
+  {
+   "lang": "en",
+   "q": "write a job offer letter"
+  },
+  {
+   "lang": "en",
+   "q": "negotiate a lower rent"
+  },
+  {
+   "lang": "en",
+   "q": "explain this python error"
+  },
+  {
+   "lang": "es",
+   "q": "hacer un presupuesto familiar"
+  },
+  {
+   "lang": "nl",
+   "q": "organiseer een buurtfeest"
+  },
+  {
+   "lang": "pl",
+   "q": "napisz list motywacyjny"
+  },
+  {
+   "lang": "fr",
+   "q": "écrire un discours de mariage"
+  },
+  {
+   "lang": "es",
+   "q": "organizar una boda pequeña"
+  },
+  {
+   "lang": "fr",
+   "q": "préparer un entretien d'embauche"
+  },
+  {
+   "lang": "de",
+   "q": "erstelle einen Lernplan für das Abitur"
+  },
+  {
+   "lang": "hi",
+   "q": "नौकरी के लिए आवेदन पत्र लिखो"
+  },
+  {
+   "lang": "es",
+   "q": "planificar un viaje a México"
+  },
+  {
+   "lang": "fr",
+   "q": "faire une liste de courses pour la semaine"
+  }
+ ],
+ "second": [
+  {
+   "lang": "en",
+   "q": "organize a garage sale"
+  },
+  {
+   "lang": "en",
+   "q": "write a babysitter instruction sheet"
+  },
+  {
+   "lang": "en",
+   "q": "help me write a toast for my parents anniversary"
+  },
+  {
+   "lang": "en",
+   "q": "make a list of questions to ask when renting an apartment"
+  },
+  {
+   "lang": "en",
+   "q": "write a letter to my child's teacher about bullying"
+  },
+  {
+   "lang": "en",
+   "q": "plan a camping weekend with two toddlers"
+  },
+  {
+   "lang": "en",
+   "q": "set up a filing system for my paperwork at home"
+  },
+  {
+   "lang": "en",
+   "q": "write a bio for my dating profile"
+  },
+  {
+   "lang": "en",
+   "q": "plan a science fair project about electricity"
+  },
+  {
+   "lang": "en",
+   "q": "how do I remove a red wine stain"
+  },
+  {
+   "lang": "en",
+   "q": "write a sponsorship request for our youth hockey team"
+  },
+  {
+   "lang": "en",
+   "q": "make a price list for my cleaning company"
+  },
+  {
+   "lang": "en",
+   "q": "prepare an agenda for a parents meeting"
+  },
+  {
+   "lang": "en",
+   "q": "write a thank you email after a job interview"
+  },
+  {
+   "lang": "en",
+   "q": "make a budget for our wedding"
+  },
+  {
+   "lang": "en",
+   "q": "improve my handwriting"
+  },
+  {
+   "lang": "en",
+   "q": "plan a route to visit five clients in one day"
+  },
+  {
+   "lang": "en",
+   "q": "write a warning letter to an employee who is always late"
+  },
+  {
+   "lang": "en",
+   "q": "make a crossword puzzle for my class"
+  },
+  {
+   "lang": "en",
+   "q": "convert a list of names into a table in Excel"
+  },
+  {
+   "lang": "en",
+   "q": "write a cancellation email to my gym"
+  },
+  {
+   "lang": "en",
+   "q": "plan my first month as a freelancer"
+  },
+  {
+   "lang": "nl",
+   "q": "schrijf een uitnodiging voor een jubileum"
+  },
+  {
+   "lang": "nl",
+   "q": "maak een inwerkplan voor een stagiair"
+  },
+  {
+   "lang": "de",
+   "q": "einen Flohmarkt organisieren"
+  },
+  {
+   "lang": "de",
+   "q": "schreibe eine Entschuldigung für die Schule"
+  },
+  {
+   "lang": "es",
+   "q": "escribir una carta de recomendación para un alumno"
+  },
+  {
+   "lang": "es",
+   "q": "preparar una entrevista de trabajo"
+  },
+  {
+   "lang": "fr",
+   "q": "écrire une annonce pour vendre ma voiture"
+  },
+  {
+   "lang": "fr",
+   "q": "organiser un déménagement"
+  },
+  {
+   "lang": "it",
+   "q": "scrivere una lettera di dimissioni"
+  },
+  {
+   "lang": "pt",
+   "q": "fazer um currículo para o primeiro emprego"
+  },
+  {
+   "lang": "hi",
+   "q": "जन्मदिन के लिए भाषण लिखो"
+  },
+  {
+   "lang": "pl",
+   "q": "zaplanuj remont łazienki"
+  }
+ ],
+ "third": [
+  {
+   "lang": "en",
+   "q": "write a speech for my retirement party"
+  },
+  {
+   "lang": "en",
+   "q": "make a schedule for watering my plants"
+  },
+  {
+   "lang": "en",
+   "q": "help me choose a career"
+  },
+  {
+   "lang": "en",
+   "q": "write a letter of intent to rent a shop"
+  },
+  {
+   "lang": "en",
+   "q": "plan a kids craft afternoon"
+  },
+  {
+   "lang": "en",
+   "q": "explain the rules of cricket"
+  },
+  {
+   "lang": "en",
+   "q": "make a checklist for selling my house"
+  },
+  {
+   "lang": "en",
+   "q": "write a poem for a friend who is moving away"
+  },
+  {
+   "lang": "en",
+   "q": "figure out why my electricity bill is so high"
+  },
+  {
+   "lang": "en",
+   "q": "write a job posting for a part time cook"
+  },
+  {
+   "lang": "en",
+   "q": "create a menu for my food truck"
+  },
+  {
+   "lang": "en",
+   "q": "prepare for a citizenship test"
+  },
+  {
+   "lang": "en",
+   "q": "make a savings plan for a new car"
+  },
+  {
+   "lang": "en",
+   "q": "write a message to ask my boss for a day off"
+  },
+  {
+   "lang": "en",
+   "q": "organize my recipes"
+  },
+  {
+   "lang": "en",
+   "q": "learn basic sign language"
+  },
+  {
+   "lang": "en",
+   "q": "write a press release about our store opening"
+  },
+  {
+   "lang": "en",
+   "q": "set up a carpool schedule with other parents"
+  },
+  {
+   "lang": "en",
+   "q": "make an inventory list for my small shop"
+  },
+  {
+   "lang": "en",
+   "q": "write a review of a restaurant"
+  },
+  {
+   "lang": "en",
+   "q": "turn a pdf into a spreadsheet"
+  },
+  {
+   "lang": "en",
+   "q": "help me say no to a wedding invitation"
+  },
+  {
+   "lang": "en",
+   "q": "make a lesson about fractions fun"
+  },
+  {
+   "lang": "en",
+   "q": "write a cv for a nurse"
+  },
+  {
+   "lang": "en",
+   "q": "plan a road trip with my dog"
+  },
+  {
+   "lang": "en",
+   "q": "find a good title for my short story"
+  },
+  {
+   "lang": "en",
+   "q": "write a report about a school trip"
+  },
+  {
+   "lang": "en",
+   "q": "make a poster for a lost cat"
+  },
+  {
+   "lang": "en",
+   "q": "build a budget app"
+  },
+  {
+   "lang": "en",
+   "q": "rename many files at once"
+  },
+  {
+   "lang": "nl",
+   "q": "schrijf een sollicitatiebrief voor een bijbaan"
+  },
+  {
+   "lang": "nl",
+   "q": "plan een weekendje weg met vrienden"
+  },
+  {
+   "lang": "de",
+   "q": "schreibe eine Rede zum 60. Geburtstag"
+  },
+  {
+   "lang": "de",
+   "q": "erstelle einen Essensplan für die Woche"
+  },
+  {
+   "lang": "de",
+   "q": "Bewerbungsgespräch üben"
+  },
+  {
+   "lang": "es",
+   "q": "escribir un correo para pedir vacaciones"
+  },
+  {
+   "lang": "es",
+   "q": "crear un menú semanal saludable"
+  },
+  {
+   "lang": "fr",
+   "q": "faire un CV pour un étudiant"
+  },
+  {
+   "lang": "fr",
+   "q": "préparer un exposé sur les volcans"
+  },
+  {
+   "lang": "it",
+   "q": "creare un piano di allenamento in palestra"
+  },
+  {
+   "lang": "pt",
+   "q": "organizar as finanças da casa"
+  },
+  {
+   "lang": "hi",
+   "q": "यात्रा की योजना बनाओ"
+  },
+  {
+   "lang": "tr",
+   "q": "doğum günü partisi planla"
+  },
+  {
+   "lang": "pl",
+   "q": "napisz reklamację do sklepu"
+  }
+ ],
+ "fourth": [
+  {
+   "lang": "en",
+   "q": "organize a chess evening at the library"
+  },
+  {
+   "lang": "en",
+   "q": "plan a day out with my grandparents"
+  },
+  {
+   "lang": "en",
+   "q": "write a condolence card"
+  },
+  {
+   "lang": "en",
+   "q": "make a seating chart for a dinner"
+  },
+  {
+   "lang": "en",
+   "q": "write instructions for my house sitter"
+  },
+  {
+   "lang": "en",
+   "q": "help me understand my payslip"
+  },
+  {
+   "lang": "en",
+   "q": "write a cover letter for a teaching job"
+  },
+  {
+   "lang": "en",
+   "q": "make a training schedule for new volunteers"
+  },
+  {
+   "lang": "en",
+   "q": "plan a bachelor party weekend"
+  },
+  {
+   "lang": "en",
+   "q": "write a complaint to my internet provider"
+  },
+  {
+   "lang": "en",
+   "q": "make a comparison of two job offers"
+  },
+  {
+   "lang": "en",
+   "q": "create a logo for my coffee shop"
+  },
+  {
+   "lang": "en",
+   "q": "write a short story about a dragon"
+  },
+  {
+   "lang": "en",
+   "q": "prepare my child for the first day of school"
+  },
+  {
+   "lang": "en",
+   "q": "make a maintenance schedule for my car"
+  },
+  {
+   "lang": "en",
+   "q": "write an about page for my website"
+  },
+  {
+   "lang": "en",
+   "q": "sort my emails"
+  },
+  {
+   "lang": "en",
+   "q": "plan a budget friendly trip to Japan"
+  },
+  {
+   "lang": "en",
+   "q": "write interview questions for a receptionist"
+  },
+  {
+   "lang": "en",
+   "q": "make a timeline of the french revolution"
+  },
+  {
+   "lang": "en",
+   "q": "help me memorize vocabulary"
+  },
+  {
+   "lang": "en",
+   "q": "write a proposal to renovate the playground"
+  },
+  {
+   "lang": "en",
+   "q": "make a workout for bad knees"
+  },
+  {
+   "lang": "en",
+   "q": "write a bash script to back up a folder"
+  },
+  {
+   "lang": "en",
+   "q": "make flash sale posts for instagram"
+  },
+  {
+   "lang": "en",
+   "q": "calculate the cost of a new roof"
+  },
+  {
+   "lang": "nl",
+   "q": "schrijf een klachtenbrief aan de verhuurder"
+  },
+  {
+   "lang": "nl",
+   "q": "maak een oefentoets geschiedenis"
+  },
+  {
+   "lang": "nl",
+   "q": "plan een personeelsuitje"
+  },
+  {
+   "lang": "de",
+   "q": "schreibe einen Lebenslauf für eine Ausbildung"
+  },
+  {
+   "lang": "de",
+   "q": "organisiere ein Sommerfest im Verein"
+  },
+  {
+   "lang": "es",
+   "q": "organizar una mudanza"
+  },
+  {
+   "lang": "es",
+   "q": "escribir un poema de amor"
+  },
+  {
+   "lang": "fr",
+   "q": "rédiger une lettre de démission"
+  },
+  {
+   "lang": "fr",
+   "q": "préparer un pique-nique en famille"
+  },
+  {
+   "lang": "it",
+   "q": "scrivere un curriculum"
+  },
+  {
+   "lang": "pt",
+   "q": "planejar uma festa junina na escola"
+  },
+  {
+   "lang": "hi",
+   "q": "घर का बजट बनाओ"
+  },
+  {
+   "lang": "tr",
+   "q": "kapak yazısı yaz"
+  },
+  {
+   "lang": "pl",
+   "q": "napisz przemówienie na wesele"
+  }
+ ]
+}

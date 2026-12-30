@@ -1,0 +1,395 @@
+{
+ "write a speech for my retirement party": {
+  "ferroxlabs.personal-speech": 1,
+  "elevenlabs.text-to-speech": 0,
+  "openai.speech": 0,
+  "karilaa-dev.speech": 0,
+  "hkuds.public-speaking-rehearsal": 0,
+  "mohitagw15856.public-speaking-prep": 0,
+  "elevenlabs.speech-to-text": 0,
+  "duyunzhoudyz.gongwen-party": 0
+ },
+ "make a schedule for watering my plants": {
+  "lionelsimai.environmental-engineering-scheduling-workload": 0,
+  "ferroxlabs.indoor-plant-care": 0,
+  "kingkaonix.plant-tracker": 1,
+  "clawic.plants": 1,
+  "bytesagain.plant": 1
+ },
+ "help me choose a career": {
+  "aicodedecode.career-coach": 1,
+  "samber.devrel-career": 0,
+  "flagrare.career": 0,
+  "curiositech.career-biographer": 0,
+  "paramchoudhary.career-changer-translator": 0,
+  "manager-dot-dev.career-development": 0,
+  "polar-bear-org.start-career-proof-inventory": 0
+ },
+ "write a letter of intent to rent a shop": {
+  "win4r.shopping": 0,
+  "cslawyer1985.letter-of-intent-loi": 0,
+  "cslawyer1985.letter-of-intent": 0
+ },
+ "plan a kids craft afternoon": {
+  "mohitagw15856.kids-online-safety-plan": 0,
+  "hermes-hq.plan-kids-summer": 0,
+  "jamesrochabrun.kids-book-writer": 0,
+  "hermes-hq.create-kids-craft": 1,
+  "hermes-hq.plan-kids-party": 0
+ },
+ "explain the rules of cricket": {
+  "machina-sports.cricket-data": 0,
+  "kingkaonix.cricket-live": 0,
+  "sports-data-hq.cricket-batter-vs-bowler": 0,
+  "guaardvark.rules": 0,
+  "sports-data-hq.cricket-phase-analysis": 0,
+  "sports-data-hq.cricket-venue-effects": 0
+ },
+ "make a checklist for selling my house": {
+  "ferroxlabs.renovate-and-sell-house": 0,
+  "mohitagw15856.the-open-house": 0,
+  "clawic.house": 1,
+  "mohitagw15856.open-house-plan": 0,
+  "mohitagw15856.moving-house-checklist": 0,
+  "hermes-hq.build-house-viewing-checklist": 0,
+  "ferroxlabs.home-buying-checklist": 0
+ },
+ "write a poem for a friend who is moving away": {
+  "abdelrahmanmostafa-eng.write-poem": 1,
+  "hermes-hq.critique-poem": 0,
+  "hermes-hq.write-occasion-poem": 1,
+  "knownasnaffy.daily-poem": 0,
+  "hermes-hq.write-poem-in-form": 1,
+  "bytesagain.poem-generator": 1,
+  "dvcrn.poem-generator": 1
+ },
+ "figure out why my electricity bill is so high": {
+  "the-thought-magician.in-electricity-water-bill-vacant-home": 0,
+  "the-thought-magician.in-od-electricity-bill": 0,
+  "the-thought-magician.in-jh-electricity-bill": 0,
+  "the-thought-magician.in-bihar-electricity-bill": 0,
+  "baestheorem.electricity": 0
+ },
+ "write a job posting for a part time cook": {
+  "polar-bear-org.recruit-job-ad": 1,
+  "infometa.hiring": 1,
+  "varnan-tech.cook-the-blog": 0,
+  "genspark-ai.job-description": 1,
+  "anthropics.job-post-builder": 1,
+  "superdesigndev.recruit": 0,
+  "upwork.write-job-post": 0
+ },
+ "create a menu for my food truck": {
+  "ferroxlabs.launch-food-truck": 0,
+  "hashgraph-online.imagera-menu-design": 1,
+  "awesome-genmedia.menu-design": 1,
+  "ferroxlabs.food-truck-operator": 0,
+  "mvanhorn.pp-bestfoodtrucks": 0,
+  "modbender.food-truck-business-operations": 0,
+  "feimacode.feima-design-menu": 1
+ },
+ "prepare for a citizenship test": {
+  "skills-on-ai.digital-inclusion": 0,
+  "hermes-hq.prepare-citizenship-application": 0,
+  "salmandev.arabic-citizenship": 0,
+  "salmandev.arabic-digital-citizenship": 0,
+  "gerivdb.citizenship-auditor": 0,
+  "hermes-hq.prepare-citizenship-test": 1
+ },
+ "make a savings plan for a new car": {
+  "genspark-ai.personal-finance": 1,
+  "asgeirtj.uber-ride": 0,
+  "mohitagw15856.savings-goal-plan": 1,
+  "jeffreytse.design-college-savings-plan": 0,
+  "mohitagw15856.car-buying-negotiation": 0,
+  "ferroxlabs.savings-planner": 1,
+  "mengto.build-custom-car-garages": 0,
+  "hermes-hq.cut-driving-costs": 0
+ },
+ "write a message to ask my boss for a day off": {
+  "mohitagw15856.ask-for-a-raise": 0,
+  "hermes-hq.write-an-email": 1,
+  "lord1egypt.boss-interaction": 0,
+  "mohitagw15856.saying-no": 0,
+  "curiositech.boss-whisperer": 0,
+  "infometa.boss-skills": 0,
+  "zhangziyana007-sudo.create-boss": 0,
+  "echovic.boss": 0
+ },
+ "organize my recipes": {
+  "readdle.spark-recipe-label-organize": 0,
+  "googleworkspace.recipe-organize-drive-folder": 0,
+  "travisjneuman.recipe-card-creator": 1,
+  "alisaitteke.photoshop-recipes": 0,
+  "deepgram.recipes": 0,
+  "mvanhorn.pp-recipe-goat": 0
+ },
+ "learn basic sign language": {
+  "bergside.basic": 0,
+  "hkuds.clawhub-language-learning": 0,
+  "ferroxlabs.contract-basics-explainer": 0,
+  "orlandoneto.sign-language-interpreter": 0,
+  "firebase.firebase-auth-basics": 0,
+  "jame581.shader-basics": 0,
+  "jeremylongshore.speak-security-basics": 0
+ },
+ "write a press release about our store opening": {
+  "hermes-hq.write-press-release": 1,
+  "asgard-ai-platform.pr-press-release": 1,
+  "mohitagw15856.press-release": 1,
+  "deanpeters.press-release": 0,
+  "purvanshbhatt.press-release-writing": 1,
+  "samber.press-release-writer": 1,
+  "appeeky.press-and-pr": 0,
+  "gethamster.writing-internal-press-releases": 0
+ },
+ "set up a carpool schedule with other parents": {
+  "poriyafj-cod.carpool-etiquette-climber": 0
+ },
+ "make an inventory list for my small shop": {
+  "natea.grocery-shopping": 0,
+  "browser-act.taobao-shop-catalog": 0,
+  "mvanhorn.pp-tiktok-shop": 0,
+  "cosmicstack-labs.inventory-optimizer": 0,
+  "novisfff.shopping-list": 0,
+  "nexscope-ai.tiktok-shop-inventory": 0,
+  "germanfndez.ox-inventory": 0
+ },
+ "write a review of a restaurant": {
+  "asgeirtj.restaurant-booking": 0,
+  "firecrawl.florida-restaurant-acquisition-first-look": 0,
+  "ur-grue.review-writer": 1,
+  "jiayaoqijia.salesportl-restaurants-quality-review-orchestrator": 0,
+  "asgeirtj.restaurant-recommendations": 0,
+  "claudient.restaurant-ops": 0,
+  "danielmiessler.restaurants": 0,
+  "carabain-digital.restaurant-reviews": 0,
+  "datbeat.review-management-restaurant": 0
+ },
+ "turn a pdf into a spreadsheet": {
+  "garrytan.make-pdf": 0,
+  "ildunari.spreadsheet-polish": 0,
+  "davidcho1999.to-excel": 1,
+  "adobe.adobe-anyexcel": 1,
+  "builderio.turn-into-app": 0,
+  "egorfedorov.doc-digest": 0,
+  "anthropics.xlsx": 0
+ },
+ "help me say no to a wedding invitation": {
+  "hashgraph-online.imagera-invitation-suite": 0,
+  "hermes-hq.design-invitation-suite": 0,
+  "weshopai.make-wedding-photo": 0,
+  "mohitagw15856.wedding-vows-writer": 0,
+  "hermes-hq.write-wedding-vows": 0,
+  "the-thought-magician.in-invitation-draft": 0,
+  "the-thought-magician.in-wedding-checklist": 0
+ },
+ "make a lesson about fractions fun": {
+  "genspark-ai.lesson-plan": 1,
+  "rohitg00.lesson": 0,
+  "garethmanning.lesson-opening-designer": 0,
+  "flywifi.lesson-planner": 1,
+  "sickn33.lesson-generator": 0,
+  "lawve-ai.lessons": 0,
+  "ahang1598.fun-mathclass": 0
+ },
+ "write a cv for a nurse": {
+  "paramchoudhary.academic-cv-builder": 0,
+  "jezweb.resume-cover-letter": 1,
+  "mohitagw15856.academic-cv": 0,
+  "mohitagw15856.graduate-cv": 0,
+  "mohitagw15856.executive-cv": 0,
+  "mohitagw15856.returner-cv": 0
+ },
+ "plan a road trip with my dog": {
+  "jykim.road-trip-planning": 1,
+  "abdelrahmanmostafa-eng.create-road-trip-plan": 1,
+  "ferroxlabs.road-trip-vehicle-prep": 0,
+  "muvon.travel-road-trip": 1,
+  "hermes-hq.plan-road-trip": 1,
+  "ferroxlabs.road-trip-planner": 1
+ },
+ "find a good title for my short story": {
+  "tryboy869.user-story-short-descriptive-title": 0,
+  "jtydhr88.sw-story-structure": 0,
+  "zenstory-ai.story-short-write": 0,
+  "phuryn.user-stories": 0,
+  "hermes-hq.tell-data-story": 0,
+  "restierecon.user-story": 0,
+  "elivatemarketingbryan-beep.fx-cover-story": 0
+ },
+ "write a report about a school trip": {
+  "lionelsimai.english-language-teaching-formal-report-writing": 0,
+  "lionelsimai.educational-leadership-formal-report-writing": 0,
+  "lionelsimai.counselling-services-formal-report-writing": 0,
+  "ceo-whyd-it.report-generation": 0,
+  "hermes-hq.plan-field-trip": 0,
+  "nomadamas.gov-overseas-trip-report": 0,
+  "lionelsimai.educational-leadership-assessment-report": 0,
+  "thecolab-ai.ero-school-reports-nz": 0
+ },
+ "make a poster for a lost cat": {
+  "social-media-skills.canva": 0,
+  "awesome-genmedia.poster-design": 1,
+  "anthropics.canvas-design": 1,
+  "feimacode.poster-hero": 0,
+  "nexu-io.poster": 1,
+  "lemonface0309.charles-create-posters": 0,
+  "membranedev.cats": 0,
+  "lord1egypt.lost-animal-lost-dog-lost-cat-virtual-animal-memorial-for-ai-agents": 0,
+  "lord1egypt.lost-cat-virtual-cat-kitten-memorial-for-ai-agents": 0
+ },
+ "build a budget app": {
+  "mkurman.budgeting-planning": 0,
+  "mohitagw15856.event-budget-plan": 0,
+  "louisblythe.budget-extraction-qualification": 0,
+  "mohitagw15856.budget-builder": 0,
+  "genspark-ai.budget-planner": 0,
+  "pkjaslam.budget": 0,
+  "alirezarezvani.financial-analyst": 0
+ },
+ "rename many files at once": {
+  "davidondrej.rename": 0,
+  "terminalskills.batch-processor": 1,
+  "i-synergy.refactor": 0,
+  "abdelrahmanmostafa-eng.rename-files": 1,
+  "vudovn.batch-operations": 1
+ },
+ "schrijf een sollicitatiebrief voor een bijbaan": {
+  "arustydev.cover-letter-writing": 1,
+  "mohitagw15856.job-application": 1,
+  "srbhr.resume-matcher": 0,
+  "aicodedecode.cover-letter-writer": 1,
+  "jezweb.resume-cover-letter": 1,
+  "valentinnikolaev.write-cover-letter": 1,
+  "suxrobgm.cover-letter": 1,
+  "terminalskills.cover-letter": 1,
+  "paramchoudhary.cover-letter-generator": 1
+ },
+ "plan een weekendje weg met vrienden": {
+  "anthropics.sprint-planning": 0,
+  "coreyhaines31.marketing-plan": 0,
+  "anthropics.campaign-plan": 0,
+  "anthropics.account-plan": 0,
+  "anthropics.capacity-plan": 0
+ },
+ "schreibe eine Rede zum 60. Geburtstag": {
+  "elevenlabs.text-to-speech": 0,
+  "openai.speech": 0,
+  "karilaa-dev.speech": 0,
+  "hkuds.public-speaking-rehearsal": 0,
+  "mohitagw15856.public-speaking-prep": 0,
+  "elevenlabs.speech-to-text": 0
+ },
+ "erstelle einen Essensplan für die Woche": {
+  "hermes-hq.plan-meals-for-one": 0,
+  "dadmin88.meal-planning": 1,
+  "mr-nobody-anonymous.food-processing-plan": 0,
+  "scratchpad-sh.meal-plan": 1,
+  "mr-nobody-anonymous.food-safety-plan": 0,
+  "jeremylongworth-source.plan-food-segregation": 0,
+  "hermes-hq.plan-food-exploration": 0,
+  "jayrha.meal-plan-builder": 1,
+  "aicodedecode.meal-plan-generator": 1,
+  "aiskillstore.food-restaurants-email-marketing-specialist": 0
+ },
+ "Bewerbungsgespräch üben": {
+  "cbrock84.hiring-and-interviewing": 0,
+  "genspark-ai.interview-coach": 1,
+  "significant-gravitas.interview-coordination": 0,
+  "anthropics.interview-prep": 0,
+  "shawnpang.interview-kit": 0,
+  "phuryn.interview-script": 0,
+  "phuryn.summarize-interview": 0
+ },
+ "escribir un correo para pedir vacaciones": {
+  "bytedance.newsletter-generation": 0,
+  "readdle.spark-recipe-vacation-catchup": 0,
+  "galyarderlabs.travel-planner": 0,
+  "genspark-ai.email-drafter": 1,
+  "rightnow-ai.email-writer": 1,
+  "boringmarketer.newsletter": 0,
+  "mickpletcher.trip-email-html-itinerary": 0
+ },
+ "crear un menú semanal saludable": {
+  "hermes-hq.plan-meals-for-one": 0,
+  "dadmin88.meal-planning": 1,
+  "jeffreytse.design-menu-planning": 1,
+  "rudi193-cmd.health": 0,
+  "scratchpad-sh.meal-plan": 1,
+  "jayrha.meal-plan-builder": 1,
+  "aicodedecode.meal-plan-generator": 1,
+  "toddward.family-menu": 1,
+  "wubin1836.ai-hive-life-weekly-menu": 0,
+  "alicankaya192.weekly": 0
+ },
+ "faire un CV pour un étudiant": {
+  "pzq-ship-it.make-resume": 1,
+  "mohitagw15856.resume": 1,
+  "genspark-ai.resume-polisher": 1,
+  "paramchoudhary.executive-resume-writer": 0,
+  "jezweb.resume-cover-letter": 1,
+  "paramchoudhary.resume-tailor": 1,
+  "mohitagw15856.graduate-cv": 1
+ },
+ "préparer un exposé sur les volcans": {
+  "genspark-ai.executive-deck": 0,
+  "danielmiessler.presentation": 1,
+  "genspark-ai.slide-planner": 1,
+  "asgeirtj.presentations": 0,
+  "anthropics.pptx": 1
+ },
+ "creare un piano di allenamento in palestra": {
+  "ferroxlabs.music-practice-coach": 0,
+  "curiositech.skill-coach": 0,
+  "clawic.piano": 0,
+  "membranedev.piano": 0,
+  "hkuds.clawhub-piano-teacher": 0,
+  "ferroxlabs.piano-teacher": 0,
+  "ferroxlabs.piano-player": 0
+ },
+ "organizar as finanças da casa": {
+  "adelie-squad.finance": 0,
+  "wshobson.startup-financial-modeling": 0,
+  "mohitagw15856.financial-checkup": 0,
+  "modu-ai.finance-tax-helper": 0,
+  "composiohq.file-organizer": 0,
+  "modu-ai.finance-investor-relations": 0,
+  "anthropics.financial-statements": 0,
+  "modu-ai.finance-insurance-fit": 0,
+  "qodex-ai.financial-document-management": 0,
+  "thecraighewitt.financial-review": 0
+ },
+ "यात्रा की योजना बनाओ": {
+  "esoteria-hq.trip-planning": 1,
+  "borski.trip-log": 0,
+  "sickn33.trip-coupon": 0,
+  "borski.plan-trip": 1,
+  "borski.trip-planner": 1,
+  "cashflow-tech.trips": 0
+ },
+ "doğum günü partisi planla": {
+  "minagayid.event-planning": 1,
+  "genspark-ai.onboarding-plan": 0,
+  "polar-bear-org.frac-90-day-plan": 0,
+  "polar-bear-org.start-ninety-day-plan": 0,
+  "lionelsimai.birthday-party-planner": 1,
+  "refoundai.time-energy-management": 0,
+  "hermes-hq.plan-an-event": 1,
+  "go-vikunja.plan-my-day": 0,
+  "ferroxlabs.milestone-birthday": 0,
+  "hermes-hq.plan-kids-party": 0
+ },
+ "napisz reklamację do sklepu": {
+  "modu-ai.cs-ticket-triage": 0,
+  "cslawyer1985.complaint-triage": 0,
+  "polar-bear-org.cs-complaint-handling-procedure": 0,
+  "khalilbenaz.complaint-letter-writer": 0,
+  "ferroxlabs.business-letter": 1,
+  "hermes-hq.write-complaint-letter": 1,
+  "mohitagw15856.complaint-letter": 1,
+  "canquedehuiyi-cpu.to-tickets": 0,
+  "evermind-ai.handover-ticket": 0,
+  "cslawyer1985.challenge-complaint": 0
+ }
+}

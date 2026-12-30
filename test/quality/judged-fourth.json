@@ -1,0 +1,363 @@
+{
+ "organize a chess evening at the library": {
+  "mohitagw15856.chess-opening-coach": 0,
+  "nobodyonlyc.chess-coach": 0,
+  "hermes-hq.chess-coach": 0,
+  "aicodedecode.chess-analyzer": 0,
+  "lord1egypt.play-chess": 0,
+  "baestheorem.chess": 0,
+  "ferroxlabs.chess-strategist": 0
+ },
+ "plan a day out with my grandparents": {
+  "hashgraph-online.imagera-restore-and-upscale": 0,
+  "mohitagw15856.memoir-story-capture": 0,
+  "leoyeai.childcare-essentials": 0
+ },
+ "write a condolence card": {
+  "mohitagw15856.support-the-bereaved": 0,
+  "boom-vitt.thai-festival-card": 0,
+  "hermes-hq.write-condolence-message": 1,
+  "mohitagw15856.condolence-message-helper": 1,
+  "mohitagw15856.message-for-the-moment": 1
+ },
+ "make a seating chart for a dinner": {
+  "bytedance.chart-visualization": 0,
+  "borski.seats-aero": 0,
+  "cosmicstack-labs.table-manager": 0,
+  "mohitagw15856.whats-for-dinner": 0,
+  "betterpromptme.rustic-candlelit-dinner-portrait": 0
+ },
+ "write instructions for my house sitter": {
+  "hermes-hq.write-house-sitter-guide": 1,
+  "peterbamuhigire.skills-web-dev.skill-writing": 0,
+  "lawve-ai.matter-allocation-instruction": 0,
+  "gringolito.writing-skills": 0,
+  "epicenterhq.skills-and-instructions": 0,
+  "oaustegard.writing-instructions": 0,
+  "slasher-bot.instructions": 0
+ },
+ "help me understand my payslip": {
+  "hermes-hq.explain-payslip": 1,
+  "kieran-ohara.verify-payslip": 0,
+  "xhr-labs.payroll-payslip-view-download-help": 0,
+  "mohitagw15856.fr-bulletin-de-paie-decoder": 0,
+  "mohitagw15856.br-holerite-decoder": 0,
+  "mohitagw15856.ke-payslip-decoder": 0,
+  "mohitagw15856.ng-payslip-decoder": 0,
+  "hkuds.socratic-tutor": 0
+ },
+ "write a cover letter for a teaching job": {
+  "arustydev.cover-letter-writing": 1,
+  "mohitagw15856.job-application": 1,
+  "jayrha.cover-letter-writer": 1,
+  "jezweb.resume-cover-letter": 1,
+  "valentinnikolaev.write-cover-letter": 1,
+  "mohitagw15856.kr-cover-letter": 0,
+  "terminalskills.cover-letter": 1,
+  "paramchoudhary.cover-letter-generator": 1
+ },
+ "make a training schedule for new volunteers": {
+  "cuic19053-hue.volunteer-teaching": 0,
+  "bytesagain.training-plan": 1,
+  "uffamodey.volunteer-coordination": 0,
+  "nobodyonlyc.volunteer-coordinator": 0,
+  "travisjneuman.volunteer-coordinator": 0,
+  "amey-thakur.learning-rate-schedules": 0,
+  "samber.event-volunteers": 0,
+  "skills-on-ai.volunteer-management": 0
+ },
+ "plan a bachelor party weekend": {
+  "lawve-ai.weekend": 0,
+  "skills-on-ai.event-planning": 1,
+  "mohitagw15856.event-budget-plan": 0,
+  "jayrha.event-planner": 1,
+  "genspark-ai.thesis-advisor": 0,
+  "coreyhaines31.events": 0,
+  "hermes-hq.plan-an-event": 1
+ },
+ "write a complaint to my internet provider": {
+  "mohitagw15856.number-porting-dispute-response": 0,
+  "infometa.complaint-handling": 0,
+  "firecrawl.fleet-recall-and-complaint-sweep": 0,
+  "hermes-hq.write-complaint-letter": 1,
+  "mohitagw15856.complaint-letter": 1,
+  "clawic.internet": 0,
+  "cslawyer1985.complaint-draft": 0,
+  "the-thought-magician.in-telecom-complaint": 0,
+  "mohitagw15856.service-complaint-recovery": 0
+ },
+ "make a comparison of two job offers": {
+  "ferroxlabs.loan-comparison": 0,
+  "polar-bear-org.pmjob-offer-comparison": 1,
+  "mohitagw15856.cn-graduate-offer-comparison": 0,
+  "mohitagw15856.offer-comparison": 1,
+  "hisn00w.offer": 0,
+  "paramchoudhary.offer-comparison-analyzer": 1
+ },
+ "create a logo for my coffee shop": {
+  "kingkaonix.jlm-coffee": 0,
+  "danielmiessler.coffee": 0,
+  "nexscope-ai.etsy-shop-branding": 0,
+  "lionelsimai.coffee-shop-plan": 0,
+  "kaankiziltug.logo-design": 1,
+  "arla6ka.make-logo": 1,
+  "weshopai.create-logo": 1,
+  "drn.logo": 1,
+  "resciencelab.logo-creator": 1
+ },
+ "write a short story about a dragon": {
+  "jtydhr88.sw-story-structure": 0,
+  "zenstory-ai.story-short-write": 0,
+  "ferroxlabs.short-story-writing": 1,
+  "ecnu-icalk.wattpad-crossover-reaction-story-generator": 0,
+  "open-metadata.write-stories": 0,
+  "phuryn.user-stories": 0,
+  "hermes-hq.write-short-story": 1,
+  "danielmiessler.writestory": 1
+ },
+ "prepare my child for the first day of school": {
+  "hermes-hq.prepare-child-for-new-sibling": 0,
+  "hermes-hq.prepare-child-for-school": 1,
+  "mohitagw15856.school-choice-decision": 0,
+  "ferroxlabs.school-readiness-prep": 1,
+  "mohitagw15856.newcomer-school-enrolment": 0,
+  "ferroxlabs.child-development": 0,
+  "mohitagw15856.cn-school-entry": 0
+ },
+ "make a maintenance schedule for my car": {
+  "rohitg00.scheduled-maintenance": 0,
+  "muvon.vehicle-maintenance": 1,
+  "hermes-hq.plan-car-maintenance": 1,
+  "mohitagw15856.vehicle-maintenance-schedule": 1,
+  "construct-ai-primary.maintenance-scheduling": 0,
+  "modbender.car": 1
+ },
+ "write an about page for my website": {
+  "leonxlnx.design-taste-frontend": 0,
+  "jezweb.landing-page": 0,
+  "wondelai.create-website": 0,
+  "openclaudia.write-landing": 0,
+  "coreyhaines31.copywriting": 1,
+  "anthropics.frontend-design": 0,
+  "elayadesign.landing-page-design": 0,
+  "jeremylongshore.website-generator": 0
+ },
+ "sort my emails": {
+  "glebis.sorted": 0,
+  "ryanduguid.au-client-email-triage": 0,
+  "asgeirtj.triage": 1,
+  "drnabeelkhan.inbox-triage-sort-your-inbox-into-reply-now-later-ignore": 1,
+  "lebsral.ai-sorting": 0,
+  "bytedance.newsletter-generation": 0,
+  "modbender.email-triager": 1,
+  "anthropics.inbox-manager": 1
+ },
+ "plan a budget friendly trip to Japan": {
+  "mickpletcher.travel-planning": 0,
+  "apify.apify-plan-travel": 0,
+  "significant-gravitas.travel-plan": 1,
+  "travisjneuman.travel-planner": 1,
+  "majiayu000.trip-planner": 1,
+  "mickpletcher.travel-itinerary": 0,
+  "zexuanw958-svg.travel-plan-viz": 0
+ },
+ "write interview questions for a receptionist": {
+  "significant-gravitas.user-interview-guide": 0,
+  "mohitagw15856.interview-me": 0,
+  "anthropics.interview-prep": 1,
+  "a5c-ai.interview-questions": 1,
+  "phuryn.interview-script": 0
+ },
+ "make a timeline of the french revolution": {
+  "benbrastmckie.skill-timeline": 0,
+  "jleechanorg.timeline": 0,
+  "danielrosehill.timeline": 0,
+  "clawic.french": 0,
+  "zebbern.timeline-builder": 1,
+  "phamthean123.timeline-get": 0
+ },
+ "help me memorize vocabulary": {
+  "bytesagain.flashcard": 1,
+  "jeffreytse.apply-memory-palace": 1,
+  "neolabhq.memorize": 0,
+  "hahyeonjeon.memorization": 0,
+  "jeffreytse.apply-morpheme-analysis": 1
+ },
+ "write a proposal to renovate the playground": {
+  "hermes-hq.home-renovation-track": 0,
+  "clawic.home-renovation": 0,
+  "ferroxlabs.home-renovation-planner": 0,
+  "mohitagw15856.renovation-scope-and-budget": 0,
+  "ferroxlabs.renovation-budget": 0
+ },
+ "make a workout for bad knees": {
+  "esoteria-hq.workout-planning": 1,
+  "mohitagw15856.home-workout-builder": 1,
+  "sundial-org.workout-logger": 0,
+  "nadavyigal.workout-explainer": 0,
+  "jayrha.workout-planner": 1,
+  "ferroxlabs.workout-planner": 1,
+  "clawic.workouts": 0,
+  "sundial-org.workout": 0
+ },
+ "write a bash script to back up a folder": {
+  "steveclarke.bash-script-writing": 1,
+  "sickn33.bash-scripting": 1,
+  "rightnow-ai.shell-scripting": 1,
+  "jeremylongshore.bash-script-helper": 1,
+  "akin-ozer.bash-script-generator": 1,
+  "ecnu-icalk.find-steam-id3-via-bash-script": 0
+ },
+ "make flash sale posts for instagram": {
+  "kursku.flash-sale-playbook": 0,
+  "coreyhaines31.social": 1,
+  "jakeschincariol.ig-plan": 0,
+  "jezweb.social-media-posts": 1,
+  "jeremylongshore.instagram-post": 0
+ },
+ "calculate the cost of a new roof": {
+  "jeremylongworth-source.calculate-eoq": 0,
+  "jeffreytse.calculate-cost-per-wear": 0,
+  "jeremylongshore.calculating-crypto-taxes": 0,
+  "jeffreytse.calculate-cloud-costs": 0,
+  "chimeranext.freight-calculate-costs": 0,
+  "jeremylongworth-source.calculate-freight-cost": 0
+ },
+ "schrijf een klachtenbrief aan de verhuurder": {
+  "khalilbenaz.complaint-letter-writer": 0,
+  "mohitagw15856.demand-letter": 0,
+  "mohitagw15856.reference-letter": 0,
+  "bytesagain.dispute-letter": 1,
+  "jezweb.resume-cover-letter": 0,
+  "hermes-hq.write-complaint-letter": 1,
+  "mohitagw15856.uk-nhs-complaint-letter": 0,
+  "mohitagw15856.complaint-letter": 1,
+  "paramchoudhary.cover-letter-generator": 0
+ },
+ "maak een oefentoets geschiedenis": {
+  "galyarderlabs.language-learning": 0,
+  "mohitagw15856.exam-study-plan": 0,
+  "clawic.learn": 0,
+  "zekainie.exam-help": 0,
+  "aicodedecode.learning-sprint-planner": 0,
+  "infometa.exam-learning-analysis": 0,
+  "anthropics.exam-forecast": 0,
+  "github.exam-ready": 0
+ },
+ "plan een personeelsuitje": {
+  "ferroxlabs.hire-employee": 0,
+  "xhr-labs.employee": 0,
+  "jeffreytse.design-employee-onboarding": 0,
+  "skills-on-ai.employee-onboarding": 0,
+  "anthropics.onboarding": 0,
+  "mohitagw15856.first-hire-plan": 0,
+  "genspark-ai.onboarding-plan": 0,
+  "refoundai.fixing-underperforming-teams": 0,
+  "refoundai.coaching-development": 0
+ },
+ "schreibe einen Lebenslauf für eine Ausbildung": {
+  "hermes-hq.write-a-resume": 1,
+  "mohitagw15856.resume": 1,
+  "cosmicstack-labs.resume-writing": 1,
+  "genspark-ai.resume-polisher": 1,
+  "paramchoudhary.executive-resume-writer": 0,
+  "jezweb.resume-cover-letter": 1,
+  "paramchoudhary.resume-tailor": 1
+ },
+ "organisiere ein Sommerfest im Verein": {
+  "mohitagw15856.event-budget-plan": 0,
+  "lionelsimai.event-plan": 1,
+  "klotzkette.handel-dienstleistung-verein-bearbeiten": 0,
+  "seb1n.file-organization": 0,
+  "aiskillstore.party-drink-planner": 0,
+  "jayrha.event-planner": 1,
+  "composiohq.file-organizer": 0,
+  "galaxy-dawn.latex-conference-template-organizer": 0,
+  "openclaudia.organize-skills": 0,
+  "hermes-hq.plan-an-event": 1
+ },
+ "organizar una mudanza": {
+  "clawic.house": 0,
+  "hermes-hq.moving-house-track": 1,
+  "seb1n.file-organization": 0,
+  "w159.codebase-organization": 0,
+  "mohitagw15856.relocation-planner": 1,
+  "composiohq.file-organizer": 0,
+  "galaxy-dawn.latex-conference-template-organizer": 0,
+  "openclaudia.organize-skills": 0,
+  "mohitagw15856.moving-house-checklist": 1,
+  "ferroxlabs.moving-checklist": 1
+ },
+ "escribir un poema de amor": {
+  "momozi1996.ximurong-perspective": 0,
+  "abdelrahmanmostafa-eng.write-poem": 1,
+  "hermes-hq.critique-poem": 0,
+  "hermes-hq.write-occasion-poem": 0,
+  "hermes-hq.write-poem-in-form": 1,
+  "bytesagain.poem-generator": 1,
+  "ahang1598.relationship-signal-clarity": 0,
+  "ecnu-icalk.创作古风爱情诗词": 0
+ },
+ "rédiger une lettre de démission": {
+  "warpcode.document-authoring": 0,
+  "mohitagw15856.demand-letter": 0,
+  "mohitagw15856.reference-letter": 0,
+  "hermes-hq.write-resignation-letter": 1,
+  "mohitagw15856.resignation-letter": 1,
+  "jezweb.resume-cover-letter": 0,
+  "mohitagw15856.complaint-letter": 0,
+  "paramchoudhary.cover-letter-generator": 0,
+  "mohitagw15856.jp-resignation-procedures": 0
+ },
+ "scrivere un curriculum": {
+  "hermes-hq.write-a-resume": 1,
+  "mohitagw15856.resume": 1,
+  "cosmicstack-labs.resume-writing": 1,
+  "genspark-ai.resume-polisher": 1,
+  "paramchoudhary.executive-resume-writer": 0,
+  "jezweb.resume-cover-letter": 1,
+  "paramchoudhary.resume-tailor": 1
+ },
+ "planejar uma festa junina na escola": {
+  "skills-on-ai.event-planning": 1,
+  "anthropics.sprint-planning": 0,
+  "sickn33.party-planning": 1,
+  "coreyhaines31.marketing-plan": 0,
+  "anthropics.campaign-plan": 0,
+  "mohitagw15856.event-budget-plan": 0,
+  "anthropics.account-plan": 0,
+  "anthropics.capacity-plan": 0,
+  "jayrha.event-planner": 1,
+  "hermes-hq.plan-an-event": 1
+ },
+ "घर का बजट बनाओ": {
+  "genspark-ai.personal-finance": 1,
+  "mohitagw15856.event-budget-plan": 0,
+  "louisblythe.budget-extraction-qualification": 0,
+  "ferroxlabs.family-budget-conversation": 0,
+  "mohitagw15856.budget-builder": 1,
+  "jayrha.personal-budget-planner": 1,
+  "genspark-ai.budget-planner": 0,
+  "asgeirtj.artifact-template-financial-budget": 0,
+  "skills-on-ai.personal-budget": 1,
+  "jeffreytse.design-budget": 1
+ },
+ "kapak yazısı yaz": {
+  "tonone-ai.copy-write": 0,
+  "coreyhaines31.copy-editing": 0,
+  "leonxlnx.taste-copywriting": 0,
+  "coreyhaines31.copywriting": 0,
+  "spencerpauly.writing-copy": 0,
+  "anthropics.ux-copy": 0
+ },
+ "napisz przemówienie na wesele": {
+  "kalyvask.speech-coach": 1,
+  "mohitagw15856.wedding-speech": 1,
+  "ferroxlabs.personal-speech": 1,
+  "elevenlabs.text-to-speech": 0,
+  "openai.speech": 0,
+  "hkuds.public-speaking-rehearsal": 0,
+  "mohitagw15856.public-speaking-prep": 0,
+  "elevenlabs.speech-to-text": 0
+ }
+}
