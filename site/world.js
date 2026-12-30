@@ -4,9 +4,20 @@ import * as T from './three.city.min.js';
 
 const bus = window.skilltective, canvas = document.getElementById('world'), tag = document.getElementById('tag'), pauseBtn = document.getElementById('pause'), stage = document.getElementById('top');
 const BLUE = 0x2443c4, AREAS = ['Hiring', 'Legal', 'Money', 'Marketing', 'Sales', 'Design', 'Documents', 'Data', 'Learning', 'Code'];
-const COLS = 5, W = 12, D = 20, GAP = 7, PX = W + GAP, PZ = D + GAP;
 const mix = (a, b, t) => a + (b - a) * t, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = t => t * t * (3 - 2 * t);
-const X0 = -(COLS * PX) / 2, Z0 = -PZ;                                  // streets run at X0 + k*PX and Z0 + k*PZ
+
+// The plan is Manhattan. Coastline, Broadway and Central Park come from real coordinates, turned 29 degrees so that Fifth Avenue runs straight,
+// in kilometres: x to the east, y uptown. One unit in the model is one block. North-south is drawn a little shorter than it really is.
+const WEST = [[1.33, -9.5], [.95, -9.57], [.39, -9.18], [-.05, -8.03], [-.19, -6.9], [-.87, -5.31], [-1.12, -4.68], [-1.34, -3.59], [-1.35, -1.82], [-1.36, -.5], [-1.34, 1.48], [-1.39, 4.18], [-1.27, 5.71], [-2.02, 7.77], [-2.02, 9.68], [-2.05, 11.31], [-1.78, 11.52]];
+const EAST = [[1.05, -9.57], [1.33, -9.04], [1.75, -8.24], [2.21, -7.86], [3.21, -7.05], [2.97, -5.92], [2.65, -5.08], [2.06, -4.52], [1.87, -3.66], [1.84, -2.99], [1.99, -1.7], [2.23, -.55], [2.25, .8], [1.74, 1.47], [2.06, 1.84], [2.17, 3.22], [1.82, 3.86], [.98, 4.6], [.61, 5.35], [-.12, 6.41], [-.53, 8.03], [-.49, 10.4], [-.67, 11.5]];
+const BROADWAY = [[.82, -9.12], [.83, -8.05], [.95, -6.41], [.85, -5.13], [.63, -4.59], [.32, -3.67], [.04, -2.77], [-.24, -1.64], [-.81, -.62], [-.91, 1.28], [-1.06, 2.97], [-1, 7.13], [-1.42, 10.07]];
+const SX = 15, SZ = 9, FIFTH = .62, ROAD = 7, MID = -2.6;                // Fifth Avenue and the cross streets are wide enough to walk through
+const X = km => (km - FIFTH) * SX - ROAD / 2, Z = km => (MID - km) * SZ, at = (line, y) => { if (y <= line[0][1]) return line[0][0]; for (let i = 1; i < line.length; i++) if (y <= line[i][1]) return mix(line[i - 1][0], line[i][0], (y - line[i - 1][1]) / (line[i][1] - line[i - 1][1])); return line.at(-1)[0]; };
+const km = z => MID - z / SZ, west = z => X(at(WEST.slice(1), km(z))), east = z => X(at(EAST, km(z))), broadway = z => X(at(BROADWAY, km(z)));
+const STREETS = [-9.0, -5.85, -3.75, -1.64, 2.49].map(Z), NORTH = Z(11.52), SOUTH = Z(-9.57);      // Battery, Houston, 34th, 59th and 110th Street
+const PARK = { x0: X(-.24), x1: X(.62), z0: STREETS[4] + ROAD / 2, z1: STREETS[3] - ROAD / 2 };
+// Which kind of skill lives where: [area, row, side, x and y of its tallest part]
+const PLACE = { Legal: [0, -1, .35, -8.6], Money: [0, 1, 1.25, -8.6], Learning: [1, -1, .2, -4.7], Code: [1, 1, 1.1, -4.6], Design: [2, -1, -.1, -3.1], Marketing: [2, 1, 1.15, -3.1], Documents: [3, -1, -.45, -.6], Data: [3, 1, .9, -.6], Hiring: [4, -1, -.5, 3.6], Sales: [4, 1, 1.1, 3.3] };
 
 // The page shows a still picture of this scene until the first 3D image is ready (class "live"). No WebGL: the picture simply stays.
 const breathe = () => new Promise(r => setTimeout(r));                   // gives the page a turn between the heavy steps
@@ -16,11 +27,11 @@ async function start() {
   const skills = await (bus.skills || fetch('skills.json').then(r => r.json())); await document.fonts.load('600 40px Pixelify').catch(() => {});
   const gl = new T.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
   gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap;
-  const scene = new T.Scene(); scene.background = new T.Color(BLUE); scene.fog = new T.Fog(BLUE, 70, 170);
-  const cam = new T.PerspectiveCamera(32, 1, 1, 400);
+  const scene = new T.Scene(); scene.background = new T.Color(BLUE); scene.fog = new T.Fog(BLUE, 100, 230);
+  const cam = new T.PerspectiveCamera(32, 1, 1, 700);
   scene.add(new T.HemisphereLight(0xffffff, 0x7d95ff, 2.15));
-  const sun = new T.DirectionalLight(0xfff4dc, 2.3); sun.position.set(-46, 62, 34); sun.castShadow = true; sun.shadow.mapSize.setScalar(innerWidth < 820 ? 1024 : 2048);
-  Object.assign(sun.shadow.camera, { left: -66, right: 66, top: 50, bottom: -50, near: 1, far: 190 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.05; scene.add(sun);
+  const sun = new T.DirectionalLight(0xfff4dc, 2.3); sun.position.set(-46, 62, 34); sun.castShadow = true; sun.shadow.mapSize.setScalar(innerWidth < 820 ? 1536 : 3072);
+  Object.assign(sun.shadow.camera, { left: -96, right: 96, top: 84, bottom: -84, near: -60, far: 240 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.05; scene.add(sun);
 
   await breathe(); ground(scene); await breathe(); const city = blocks(scene, skills), man = detective(); scene.add(man.body); await breathe();
 
@@ -47,10 +58,10 @@ async function start() {
   // Camera per scene: look-at, distance, angle around, height angle, shift of the picture (part of the width and height).
   const near = () => city.pick || { x: 0, z: 0 };
   const shots = [
-    () => ({ x: man.x * (wide ? .72 : 1), y: 3, z: man.z * .5 + 4, d: wide ? 74 : 78, a: .3, e: .58, sx: wide ? .2 : 0, sy: wide ? .03 : .07 }),
-    () => ({ x: man.x, y: 6, z: man.z, d: wide ? 42 : 50, a: .28, e: .2, sx: wide ? .2 : 0, sy: wide ? 0 : -.18 }),
-    () => ({ x: mix(near().x, man.x, .5), y: 1, z: near().z, d: wide ? 62 : 84, a: -.35, e: .74, sx: wide ? -.17 : 0, sy: wide ? 0 : -.18 }),
-    () => ({ x: near().x, y: 5, z: near().z + 3, d: wide ? 40 : 74, a: .3, e: .34, sx: wide ? .2 : 0, sy: wide ? .02 : -.37 })
+    () => ({ x: wide ? man.x * .7 : man.x + 3, y: 2, z: man.z + (wide ? 2 : 0), d: 104, a: .3, e: .86, sx: wide ? .2 : 0, sy: wide ? .06 : .15 }),
+    () => ({ x: man.x, y: 5, z: man.z, d: wide ? 54 : 60, a: .28, e: .86, sx: wide ? .2 : 0, sy: wide ? 0 : -.18 }),
+    () => ({ x: wide ? 4 : 0, y: 0, z: mix(near().z, 0, .55), d: wide ? 262 : 330, a: wide ? -.62 : -.5, e: 1.05, sx: wide ? -.17 : 0, sy: wide ? .01 : -.14 }),
+    () => ({ x: near().x, y: 4, z: near().z + 3, d: wide ? 54 : 84, a: .3, e: .86, sx: wide ? .2 : 0, sy: wide ? .02 : -.37 })
   ];
   const view = shots[0](), mouse = { x: 0, y: 0 }, v = new T.Vector3();
   addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; } }, { passive: true });
@@ -58,10 +69,11 @@ async function start() {
   // What he is doing: listen, search, found. In the first scene this runs by itself, further down the scroll decides.
   let phase = 'listen', since = 0, auto = true, paused = !!bus.wait, time = 0, px = 14, spin = 0, route = [], stops = 0, held = null;
   const go = p => { phase = p; since = time; if (p === 'search') { stops = 0; city.candidates(EXAMPLES[bus.now]); plan(); } if (p === 'found') { route = path(man, front(city.pick)); } };
-  const front = p => ({ x: p.x - 4.6, z: Z0 + PZ * (p.row + 1) });
-  function plan() { const p = city.pick, r = Math.random; route = path(man, stops === 0 ? { x: clamp(p.x + (p.x > 0 ? -1 : 1) * (15 + r() * 8), -44, 44), z: Z0 + PZ * (r() < .5 ? 1 : 2) } : front(p)); }
+  const front = p => ({ x: p.x - 4.6, z: STREETS[p.row] });
+  function plan() { const p = city.pick, r = Math.random; route = path(man, stops === 0 ? { ...onStreet(p.x + (p.x > 0 ? -1 : 1) * (15 + r() * 8), clamp(p.row + (r() < .5 ? 0 : r() < .5 ? 1 : -1), 1, 4)) } : front(p)); }
+  function onStreet(x, k) { const z = STREETS[k]; return { x: clamp(x, west(z) + 4, east(z) - 4), z }; }
   bus.on((i, byHand) => { city.choose(EXAMPLES[i]); go(bus.still ? 'found' : 'listen'); if (byHand) auto = true; if (bus.still) { Object.assign(man, front(city.pick)); route = []; } dirty = true; });
-  city.choose(EXAMPLES[bus.now]); Object.assign(man, { x: -30, z: Z0 + 2 * PZ, turn: 0 }); bus.live = true;
+  city.choose(EXAMPLES[bus.now]); Object.assign(man, { x: 0, z: STREETS[2], turn: 0 }); bus.live = true;
   if (bus.still) { Object.assign(man, front(city.pick)); phase = 'found'; since = -9; pauseBtn.hidden = true; }
   pauseBtn.onclick = () => { paused = !paused; pauseBtn.textContent = paused ? 'Play animation' : 'Pause animation'; pauseBtn.setAttribute('aria-pressed', paused); if (paused) bus.typedFully(); };
 
@@ -81,7 +93,7 @@ async function start() {
     // Walking
     let pace = 0; const speed = 27;
     if (route.length) { const g = route[0], dx = g.x - man.x, dz = g.z - man.z, l = Math.hypot(dx, dz), s = speed * dt; pace = 1; man.want = Math.atan2(dx, dz); if (l <= s) { man.x = g.x; man.z = g.z; route.shift(); man.look = 0; } else { man.x += dx / l * s; man.z += dz / l * s; } }
-    else man.want = phase === 'listen' ? view.a : phase === 'found' ? view.a + .55 : man.z > Z0 + 1.5 * PZ || Math.floor(time / 1.7) % 2 ? Math.PI + Math.sin(time * 2.4) * .7 : Math.sin(time * 2.4) * .7;
+    else man.want = phase === 'listen' ? view.a : phase === 'found' ? view.a + .55 : Math.floor(time / 1.7) % 3 ? Math.PI + Math.sin(time * 2.4) * .7 : Math.sin(time * 2.4) * .7;
     man.move(dt, pace, phase, t, route.length === 0, bus.still ? 0 : time);
     const there = phase === 'found' && !route.length; if (there) man.done ??= time; else man.done = null;
     const up = there || bus.still ? 1 : 0; spin += dt; city.tick(dt, phase, up, man, bus.still);
@@ -92,7 +104,7 @@ async function start() {
     for (const n in view) view[n] = mix(view[n], mix(a[n], b[n], f), soft);
     const az = view.a + (bus.still ? 0 : Math.sin(time * .16) * .07) + mouse.x * .1, el = clamp(view.e + mouse.y * .05, .1, 1.3);
     cam.position.set(view.x + Math.sin(az) * Math.cos(el) * view.d, view.y + Math.sin(el) * view.d, view.z + Math.cos(az) * Math.cos(el) * view.d); cam.lookAt(view.x, view.y, view.z);
-    cam.setViewOffset(w, h, -view.sx * w, -view.sy * h, w, h); cam.updateMatrixWorld();
+    cam.setViewOffset(w, h, -view.sx * w, -view.sy * h, w, h); cam.updateMatrixWorld(); scene.fog.near = view.d * 1.02; scene.fog.far = view.d * 2.1;   // the far end of the island fades into the blue
     // Lens and label
     const see = (o, r) => { v.copy(o).project(cam); return { x: (v.x + 1) / 2 * w, y: (1 - v.y) / 2 * h, r: r / (Math.tan(16 * Math.PI / 180) * cam.position.distanceTo(o)) * h / 2 }; };
     man.body.updateMatrixWorld(true); man.glass.getWorldPosition(v); const lens = see(v.clone(), 1.75), on = phase !== 'listen';
@@ -120,31 +132,53 @@ async function start() {
   bus.on(i => label(EXAMPLES[i])); label(EXAMPLES[bus.now]);
 }
 
-// Along the streets only: first sideways to a crossing, then to the other street, then to the spot.
-function path(from, to) {
-  if (Math.abs(from.z - to.z) < .1) return [to];
-  let best = null; for (let k = 0; k <= COLS; k++) { const x = X0 + k * PX, l = Math.abs(x - from.x) + Math.abs(x - to.x); if (!best || l < best.l) best = { x, l }; }
-  return [{ x: best.x, z: from.z }, { x: best.x, z: to.z }, to];
-}
+// Along the streets only: first to Fifth Avenue, then up or down to the other street, then to the spot.
+function path(from, to) { return Math.abs(from.z - to.z) < .1 ? [to] : [{ x: 0, z: from.z }, { x: 0, z: to.z }, to]; }
 
 function ground(scene) {
-  const c = document.createElement('canvas'), S = 2048, wide = COLS * PX + 26, deep = 2 * PZ + 26; c.width = S; c.height = Math.round(S * deep / wide); const g = c.getContext('2d'), k = S / wide;
-  g.fillStyle = '#2f51dc'; g.fillRect(0, 0, S, c.height); g.strokeStyle = '#4567ee'; g.lineWidth = 2; g.beginPath();
-  for (let i = 0; i <= wide; i += 2) { g.moveTo(i * k, 0); g.lineTo(i * k, c.height); } for (let i = 0; i <= deep; i += 2) { g.moveTo(0, i * k); g.lineTo(S, i * k); } g.stroke();
-  g.font = `600 ${3 * k}px Pixelify, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff';
-  AREAS.forEach((n, i) => g.fillText(n, (13 + (i % COLS + .5) * PX) * k, (13 + (Math.floor(i / COLS) + 1) * PZ + 1.2) * k));
+  const box = new T.BoxGeometry(1, 1, 1), M = new T.Matrix4(), Q = new T.Quaternion(), P = new T.Vector3(), S = new T.Vector3(), C = new T.Color();
+  const many = (list, tint, cast) => { const m = new T.InstancedMesh(box, new T.MeshLambertMaterial(), list.length); list.forEach(([x, y, z, w, h, d, c, turn = 0], i) => { m.setMatrixAt(i, M.compose(P.set(x, y, z), Q.setFromAxisAngle(new T.Vector3(0, 1, 0), turn), S.set(w, h, d))); m.setColorAt(i, C.set(c ?? tint)); }); m.castShadow = !!cast; m.receiveShadow = true; m.frustumCulled = false; scene.add(m); return m; };
+  // The island itself, in steps of one block: the coast is as pixelated as the rest.
+  const rows = []; for (let z = NORTH; z < SOUTH; z += 1.5) { const c = z + .75, a = Math.round(west(c)), b = Math.round(east(c)); if (b - a > 1) rows.push([a, b, c]); }
+  many(rows.map(([a, b, z]) => [(a + b) / 2, -1.02, z, b - a, 2, 1.5]), 0x3a5cec);
+  // Streets, park and names, painted on top.
+  const x0 = -46, wide = 92, deep = SOUTH - NORTH + 4, z0 = NORTH - 2, k = 14, c = document.createElement('canvas'); c.width = wide * k; c.height = Math.round(deep * k); const g = c.getContext('2d'), px = x => (x - x0) * k, pz = z => (z - z0) * k, rect = (x, z, w, d, f) => { g.fillStyle = f; g.fillRect(px(x), pz(z), w * k, d * k); };
+  g.save(); g.beginPath(); for (const [a, b, z] of rows) g.rect(px(a), pz(z - .75), (b - a) * k, 1.5 * k + 1); g.clip();
+  g.fillStyle = '#3557e4'; g.fillRect(0, 0, c.width, c.height); g.strokeStyle = '#4a6cf3'; g.lineWidth = 2; g.beginPath(); for (let i = 0; i <= wide; i += 2) { g.moveTo(i * k, 0); g.lineTo(i * k, c.height); } for (let i = 0; i <= deep; i += 2) { g.moveTo(0, i * k); g.lineTo(c.width, i * k); } g.stroke();
+  const road = '#5b7bfa'; rect(-ROAD / 2, Z(4.9), ROAD, Z(-8.9) - Z(4.9), road); STREETS.forEach((z, i) => i && rect(x0, z - ROAD / 2, wide, ROAD, road));
+  g.strokeStyle = road; g.lineWidth = 2.6 * k; g.lineJoin = 'round'; g.beginPath(); BROADWAY.forEach(([x, y], i) => g[i ? 'lineTo' : 'moveTo'](px(X(x)), pz(Z(y)))); g.stroke();
+  const pw = PARK.x1 - PARK.x0, pd = PARK.z1 - PARK.z0; rect(PARK.x0, PARK.z0, pw, pd, '#2fae7d'); rect(PARK.x0 + 5, Z(.84) - 3, 6, 5, '#8fd0ff'); rect(PARK.x0 + 2, Z(-.75), 5, 3, '#8fd0ff'); rect(PARK.x0 + 4, Z(-.75) + 2, 4, 2, '#8fd0ff');
+  g.strokeStyle = '#bfe9cf'; g.lineWidth = k * .6; g.strokeRect(px(PARK.x0 + 1), pz(PARK.z0 + 1), (pw - 2) * k, (pd - 2) * k);
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; const text = (t, x, z, size, turn = 0) => { g.save(); g.translate(px(x), pz(z)); g.rotate(turn); g.font = `600 ${size * k}px Pixelify, sans-serif`; g.fillText(t, 0, 0); g.restore(); };
+  for (const [n, [row, side]] of Object.entries(PLACE)) { const z = STREETS[row] + (row ? -.9 : -9), a = west(z), b = east(z); text(n, row ? side < 0 ? (a - 3) / 2 : (b + 3) / 2 : side * 9, z, row ? Math.min(3, (side < 0 ? -a - 5 : b - 5) / n.length / .62) : 2.4); }
+  g.globalAlpha = .85; text('Fifth Ave', 0, (STREETS[1] + STREETS[2]) / 2, 2.2, -Math.PI / 2); text('Fifth Ave', 0, (STREETS[3] + STREETS[4]) / 2, 2.2, -Math.PI / 2); g.restore();
   const map = new T.CanvasTexture(c); map.colorSpace = T.SRGBColorSpace; map.anisotropy = 8;
-  const m = new T.Mesh(new T.BoxGeometry(wide, 2, deep), [0, 0, 1, 0, 0, 0].map(top => new T.MeshLambertMaterial(top ? { map } : { color: 0x16298a }))); m.position.y = -1; m.receiveShadow = true; scene.add(m);
+  const top = new T.Mesh(new T.PlaneGeometry(wide, deep), new T.MeshLambertMaterial({ map, alphaTest: .5 })); top.rotation.x = -Math.PI / 2; top.position.set(x0 + wide / 2, .01, z0 + deep / 2); top.receiveShadow = true; scene.add(top);
+  // Trees in Central Park, bridges, and short waves around the island.
+  const rnd = n => { const v = Math.sin(n * 127.1) * 43758.5; return v - Math.floor(v); }, trees = []; for (let i = 0; i < 230; i++) { const x = PARK.x0 + 1 + rnd(i) * (pw - 2), z = PARK.z0 + 1 + rnd(i + 500) * (pd - 2), h = .8 + rnd(i + 900) * 1.3; if ((Math.abs(x - PARK.x0 - 8) < 3.8 && Math.abs(z - Z(.84) + .5) < 3.4) || (x < PARK.x0 + 8.6 && Math.abs(z - Z(-.75) - 2) < 2.8)) continue; trees.push([x, h / 2, z, .9 + rnd(i + 70) * .5, h, .9 + rnd(i + 80) * .5, [0x1f9468, 0x35bd88, 0x58d3a0][i % 3]]); }
+  many(trees, 0, true);
+  const deck = []; for (const [a, b, c, d] of [[1.72, -8.19, 2.75, -8.7], [2.21, -7.86, 3.2, -8.35], [3.02, -6.53, 4.2, -6.65], [1.95, -1.7, 3.3, -1.55], [-2.02, 7.77, -3.4, 7.45]]) { const ax = X(a), az = Z(b), bx = X(c), bz = Z(d), l = Math.hypot(bx - ax, bz - az), turn = -Math.atan2(bz - az, bx - ax), on = t => [mix(ax, bx, t), mix(az, bz, t)]; { const [x, z] = on(.5); deck.push([x, 1.6, z, l + 3, .5, 2, 0xdfe6ff, turn]); } for (const t of [.25, .8]) { const [x, z] = on(t); deck.push([x, 2.4, z, 1, 6.4, 2.6, 0xffffff, turn]); } }
+  many(deck, 0xffffff, true);
+  const wave = []; for (let i = 0; i < 420; i++) { const x = -75 + rnd(i + 1500) * 150, z = NORTH - 14 + rnd(i + 2500) * (SOUTH - NORTH + 60); if (z < SOUTH + 1 && z > NORTH - 1 && x > west(z) - 2 && x < east(z) + 2) continue; wave.push([x, -1.6, z, 1 + rnd(i) * 2.4, .1, .35, i % 3 ? 0x3153d6 : 0x4a6cf0]); }
+  many(wave, 0x3153d6).receiveShadow = false;
 }
 
 function blocks(scene, skills) {
   const geo = new T.BoxGeometry(1, 1, 1).translate(0, .5, 0), col = new Float32Array(geo.attributes.position.count * 3); for (let i = 0; i < geo.attributes.position.count; i++) col.fill(geo.attributes.position.getY(i) > .5 ? 1 : .74, i * 3, i * 3 + 3); geo.setAttribute('color', new T.BufferAttribute(col, 3));
-  const high = s => .35 + 10 * (Math.log10(1 + s) / 5.55) ** 3, all = [];
+  const high = s => .3 + 7 * (Math.log10(1 + s) / 5.55) ** 3, all = [];
   for (let a = 0; a < AREAS.length; a++) {
-    const cells = []; for (let x = 0; x < W; x++) for (let z = 0; z < D; z++) cells.push({ x, z, r: Math.hypot((x - W / 2 + .5) / W, (z - D / 2 + .5) / D) + ((x * 73 + z * 151 + a * 31) % 97) / 260 });
-    const mine = skills.filter(s => s[3] === a), stars = mine.filter(s => s[4]), rest = mine.filter(s => !s[4]).sort((p, q) => q[2] - p[2]); cells.sort((p, q) => p.r - q.r);
-    const put = (s, c) => all.push({ i: all.length, name: s[0], by: s[1], stars: s[2], id: s[4], h: high(s[2]), row: Math.floor(a / COLS), area: a, x: X0 + (a % COLS) * PX + GAP / 2 + c.x + .5, z: Z0 + Math.floor(a / COLS) * PZ + GAP / 2 + c.z + .5 });
-    stars.forEach((s, n) => { const c = cells.splice(cells.findIndex(c => c.z === D - 1 && c.x === 3 + n * 5), 1)[0]; put(s, c); }); rest.forEach((s, n) => cells[n] && put(s, cells[n]));   // the examples stand at the street side
+    const [row, side, cx, cy] = PLACE[AREAS[a]], mine = skills.filter(s => s[3] === a), south = row ? STREETS[row] - ROAD / 2 : SOUTH - 1.5, north = row < 4 ? STREETS[row + 1] + ROAD / 2 : Z(side < 0 ? 11.2 : 4.9), tx = X(cx), tz = Z(cy);
+    // Blocks of three by four with a narrow street between. Where there is more land than skills (uptown), the buildings are bigger.
+    let cells, size = 1; for (; ; size += .05) {
+      cells = []; for (let j = 0, z = south - size / 2 - .3; z > north + size / 2; z -= size + (++j % 4 ? 0 : .7)) for (let i = 0, x = side * (ROAD / 2 + size / 2 + .3); Math.abs(x) < 60; x += side * (size + (++i % 3 ? 0 : .8))) {
+        if (x - size / 2 < west(z) + .8 || x + size / 2 > east(z) - .8 || Math.abs(x - broadway(z)) < 1.3 + size / 2 || (row === 3 && side < 0 && x + size / 2 > PARK.x0 - .6)) continue;
+        cells.push({ x, z, j, size, r: Math.hypot((x - tx) / 16, (z - tz) / 14) + ((Math.round(x * 73) + Math.round(z * 151) + a * 31) % 97 + 97) % 97 / 260 });
+      }
+      if (cells.length <= mine.length * 1.02 || size > 2.6) break;
+    }
+    const stars = mine.filter(s => s[4]), rest = mine.filter(s => !s[4]).sort((p, q) => q[2] - p[2]); cells.sort((p, q) => p.r - q.r);
+    const put = (s, c) => all.push({ i: all.length, name: s[0], by: s[1], stars: s[2], id: s[4], h: high(s[2]), row, area: a, size: c.size, x: c.x, z: c.z });
+    stars.forEach((s, n) => { const goal = side * (9 + n * 5), best = cells.filter(c => !c.j).sort((p, q) => Math.abs(p.x - goal) - Math.abs(q.x - goal))[0]; cells.splice(cells.indexOf(best), 1); put(s, best); }); rest.forEach((s, n) => cells[n] && put(s, cells[n]));   // the examples stand at the street side
   }
   const n = all.length, body = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ vertexColors: true }), n), roof = all.filter(b => b.h > 3), caps = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ vertexColors: true }), roof.length);
   for (const m of [body, caps]) { m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m); } roof.forEach((b, i) => { b.cap = i; });
@@ -162,8 +196,8 @@ function blocks(scene, skills) {
         if (!first && Math.abs(goal[b.i] - y[b.i]) < .002 && Math.abs(warm - heat[b.i]) < .004 && !(isPick && found)) continue;
         moved = true; y[b.i] = mix(y[b.i], goal[b.i], k); heat[b.i] = mix(heat[b.i], warm, k);
         const g = isPick ? 1 + heat[b.i] * .5 : 1; Q.setFromAxisAngle(up, isPick && found && !still ? Math.sin(turn * 1.1) * .5 : 0);
-        body.setMatrixAt(b.i, M.compose(P.set(b.x, y[b.i], b.z), Q, S.set(.86 * g, b.h, .86 * g))); body.setColorAt(b.i, C.copy(tone(b)).lerp(Y, heat[b.i]));
-        if (b.cap !== undefined) { caps.setMatrixAt(b.cap, M.compose(P.set(b.x, y[b.i] + b.h, b.z), Q, S.set(.5 * g, .3 + b.h * .09, .5 * g))); caps.setColorAt(b.cap, C); }
+        body.setMatrixAt(b.i, M.compose(P.set(b.x, y[b.i], b.z), Q, S.set(.86 * g * b.size, b.h, .86 * g * b.size))); body.setColorAt(b.i, C.copy(tone(b)).lerp(Y, Math.min(1, heat[b.i] * 1.2)));
+        if (b.cap !== undefined) { caps.setMatrixAt(b.cap, M.compose(P.set(b.x, y[b.i] + b.h, b.z), Q, S.set(.5 * g * b.size, .3 + b.h * .09, .5 * g * b.size))); caps.setColorAt(b.cap, C); }
       }
       first = false; if (moved) for (const m of [body, caps]) { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; }
     }
