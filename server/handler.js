@@ -5,7 +5,8 @@ import { attack } from '../core/safe.js';
 import { appOf, statsPage } from './usage.js';
 import { CARD_URI, CARD_HTML, CARD_META } from './card.js';
 import { findSkills, line, RISK } from '../core/find.js';
-import { pageUrl, single, skillPage, zipSkill } from './pages.js';
+import { PAGE_CSP, pageUrl, single, skillPage, zipSkill } from './pages.js';
+import { foreign, matched, niceName, summary } from './plain.js';
 import { BUILT, INDEXNOW, PAGES } from './featured.js';
 import { fence, label, readSome } from '../core/safe.js';
 import { inspect, wrap } from '../core/guard.js';
@@ -250,15 +251,18 @@ export function createHandler({ library, store, fetchText, exists, limitPerHour 
         return r ? json(r, r.error?.code === -32600 ? 400 : 200) : json(null, 202);
       }
       if (path === '/sync' && req.method === 'GET' && store.clean) await store.clean().catch(e => console.error('feedback', e.message));   // elke nacht: ingestuurde vragen van een half jaar oud weg
+      if (path === '/api/intake' && req.method === 'GET') { later(community.refresh()); later(ratings()); }   // de site vraagt dit bij het openen: haal meteen op wat de eerste zoekopdracht nodig heeft
       const own = await community.route(req, path.replace(/\/$/, ''), net(ip || ''), async raw => { const { text: t, cut } = await readSome(req.body, 300_000); if (cut) throw Object.assign(new Error('too large'), { status: 413 }); if (raw) return t; const b = JSON.parse(t); return b && typeof b === 'object' ? b : {}; });
       if (own) return own;
       // Zoeken op de website zelf: zonder chat, dus zonder AI die de kandidaten vergelijkt.
       if (path === '/api/find' && req.method === 'POST') {
         const b = await readJson(req), task = typeof b?.task === 'string' ? b.task.slice(0, 600).trim() : ''; if (!task) return json({ error: 'Type what you want to do.' }, 400);
         if (!allowed('find:' + net(ip || ''), 120)) return json({ error: 'That is a lot of searches in one hour. Please try again later.' }, 429);
-        await community.refresh(); let list = await findSkills(library, task, [], { limit: 9, direct: true, ratings: await ratings() }); const ok = await Promise.all(list.map(alive)); list = list.filter((_, i) => ok[i]);
+        const [stars] = await Promise.all([ratings(), community.refresh()]); let list = await findSkills(library, task, [], { limit: 9, direct: true, ratings: stars }); const ok = await Promise.all(list.map(alive)); list = list.filter((_, i) => ok[i]);
         const first = typeof b.id === 'string' ? await find(b.id) : null; if (first) list = [first, ...list.filter(s => s.id !== first.id)];
-        count('search', siteApp(req)); return json({ skills: list.slice(0, 5).map(s => ({ id: s.id, name: label(s.name), maker: label(s.maker), official: s.official, description: s.description.slice(0, 400), stars: s.stars, needs: s.needs, checked: s.checked, warnings: s.risk.map(x => RISK[x]), download: single(s) })) });
+        // Een beschrijving in een ander schrift dan de vraag kan de bezoeker niet lezen: die komen achteraan.
+        if (!foreign(task)) list = [...list.filter(s => !foreign(s.description)), ...list.filter(s => foreign(s.description))];
+        count('search', siteApp(req)); return json({ skills: list.slice(0, 5).map(s => ({ id: s.id, name: label(s.name), title: label(niceName(s.name)), summary: summary(s.description), why: matched(task, s.why), sure: s.fit ? s.fit === 'sterk' : true, maker: label(s.maker), official: s.official, description: s.description.slice(0, 400), stars: s.stars, needs: s.needs, checked: s.checked, warnings: s.risk.map(x => RISK[x]), download: single(s) })) });
       }
       // Was dit de goede skill? Ja en nee tellen we; de vraag bewaren we alleen na een aparte ja, zonder mailadressen en lange nummers.
       if (path === '/api/feedback' && req.method === 'POST') {
@@ -273,7 +277,7 @@ export function createHandler({ library, store, fetchText, exists, limitPerHour 
       const one = path.match(/^\/s\/([^/]+)(\/download|\/text)?\/?$/);
       if (one && req.method === 'GET') {
         await community.refresh(); let s = null; try { s = await find(decodeURIComponent(one[1])); } catch { /* geen geldige naam */ }
-        const html = (t, status = 200) => new Response(t, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': status === 200 ? 'public, max-age=300, s-maxage=3600' : 'no-store', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; frame-ancestors 'none'" } });
+        const html = (t, status = 200) => new Response(t, { status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': status === 200 ? 'public, max-age=300, s-maxage=3600' : 'no-store', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': PAGE_CSP } });
         if (!s) return html('<!DOCTYPE html><html lang="en"><meta name="viewport" content="width=device-width"><title>Skill not found</title><body style="font:18px/1.5 system-ui;padding:40px"><h1>This skill is not in the library</h1><p>It may have been taken out by its maker. <a href="/">Go to Skilltective</a></p>', 404);
         if (!one[2]) return html(skillPage(s, site));
         if (one[2] === '/text') {
