@@ -11,6 +11,16 @@ const set = s => new Set(s.trim().split(/\s+/)), stems = s => new Set(s.trim().s
 // Een soort ding hoort bij een bredere taak: een toernooi, reünie of benefiet is een evenement. [een van deze, en een van deze, bredere taak, hoofdwoord mag weg?]
 const ORG = 'organize organise plan planning host arrange prepare throw coordinate run hold set';
 const KIND = [
+  ['invitation invitations invite', 'birthday party wedding dinner event daughter son guests anniversary graduation write make create design', 'event invitation wording printable', 'invitation invite'],
+  ['card cards', 'christmas birthday greeting holiday sympathy condolence valentine anniversary congratulations wedding easter', 'write card message greeting', 'card message greeting'],
+  ['shower', 'baby bridal wedding', 'party planning event', 'party event'],
+  ['speech toast', 'maid honor honour bestman best groom bride father mother wedding', 'wedding speech toast', 'wedding speech toast'],
+  ['lease rental tenancy rent', 'agreement contract', 'residential lease agreement draft tenant landlord', 'residential lease tenancy'],
+  ['cancel cancellation quit stop', 'gym membership subscription', 'cancel subscription membership', 'cancel subscription'],
+  ['explain understand read decode mean', 'medical doctor lab blood diagnosis hospital', 'explain medical lab results plain language', 'medical lab patient'],
+  ['listing description title', 'airbnb bnb guesthouse', 'airbnb host listing optimization', 'host listing'],
+  ['sell selling', 'car bike furniture couch phone used secondhand stuff clothes things garage', 'sell used item private sale listing price', 'sell used'],
+  ['garage yard boot rummage flea', 'sale market', 'sell used items price declutter', 'sell used declutter'],
   ['fundraiser fundraising charity', ORG + ' event money', 'fundraising event planning', 'fundraising'],
   [ORG, 'tournament reunion fundraiser party festival gala picnic barbecue bbq conference fair celebration ceremony meetup contest competition gathering retreat offsite event workshop concert', 'event planning', 'event'],
   ['cleaning clean chore chores housework household', 'rota roster schedule chart list plan rotation planner', 'household chore schedule', 'chore clean'],

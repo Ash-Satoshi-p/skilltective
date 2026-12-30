@@ -5,7 +5,7 @@ export const MORE = {
 ontslagbrief, ontslag nemen: resignation letter
 aanbevelingsbrief, referentiebrief: recommendation letter
 leerling, leerlingen, scholier: student
-rommelmarkt, vlooienmarkt, garageverkoop: garage sale
+rommelmarkt, vlooienmarkt, garageverkoop: declutter sell household
 sollicitatiegesprek: job interview preparation
 organiseer, organiseren, regelen: organize
 plan, plannen, inplannen: plan
@@ -18,6 +18,15 @@ reünie, familiedag, familieweekend: reunion
 uitvaart, begrafenis, crematie: funeral
 inzamelingsactie, geld inzamelen, benefiet: fundraiser
 uitnodiging, uitnodigingen: invitation
+kerstkaart, kerstkaarten, verjaardagskaart, verjaardagskaartje, felicitatiekaart, felicitatie, wenskaart, kaartje: card message greeting
+babyshower, kraamfeest: party event
+roadtrip, autovakantie: road trip
+huurcontract, huurovereenkomst: residential lease agreement
+stoppen met roken, roken, rookvrij: quit smoking
+marktplaats, tweedehands verkopen, fiets verkopen: sell used item marketplace listing
+factuur, facturen: invoice generator
+sportschool opzeggen, abonnement opzeggen, abonnement, lidmaatschap, opzeggen: cancel contract subscription
+belastingaangifte, aangifte doen: tax return documents
 vakantie, reis, reisje, stedentrip, rondreis: trip travel
 inpaklijst, paklijst: packing list
 verhuizen, verhuizing: moving house checklist
@@ -58,7 +67,7 @@ dokter, huisarts, doktersafspraak: doctor appointment`,
   de: `kündigung schreiben arbeit, arbeitsvertrag kündigen, job kündigen: resignation letter
 empfehlungsschreiben: recommendation letter
 schüler, schülerin: student
-flohmarkt, garagenverkauf: garage sale
+flohmarkt, garagenverkauf: declutter sell household
 vorstellungsgespräch: job interview preparation
 organisiere, organisieren, veranstalten, ausrichten: organize
 plane, planen: plan
@@ -110,7 +119,7 @@ geschenk, geschenke: gift
 arzt, arzttermin, hausarzt: doctor appointment`,
   es: `carta de recomendación: recommendation letter
 alumno, alumnos, alumna, estudiante: student
-mercadillo, venta de garaje: garage sale
+mercadillo, venta de garaje: declutter sell household
 entrevista de trabajo, entrevista laboral: job interview preparation
 organiza, organizar: organize
 planea, planear, planifica, planificar: plan
@@ -164,7 +173,7 @@ ajedrez: chess`,
   fr: `lettre de démission, démissionner, démission: resignation letter
 lettre de recommandation: recommendation letter
 élève, élèves, étudiant: student
-vide-grenier, brocante: garage sale
+vide-grenier, brocante: declutter sell household
 organiser, organise, organisez: organize
 planifier, planifie, préparer un voyage: plan
 fête, fêtes, soirée, barbecue: party
@@ -218,7 +227,7 @@ entretien d'embauche: job interview preparation
   it: `lettera di dimissioni, dimissioni: resignation letter
 lettera di raccomandazione, lettera di referenze: recommendation letter
 alunno, studente: student
-mercatino: garage sale
+mercatino: declutter sell household
 organizzare, organizza: organize
 pianificare, pianifica, programmare: plan
 festa, feste, grigliata: party
