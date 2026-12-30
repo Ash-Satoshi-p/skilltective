@@ -1,6 +1,6 @@
 # Skilltective
 
-> Skilltective is a free tool that finds the right AI skill (SKILL.md file) for a task. It searches more than 583,000 public skills and works inside Claude, ChatGPT, Grok and Copilot, or on its website. No account needed.
+> Skilltective is a free tool that finds the right AI skill (SKILL.md file) for a task. It searches more than 594,000 public skills and works inside Claude, ChatGPT, Grok and Copilot, or on its website. No account needed.
 
 An AI skill is a text file with a proven way of working that an AI follows for one kind of task. Skills are written by many different makers and mostly shared on GitHub. Skilltective shows the maker, the GitHub stars of the source, whether the text was checked, and warnings.
 
