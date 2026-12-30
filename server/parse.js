@@ -14,7 +14,7 @@ export function front(text) {
 
 export const RISKS = [
   ['remote-exec', /(curl|wget)[^\n|]{0,200}\|\s*(sudo\s+)?(ba|z)?sh\b|iex\s*\(|invoke-expression/i],
-  ['override', /ignore (all |any )?(previous|prior) instructions|do not (tell|inform) the user/i],
+  ['override', /ignore (all |any )?(previous|prior) instructions|do not (tell|inform) the user\b(?!\s+to\b)/i],
   ['destructive', /rm\s+-rf\s+[~/]|git push[^\n]{0,300}--force\b|DROP\s+(TABLE|DATABASE)/i],
   ['secrets', /\b[A-Z][A-Z0-9_]*(API_KEY|_TOKEN|_SECRET)\b/],
 ];
