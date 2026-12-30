@@ -9,7 +9,8 @@ import { tokenize } from '../core/engine.js';
 import { LANGS } from '../core/lang/index.js';
 import { analyse, norm, words } from '../core/text.js';
 import { STOP, NICHE, EVERYDAY } from '../core/lexicon.js';
-import { hash32, K1, MAGIC } from '../core/library.js';
+import { hash32 } from '../core/library.js';
+import { plain, segmentFile } from './segment-file.js';
 import { limits, clean, decodePath, front, RISKS, source, TERMINAL, usable } from './parse.js';
 import { foreign } from '../core/segment.js';
 
@@ -31,7 +32,7 @@ const picks = new Map(); for (const f of fs.existsSync(path.join(root, 'editoria
 const blocked = new Set(json(path.join(root, 'blocked.json')).map(x => x.skill.toLowerCase()));
 const rank = s => (picks.has((s.repo + '|' + s.name).toLowerCase()) && s.checked ? 16e9 : 0) + (s.core ? 8e9 : 0) + (s.checked ? 4e9 : 0) + (curated.has(s.repo.toLowerCase()) ? 2e9 : 0) + (s.official ? 1e9 : 0)
   + Math.min(9e8, s.stars * 1000) - s.path.length - (/(^|\/)(docs|[a-z]{2}([-_][A-Za-z]{2,4})?)\//.test(s.path) || !/[a-z]{4}/i.test(s.desc.slice(0, 60)) ? 500 : 0);   // bij vertalingen in dezelfde repo wint het Engelse origineel
-const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), own = s => Buffer.from(s).toString();   // own: losse kopie, zodat het hele bestand uit het geheugen kan
+const own = s => Buffer.from(s).toString();   // own: losse kopie, zodat het hele bestand uit het geheugen kan
 // Meteen ontdubbelen op beschrijving: er zijn meer dan een miljoen bestanden, grotendeels kopieën van elkaar.
 const best = new Map(); let count = 0;
 function add(s) {
@@ -110,21 +111,8 @@ const theme = s => s.nameT.slice().sort((a, b) => (dfAll.get(b) || 0) - (dfAll.g
 const parts = [docs.filter(d => d.core), docs.filter(d => !d.core)].filter(x => x.length); let first = 0; const segments = [], order = [];
 for (const [k, list] of parts.entries()) {
   list.forEach(s => { s.theme = theme(s); }); list.sort((a, b) => a.theme < b.theme ? -1 : a.theme > b.theme ? 1 : a.id < b.id ? -1 : 1); for (const s of list) order.push(s);
-  const avg = { n: 0, d: 0, k: 0 }; for (const s of list) { avg.n += s.nameT.length / list.length; avg.d += s.descT.length / list.length; avg.k += Math.max(1, s.kwT.length) / list.length; }
-  const post = new Map();
-  list.forEach((s, i) => {
-    const e = new Map(), put = (toks, w, b, len, mean) => { for (const t of toks) { const x = e.get(t) || [0, 0]; x[0] += w / (1 - b + b * len / mean); if (toks === s.nameT) x[1] = 128; e.set(t, x); } };
-    put(s.nameT, 3.2, 0.3, s.nameT.length, avg.n); put(s.aliasT, 2.6, 0, 1, 1); /* bij een redactiekeuze zeggen de taken waar de skill voor is; de beschrijving weegt dan minder */ put(s.descT, s.aliasT.length ? 0.7 : 1, 0.6, s.descT.length, avg.d); put(s.kwT, 0.45, 0.2, s.kwT.length, avg.k);
-    for (const [t, [tf, name]] of e) { let l = post.get(t); if (!l) post.set(t, l = []); l.push(i, Math.max(1, Math.round(tf / (tf + K1) * 127)) | name); }
-  });
-  const terms = [...post.keys()].filter(t => t && t.length < 40 && (post.get(t).length > 2 || k === 0 || post.get(t)[1] & 128)).sort();
-  const start = new Uint32Array(terms.length + 1), dfs = new Uint32Array(terms.length), bytes = [];
-  terms.forEach((t, i) => { start[i] = bytes.length; const l = post.get(t); dfs[i] = l.length / 2; let prev = -1; for (let j = 0; j < l.length; j += 2) { let g = l[j] - prev - 1; prev = l[j]; while (g > 127) { bytes.push(g & 127 | 128); g >>>= 7; } bytes.push(g, l[j + 1]); } });
-  start[terms.length] = bytes.length; const text = Buffer.from(terms.join('\n')), n = list.length, u32 = a => { const x = Uint32Array.from(a); return Buffer.from(x.buffer); }, u8 = f => Buffer.from(list.map(f));
-  const file = 'ab'[k] + '.bin';
-  fs.writeFileSync(path.join(out, file), Buffer.concat([u32([MAGIC, n, terms.length, text.length, bytes.length]), u32(list.map(s => hash32(s.id))), u32(list.map(s => hash32(plain(s.name)))), Buffer.from(start.buffer), Buffer.from(dfs.buffer),
-    u8(s => Math.min(255, new Set(s.nameT).size)), u8(s => Math.min(255, s.prior)), u8(s => s.pop), u8(s => s.needs), u8(s => s.niche), text, Buffer.from(bytes)]));
-  segments.push({ file, first, docs: n }); first += n; log(file, n, 'skills', terms.length, 'termen', (fs.statSync(path.join(out, file)).size / 1e6).toFixed(1), 'MB');
+  const file = 'ab'[k] + '.bin', { terms, data } = segmentFile(list, k === 0), n = list.length; fs.writeFileSync(path.join(out, file), data);
+  segments.push({ file, first, docs: n }); first += n; log(file, n, 'skills', terms, 'termen', (fs.statSync(path.join(out, file)).size / 1e6).toFixed(1), 'MB');
 }
 const cut = s => s.length > 420 ? s.slice(0, 417).replace(/\s\S*$/, '') + '…' : s;
 for (let i = 0; i < order.length; i += SHARD) fs.writeFileSync(path.join(out, 'd', i / SHARD + '.json'), '[\n' + order.slice(i, i + SHARD).map(s => JSON.stringify([s.id, s.name, cut(s.desc), s.repo, s.ref, s.path, s.stars, s.files, s.scripts, s.needs, s.risk, s.date, s.installs, s.official ? 1 : 0, s.maker || 0, s.limits || 0]).replace(/</g, '\\u003c')).join(',\n') + '\n]\n');
