@@ -36,6 +36,11 @@ for (const f of ['three.city.min.js', 'skills.json', 'world.js', 'still.webp', '
   const swap = (t, dir) => { for (const [x, y] of [[`'./${f}'`, `'./${dir}${name}'`], [`'${f}'`, `'/a/${name}'`], [`url(${f})`, `url(/a/${name})`]]) t = t.replaceAll(x, y); return t; };
   const next = swap(home, 'a/'); if (next === home) console.warn('let op: index.html noemt', f, 'niet meer'); home = next; world = swap(world ?? fs.readFileSync(root + 'site/world.js', 'utf8'), '');
 }
+// De aantallen op de voorpagina komen uit de bibliotheek zelf, naar beneden afgerond op duizend.
+let starred = 0; for (let i = 0; i < files; i++) for (const d of J(`${lib}d/${i}.json`)) if (d[6] || late.get(d[3].toLowerCase())) starred++;
+const count = { nAll: meta.skills, nRead: meta.checked, nStar: starred }, short3 = n => (Math.floor(n / 1000) * 1000).toLocaleString('en-US');
+for (const [k, n] of Object.entries(count)) { const next = home.replace(new RegExp(`(id="${k}">)[\\d,]+`), `$1${short3(n)}`); if (!next.includes(`id="${k}">${short3(n)}`)) throw new Error('Aantal niet gevonden op de voorpagina: ' + k); home = next; }
+{ const f = out + '/public/llms.txt'; fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/more than [\d,]+ public skills/, `more than ${short3(meta.skills)} public skills`)); }
 fs.writeFileSync(out + '/public/index.html', home);
 const page = out + '/public/index.html', html = fs.readFileSync(page, 'utf8'); if (!html.includes("connector: ''")) throw new Error('SETTINGS niet gevonden'); fs.writeFileSync(page, html.replace("connector: ''", `connector: '${address}'`).replace('<!--analytics-->', '<script defer src="/_vercel/insights/script.js"></script>'));
 for (const d of ['best', 'guides']) for (const f of fs.readdirSync(`${out}/public/${d}`)) { const p = `${out}/public/${d}/${f}`; fs.writeFileSync(p, fs.readFileSync(p, 'utf8').replace('<!--analytics-->', '<script defer src="/_vercel/insights/script.js"></script>')); }
