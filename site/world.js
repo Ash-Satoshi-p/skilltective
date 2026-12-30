@@ -1,6 +1,6 @@
 // The scale model: every block is a real skill, its height is the number of GitHub stars of its source.
 // An architect detective walks the streets. While he searches the picture is coarse, when he finds the skill it turns sharp.
-import * as T from './three.module.min.js';
+import * as T from './three.city.min.js';
 
 const bus = window.skilltective, canvas = document.getElementById('world'), tag = document.getElementById('tag'), pauseBtn = document.getElementById('pause'), stage = document.getElementById('top');
 const BLUE = 0x2443c4, AREAS = ['Hiring', 'Legal', 'Money', 'Marketing', 'Sales', 'Design', 'Documents', 'Data', 'Learning', 'Code'];
@@ -8,10 +8,12 @@ const COLS = 5, W = 12, D = 20, GAP = 7, PX = W + GAP, PZ = D + GAP;
 const mix = (a, b, t) => a + (b - a) * t, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = t => t * t * (3 - 2 * t);
 const X0 = -(COLS * PX) / 2, Z0 = -PZ;                                  // streets run at X0 + k*PX and Z0 + k*PZ
 
-start().catch(e => { console.warn('3D is off:', e.message); pauseBtn.hidden = true; canvas.parentElement.classList.add('still'); });   // geen WebGL: stilstaand beeld
+// The page shows a still picture of this scene until the first 3D image is ready (class "live"). No WebGL: the picture simply stays.
+const breathe = () => new Promise(r => setTimeout(r));                   // gives the page a turn between the heavy steps
+start().catch(e => { console.warn('3D is off:', e.message); pauseBtn.hidden = true; });
 
 async function start() {
-  const skills = await (await fetch('skills.json')).json(); await document.fonts.load('600 40px Pixelify').catch(() => {});
+  const skills = await (bus.skills || fetch('skills.json').then(r => r.json())); await document.fonts.load('600 40px Pixelify').catch(() => {});
   const gl = new T.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' });
   gl.shadowMap.enabled = true; gl.shadowMap.type = T.PCFSoftShadowMap;
   const scene = new T.Scene(); scene.background = new T.Color(BLUE); scene.fog = new T.Fog(BLUE, 70, 170);
@@ -20,7 +22,7 @@ async function start() {
   const sun = new T.DirectionalLight(0xfff4dc, 2.3); sun.position.set(-46, 62, 34); sun.castShadow = true; sun.shadow.mapSize.setScalar(innerWidth < 820 ? 1024 : 2048);
   Object.assign(sun.shadow.camera, { left: -66, right: 66, top: 50, bottom: -50, near: 1, far: 190 }); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.05; scene.add(sun);
 
-  ground(scene); const city = blocks(scene, skills), man = detective(); scene.add(man.body);
+  await breathe(); ground(scene); await breathe(); const city = blocks(scene, skills), man = detective(); scene.add(man.body); await breathe();
 
   // Second pass: pixels outside the lens, sharp inside it.
   const target = new T.WebGLRenderTarget(4, 4, { type: T.HalfFloatType }), post = new T.Scene(), flat = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
@@ -54,7 +56,7 @@ async function start() {
   addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5; } }, { passive: true });
 
   // What he is doing: listen, search, found. In the first scene this runs by itself, further down the scroll decides.
-  let phase = 'listen', since = 0, auto = true, paused = false, time = 0, px = 14, spin = 0, route = [], stops = 0, held = null;
+  let phase = 'listen', since = 0, auto = true, paused = !!bus.wait, time = 0, px = 14, spin = 0, route = [], stops = 0, held = null;
   const go = p => { phase = p; since = time; if (p === 'search') { stops = 0; city.candidates(EXAMPLES[bus.now]); plan(); } if (p === 'found') { route = path(man, front(city.pick)); } };
   const front = p => ({ x: p.x - 4.6, z: Z0 + PZ * (p.row + 1) });
   function plan() { const p = city.pick, r = Math.random; route = path(man, stops === 0 ? { x: clamp(p.x + (p.x > 0 ? -1 : 1) * (15 + r() * 8), -44, 44), z: Z0 + PZ * (r() < .5 ? 1 : 2) } : front(p)); }
@@ -64,8 +66,9 @@ async function start() {
   pauseBtn.onclick = () => { paused = !paused; pauseBtn.textContent = paused ? 'Play animation' : 'Pause animation'; pauseBtn.setAttribute('aria-pressed', paused); if (paused) bus.typedFully(); };
 
   const parts = [...stage.querySelectorAll('.scene')], base = () => stage.getBoundingClientRect().top;
+  let stop = null, veil = -1; new ResizeObserver(() => { stop = null; dirty = true; }).observe(stage); addEventListener('resize', () => { stop = null; });   // measured again only when the layout changes
   function where() {                                                    // 0 to 3: which scene is on screen, measured at its bottom edge
-    const b = base(), stop = parts.map((s, i) => i ? Math.max(1, s.getBoundingClientRect().bottom - b - innerHeight) : 0), y = -b; let i = 0; while (i < 2 && y >= stop[i + 1]) i++; return clamp(i + (y - stop[i]) / (stop[i + 1] - stop[i]), 0, 3);
+    const b = base(), y = -b; stop ||= parts.map((s, i) => i ? Math.max(1, s.getBoundingClientRect().bottom - b - innerHeight) : 0); let i = 0; while (i < 2 && y >= stop[i + 1]) i++; return clamp(i + (y - stop[i]) / (stop[i + 1] - stop[i]), 0, 3);
   }
   function step(dt) {
     time += dt; const t = time - since, at = where(), sc = Math.round(at);
@@ -94,14 +97,20 @@ async function start() {
     const see = (o, r) => { v.copy(o).project(cam); return { x: (v.x + 1) / 2 * w, y: (1 - v.y) / 2 * h, r: r / (Math.tan(16 * Math.PI / 180) * cam.position.distanceTo(o)) * h / 2 }; };
     man.body.updateMatrixWorld(true); man.glass.getWorldPosition(v); const lens = see(v.clone(), 1.75), on = phase !== 'listen';
     lens.r = Math.max(lens.r, wide ? 30 : 22) * (on ? 1 : .55); u.lens.value.set(lens.x * dpr, (h - lens.y) * dpr, lens.r * dpr);
-    const show = up && city.lift(city.pick.i) > 2.2, p = see(new T.Vector3(city.pick.x, city.pick.h + city.lift(city.pick.i) + .6, city.pick.z), 1); tag.style.opacity = show && at < 2.75 ? 1 : 0; tag.parentNode.style.setProperty('--veil', clamp(1 - at * 1.6));
+    const show = up && city.lift(city.pick.i) > 2.2, p = see(new T.Vector3(city.pick.x, city.pick.h + city.lift(city.pick.i) + .6, city.pick.z), 1); tag.style.opacity = show && at < 2.75 ? 1 : 0; const thin = clamp(1 - at * 1.6); if (thin !== veil) tag.parentNode.style.setProperty('--veil', veil = thin);
     if (show) { const tw = tag.offsetWidth; tag.style.transform = `translate(${clamp(p.x - tw / 2, 8, w - tw - 8)}px,${Math.max(66, p.y - tag.offsetHeight - 16)}px)`; }
   }
   function draw() { gl.setRenderTarget(target); gl.render(scene, cam); gl.setRenderTarget(null); gl.render(post, flat); }
   let last = 0, seen = true; const io = new IntersectionObserver(e => { seen = e[0].isIntersecting; }); io.observe(stage);
   window.skilltectiveStep = (dt, n) => { for (let i = 0; i < n; i++) step(dt); draw(); };             // for tests: move the clock by hand
-  resize(); requestAnimationFrame(function frame(t) {
-    requestAnimationFrame(frame); const dt = Math.min(.05, (t - last) / 1000); last = t; if (!seen || window.skilltectiveHold) return;
+  // Begin in exactly the pose of the still picture, then walk on: that way nothing jumps.
+  const calm = bus.still; bus.still = true; Object.assign(man, front(city.pick)); phase = 'found'; since = -9; resize(); step(1); bus.still = calm;
+  if (!calm) { time = 0; since = -4; man.done = -9; held = Math.round(where()) || null; if (held) { go(held === 1 ? 'listen' : held === 2 ? 'search' : 'found'); } }
+  gl.setRenderTarget(target); await gl.compileAsync(scene, cam); await breathe(); draw(); stage.classList.add('live');
+  let was = '', odd = false; requestAnimationFrame(function frame(t) {
+    requestAnimationFrame(frame); const dt = Math.min(.05, (t - last) / 1000); last = t; if (!seen || window.skilltectiveHold || document.querySelector('dialog[open]')) return;   // off screen or behind a window: no work
+    if (paused && !bus.still) { const now = scrollY + ' ' + mouse.x + ' ' + mouse.y; if (!dirty && now === was) return; was = now; dirty = false; } else was = '';
+    if (!wide) { gl.shadowMap.autoUpdate = false; gl.shadowMap.needsUpdate = odd = !odd; }                 // phone: shadows every other image
     if (bus.still) { const y = scrollY; if (!dirty && y === frame.y) return; frame.y = y; dirty = false; step(1); draw(); return; }
     step(paused ? 0 : dt); draw();
     slow = dt > .03 ? slow + 1 : Math.max(0, slow - 1); if (slow > 40 && limit > 1) { limit = limit > 1.5 ? 1.25 : 1; slow = 0; resize(); }   // slow device: fewer real pixels, same picture
@@ -139,24 +148,24 @@ function blocks(scene, skills) {
   }
   const n = all.length, body = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ vertexColors: true }), n), roof = all.filter(b => b.h > 3), caps = new T.InstancedMesh(geo, new T.MeshLambertMaterial({ vertexColors: true }), roof.length);
   for (const m of [body, caps]) { m.castShadow = m.receiveShadow = true; m.frustumCulled = false; scene.add(m); } roof.forEach((b, i) => { b.cap = i; });
-  const y = new Float32Array(n), heat = new Float32Array(n), goal = new Float32Array(n), M = new T.Matrix4(), Q = new T.Quaternion(), P = new T.Vector3(), S = new T.Vector3(), up = new T.Vector3(0, 1, 0), C = new T.Color(), A = new T.Color(), Y = new T.Color(0xffcb2e); let turn = 0, few = new Set(), first = true;
-  const tone = b => A.setHSL(.63, .75, .9 + ((b.i * 37) % 11) / 130);
+  const y = new Float32Array(n), heat = new Float32Array(n), goal = new Float32Array(n), M = new T.Matrix4(), Q = new T.Quaternion(), P = new T.Vector3(), S = new T.Vector3(), up = new T.Vector3(0, 1, 0), C = new T.Color(), Y = new T.Color(0xffcb2e); let turn = 0, few = new Set(), first = true;
+  const tones = Array.from({ length: 11 }, (_, k) => new T.Color().setHSL(.63, .75, .9 + k / 130)), tone = b => tones[(b.i * 37) % 11];
   const api = {
     pick: null, lift: i => y[i],
     choose(e) { api.pick = all.find(b => b.id === e.id); few = new Set(); },
     candidates() { const p = api.pick; few = new Set([p, ...all.filter(b => b.area === p.area && b !== p).sort((a, b) => Math.hypot(a.x - p.x, a.z - p.z) * (1 + (a.i * 7) % 5) - Math.hypot(b.x - p.x, b.z - p.z) * (1 + (b.i * 7) % 5)).slice(0, 11)].map(b => b.i)); },
     tick(dt, phase, found, man, still) {
-      turn += dt; const k = still ? 1 : 1 - Math.exp(-dt * 6);
+      turn += dt; let moved = false; const k = still ? 1 : 1 - Math.exp(-dt * 6);
       for (const b of all) {
-        const near = phase !== 'listen' && !found ? Math.exp(-((b.x - man.x) ** 2 + (b.z - man.z) ** 2) / 26) : 0, isPick = b === api.pick;
+        const far = (b.x - man.x) ** 2 + (b.z - man.z) ** 2, near = phase !== 'listen' && !found && far < 400 ? Math.exp(-far / 26) : 0, isPick = b === api.pick;
         goal[b.i] = isPick && found ? 4.2 : few.has(b.i) && !found && phase === 'search' ? 1.5 : near * .7; const warm = isPick && found ? 1 : few.has(b.i) && !found && phase === 'search' ? .8 : 0;
         if (!first && Math.abs(goal[b.i] - y[b.i]) < .002 && Math.abs(warm - heat[b.i]) < .004 && !(isPick && found)) continue;
-        y[b.i] = mix(y[b.i], goal[b.i], k); heat[b.i] = mix(heat[b.i], warm, k);
+        moved = true; y[b.i] = mix(y[b.i], goal[b.i], k); heat[b.i] = mix(heat[b.i], warm, k);
         const g = isPick ? 1 + heat[b.i] * .5 : 1; Q.setFromAxisAngle(up, isPick && found && !still ? Math.sin(turn * 1.1) * .5 : 0);
         body.setMatrixAt(b.i, M.compose(P.set(b.x, y[b.i], b.z), Q, S.set(.86 * g, b.h, .86 * g))); body.setColorAt(b.i, C.copy(tone(b)).lerp(Y, heat[b.i]));
         if (b.cap !== undefined) { caps.setMatrixAt(b.cap, M.compose(P.set(b.x, y[b.i] + b.h, b.z), Q, S.set(.5 * g, .3 + b.h * .09, .5 * g))); caps.setColorAt(b.cap, C); }
       }
-      first = false; for (const m of [body, caps]) { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; }
+      first = false; if (moved) for (const m of [body, caps]) { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; }
     }
   };
   return api;
